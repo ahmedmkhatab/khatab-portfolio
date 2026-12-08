@@ -55,12 +55,24 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
+   "file": "assets/videos/cbk-launch-film.mp4",
+   "preview": "assets/previews/cbk-launch-film.mp4",
+   "cover": "assets/covers/cbk-launch-film.webp",
+   "title": "Cure Bank For Kids — Launch Film",
+   "client": "بنك شفاء الأطفال · Cure Bank For Kids",
+   "year": 2026,
+   "type": "AI launch film · 2:40",
+   "latest": true,
+   "pos": "50% 30%"
+  },
+  {
+   "section": "films",
+   "kind": "video",
    "drive": "1eawlH8642Wb2sD2BcZa1m_sFlyCoFxiO",
    "title": "15 Years of Egyptian Cure Bank",
    "client": "Egyptian Cure Bank",
    "year": 2025,
-   "type": "Anniversary film",
-   "latest": true
+   "type": "Anniversary film"
   },
   {
    "section": "films",
