@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Ahmed Khatab — Director · Motion · Design</title>
 <meta name="description" content="Ahmed Khatab (أحمد خطاب) — director, motion designer and graphic designer at Target Digital Solutions, Cairo." />
+<link rel="icon" href="https://ugc.production.linktr.ee/x0IZQycaQ7mUgTQqVLLc_bdjEv76cV5UzQh8M?io=true&size=avatar-v3_0" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Cairo:wght@400;700;900&family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
@@ -49,9 +50,15 @@ img{display:block;max-width:100%}
 .leader .num{position:relative;font:400 clamp(6rem,22vmin,11rem)/1 var(--display);color:var(--ink);z-index:2}
 .leader .meta{position:absolute;bottom:6vh;left:0;right:0;display:flex;justify-content:space-between;padding:0 6vw;color:var(--mute)}
 
+/* ---------- LOGO ---------- */
+.logo{display:block;filter:invert(1) contrast(1.4);mix-blend-mode:screen}
+.leader .lg{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transform:scale(.9);transition:opacity .6s var(--ease),transform .9s var(--ease);z-index:3;background:#0c0c0c}
+.leader .lg img{width:min(42vmin,300px)}
+.leader.show-logo .lg{opacity:1;transform:none}
 /* ---------- NAV ---------- */
 nav.top{position:fixed;top:0;left:0;right:0;z-index:80;display:flex;justify-content:space-between;align-items:center;padding:22px 4vw;mix-blend-mode:difference}
-nav.top .brand{font:400 1.4rem var(--display);letter-spacing:.04em}
+nav.top .brand{font:400 1.4rem var(--display);letter-spacing:.04em;display:flex;align-items:center;gap:10px}
+nav.top .brand .logo{width:44px;height:44px}
 nav.top .brand b{color:var(--accent)}
 nav.top ul{display:flex;gap:28px;list-style:none}
 nav.top a{position:relative}
@@ -140,6 +147,11 @@ section{position:relative}
 .portrait img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.15);transition:filter .8s}
 .portrait .ph:hover img{filter:grayscale(0)}
 .portrait .ph::before{content:"";position:absolute;inset:14px;border:1px solid rgba(255,255,255,.25);z-index:2;pointer-events:none}
+.portrait .badge{position:absolute;right:-18px;bottom:-18px;width:92px;height:92px;border-radius:50%;background:#0c0c0c;border:1px solid var(--line);display:grid;place-items:center;z-index:3;animation:spin 18s linear infinite}
+.portrait .badge img{width:76px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.portrait .ph{overflow:visible}
+.portrait .ph>img{border-radius:6px}
 .portrait .cap{display:flex;justify-content:space-between;margin-top:14px;color:var(--mute)}
 .script .scn{color:var(--accent);margin-bottom:28px}
 .script p.big{font-size:clamp(1.6rem,3.2vw,2.8rem);line-height:1.25;font-weight:300;letter-spacing:-.015em}
@@ -184,7 +196,8 @@ section{position:relative}
 .end::before{content:"";position:absolute;width:70vmax;height:70vmax;border-radius:50%;background:radial-gradient(circle,rgba(255,59,31,.22),transparent 60%);filter:blur(30px);animation:pulse 8s ease-in-out infinite}
 @keyframes pulse{50%{transform:scale(1.15)}}
 .end>*{position:relative}
-.end .fin{color:var(--mute);margin-bottom:4vh}
+.end .fin{color:var(--mute);margin-bottom:2vh}
+.end .endlogo{width:min(34vmin,220px);margin-bottom:3vh}
 .end h2{font:400 clamp(3.6rem,13vw,13rem)/.86 var(--display);text-transform:uppercase}
 .end h2 .outline{color:transparent;-webkit-text-stroke:1.5px var(--ink)}
 .end h2 em{font-style:normal;color:var(--accent)}
@@ -229,11 +242,12 @@ footer{display:flex;justify-content:space-between;padding:26px 4vw;border-top:1p
 <!-- FILM LEADER -->
 <div class="leader" id="leader" aria-hidden="true">
   <div class="ring"><div class="sweep" id="sweep"></div><div class="num" id="num">3</div></div>
+  <div class="lg"><img class="logo" src="https://ugc.production.linktr.ee/x0IZQycaQ7mUgTQqVLLc_bdjEv76cV5UzQh8M?io=true&size=avatar-v3_0" alt="Khatab logo" /></div>
   <div class="meta mono"><span>Ahmed Khatab — Showreel</span><span>Cairo · EG</span></div>
 </div>
 
 <nav class="top">
-  <a href="#top" class="brand">KHATAB<b>.</b></a>
+  <a href="#top" class="brand"><img class="logo" src="https://ugc.production.linktr.ee/x0IZQycaQ7mUgTQqVLLc_bdjEv76cV5UzQh8M?io=true&size=avatar-v3_0" alt="Khatab logo" />KHATAB<b>.</b></a>
   <ul class="mono">
     <li><a href="#work">Work</a></li>
     <li><a href="#about">About</a></li>
@@ -294,7 +308,7 @@ footer{display:flex;justify-content:space-between;padding:26px 4vw;border-top:1p
 <section id="about" class="wrap">
   <div class="about">
     <div class="portrait rv">
-      <div class="ph"><img src="https://pps.services.adobe.com/api/profile/D30AC8C2561C0E087F000101@AdobeID/image/9c439cb2-a7ae-4dc3-a3bd-bd7674b7f631/276" alt="Portrait of Ahmed Khatab" loading="lazy" /></div>
+      <div class="ph"><img src="https://pps.services.adobe.com/api/profile/D30AC8C2561C0E087F000101@AdobeID/image/9c439cb2-a7ae-4dc3-a3bd-bd7674b7f631/276" alt="Portrait of Ahmed Khatab" loading="lazy" /><span class="badge"><img class="logo" src="https://ugc.production.linktr.ee/x0IZQycaQ7mUgTQqVLLc_bdjEv76cV5UzQh8M?io=true&size=avatar-v3_0" alt="" /></span></div>
       <div class="cap mono"><span>INT. STUDIO — DAY</span><span>Cairo, EG</span></div>
     </div>
     <div class="script">
@@ -339,6 +353,7 @@ footer{display:flex;justify-content:space-between;padding:26px 4vw;border-top:1p
 
 <!-- END CARD -->
 <section class="end" id="contact">
+  <img class="logo endlogo" src="https://ugc.production.linktr.ee/x0IZQycaQ7mUgTQqVLLc_bdjEv76cV5UzQh8M?io=true&size=avatar-v3_0" alt="Khatab logo" loading="lazy" />
   <p class="fin mono">— Fin —</p>
   <h2>Let's make<br/><span class="outline">the next</span> <em>scene.</em></h2>
   <div class="ctas">
@@ -442,7 +457,7 @@ if(reduce||seen){finish()}else{
   let n=3;const start=performance.now();
   const run=t=>{const el=(t-start)/1000,cur=3-Math.floor(el*1.6);const frac=(el*1.6)%1;sweep.style.setProperty('--a',(frac*360)+'deg');
     if(cur!==n&&cur>0){n=cur;num.textContent=n}
-    if(el*1.6<3)requestAnimationFrame(run);else finish()};
+    if(el*1.6<3)requestAnimationFrame(run);else{leader.classList.add('show-logo');setTimeout(finish,1100)}};
   requestAnimationFrame(run)}
 })();
 </script>
