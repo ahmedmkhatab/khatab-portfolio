@@ -77,6 +77,17 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
+   "file": "assets/videos/tfbl-10-years.mp4",
+   "preview": "assets/previews/tfbl-10-years.mp4",
+   "cover": "assets/covers/tfbl-10-years.webp",
+   "title": "10 Years of Together For Better Life",
+   "client": "معًا لحياة أفضل · TFBL",
+   "year": 2026,
+   "type": "Anniversary motion film · 4:34"
+  },
+  {
+   "section": "films",
+   "kind": "video",
    "drive": "1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5",
    "title": "Al-Mouled Al-Nabawy",
    "client": "Target",
