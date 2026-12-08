@@ -353,29 +353,11 @@ window.PROJECTS = {
   {
    "section": "animation",
    "kind": "video",
-   "drive": "1b9YB9iHy4Nd-Xg8Rjvfg9jM0n7kRLtP9",
-   "title": "E7sasek — Music Clip",
-   "client": "E7sasek",
-   "year": 2025,
-   "type": "Music clip"
-  },
-  {
-   "section": "animation",
-   "kind": "video",
    "drive": "1_xOtSHuC9xVavjYccRzKiJuoSVVmSxCt",
    "title": "Akady — Reel 2",
    "client": "Akady",
    "year": 2025,
    "type": "Reel"
-  },
-  {
-   "section": "animation",
-   "kind": "video",
-   "drive": "1t-T7ZW2sjq8yegsfyROq_dLQMe3tCtBr",
-   "title": "Target — Reel",
-   "client": "Target",
-   "year": 2025,
-   "type": "Agency reel"
   },
   {
    "section": "animation",
