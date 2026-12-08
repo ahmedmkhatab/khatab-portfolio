@@ -7,8 +7,8 @@
    Then run:  python3 scripts/covers.py   → makes assets/covers/<id>.webp
    (a real frame from inside the video, never the black first frame)
    and assets/previews/<id>.mp4 (silent hover preview) for videos.
-   Clients: add { "name": "...", "logo": "assets/covers/<file>.webp" } to "clients"
-   (logo is optional — without it the name is shown).
+   Clients: add { "name": "...", "logo": "assets/logos/<file>.png" } to "clients"
+   (logo optional — a transparent PNG; make one with python3 scripts/logos.py <image> <name>).
    Optional per item: "cover": "assets/covers/custom.webp", "featured": true
    ===================================================================== */
 window.PROJECTS = {
@@ -891,41 +891,45 @@ window.PROJECTS = {
  "clients": [
   {
    "name": "Egyptian Cure Bank",
-   "logo": "assets/covers/1sGm_lU6lPYBSBCqdsAsPs6cdnFFUz3rA.webp"
+   "logo": "assets/logos/ecb.png"
+  },
+  {
+   "name": "Al-Baqiyat Al-Salihat",
+   "logo": "assets/logos/baqiyat.png"
   },
   {
    "name": "SIPES · SI-TECH",
-   "logo": "assets/covers/1H2_ddKtfYgKybPwK9ucKE-p3o7u2G-AV.webp"
+   "logo": "assets/logos/sipes.png"
   },
   {
    "name": "Markaship",
-   "logo": "assets/covers/1A6fiU18l4qib-7FjlfG4lJm4proVFQHb.webp"
+   "logo": "assets/logos/markaship.png",
+   "ink": true
   },
   {
    "name": "Cairo Gourmet",
-   "logo": "assets/covers/1ReEN953cqn1KV_aMpa0HZR-rCNUbUT5n.webp"
+   "logo": "assets/logos/cairo-gourmet.png",
+   "ink": true
   },
   {
    "name": "Fitova",
-   "logo": "assets/covers/1--fzkrRg6fxyx0WToi_qwXZIF6oiF5PH.webp"
+   "logo": "assets/logos/fitova.png",
+   "ink": true
   },
   {
    "name": "Aubusson Design",
-   "logo": "assets/covers/1fzxIkj2pfbazGXIcgnu5Ax0b_5qzi7_Z.webp"
+   "logo": "assets/logos/aubusson.png"
   },
   {
    "name": "Happy Home Academy",
-   "logo": "assets/covers/1p7pngi_QO7v1BDumUhuRPyZZrg2Fe91r.webp"
+   "logo": "assets/logos/happy-home.png"
   },
   {
    "name": "Target Zone",
-   "logo": "assets/covers/1WxKL15uMLU9W_74IuyEddz-i2I5IzLpD.webp"
+   "logo": "assets/logos/target-zone.png"
   },
   {
    "name": "Cure Bank For Kids"
-  },
-  {
-   "name": "Al-Baqiyat Al-Salihat"
   },
   {
    "name": "Together For Better Life"
@@ -941,6 +945,12 @@ window.PROJECTS = {
   },
   {
    "name": "TPS Zambia"
+  },
+  {
+   "name": "ISL Catering"
+  },
+  {
+   "name": "T Break"
   },
   {
    "name": "EGY Silver"
@@ -961,19 +971,34 @@ window.PROJECTS = {
    "name": "Abo El Seed"
   },
   {
+   "name": "Akady"
+  },
+  {
+   "name": "Sagmatecs"
+  },
+  {
+   "name": "Abdel Maaboud"
+  },
+  {
+   "name": "iMaserati"
+  },
+  {
    "name": "Mangia Una"
   },
   {
    "name": "Palestine Cola"
   },
   {
-   "name": "Sokoon"
+   "name": "POA"
   },
   {
-   "name": "Elaf"
+   "name": "Wed Edris"
   },
   {
-   "name": "El Yusser"
+   "name": "E7sasek"
+  },
+  {
+   "name": "IRTH"
   },
   {
    "name": "Valore"
@@ -982,10 +1007,58 @@ window.PROJECTS = {
    "name": "Bella"
   },
   {
+   "name": "7areef"
+  },
+  {
+   "name": "Base"
+  },
+  {
+   "name": "Aura"
+  },
+  {
+   "name": "Coral"
+  },
+  {
    "name": "Baroon"
   },
   {
+   "name": "Sokoon"
+  },
+  {
+   "name": "Lem Contracting"
+  },
+  {
+   "name": "Elaf"
+  },
+  {
+   "name": "El Yusser"
+  },
+  {
    "name": "Saudi Sports Academies Forum"
+  },
+  {
+   "name": "4Sure Events"
+  },
+  {
+   "name": "AW Cooling"
+  },
+  {
+   "name": "Nova Medical"
+  },
+  {
+   "name": "Kady Derm"
+  },
+  {
+   "name": "24 Clinic"
+  },
+  {
+   "name": "Best Blend"
+  },
+  {
+   "name": "Scale"
+  },
+  {
+   "name": "Vitals"
   }
  ]
 };

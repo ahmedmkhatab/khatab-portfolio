@@ -64,7 +64,7 @@ button{font:inherit;color:inherit}
 .nav{position:fixed;top:0;left:0;right:0;z-index:80;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px var(--pad);transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
 .nav.solid{background:rgba(11,11,12,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
 .brand{display:flex;align-items:center;gap:10px;font:400 1.35rem var(--display);letter-spacing:.04em}
-.brand img{width:40px;height:40px}
+.brand img{width:42px;height:42px;border-radius:50%;mix-blend-mode:normal;border:1px solid rgba(217,180,108,.55);padding:2px;background:#0b0b0c}
 .brand b{color:var(--gold)}
 .nav ul{display:flex;gap:30px;list-style:none}
 .nav ul a{color:var(--soft);transition:color .3s}
@@ -164,16 +164,20 @@ button{font:inherit;color:inherit}
 .more{display:flex;justify-content:center;margin-top:28px}
 .archive{display:flex;justify-content:center;margin-top:-30px}
 
-/* ---------- CLIENTS ---------- */
-.logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px;margin-bottom:22px}
-.logo-card{position:relative;aspect-ratio:1/1;border-radius:10px;background:var(--card);overflow:hidden;border:1px solid var(--line)}
-.logo-card span{position:absolute;left:0;right:0;bottom:0;padding:8px 10px;background:linear-gradient(to top,rgba(0,0,0,.75),transparent);font:500 .72rem var(--mono);letter-spacing:.08em;text-transform:uppercase;opacity:0;transition:opacity .3s}
-.logo-card:hover span{opacity:1}
-.logo-card img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
-.logo-card:hover img{transform:scale(1.05)}
-.names{display:flex;flex-wrap:wrap;gap:10px}
-.names span{padding:10px 16px;border:1px solid var(--line);border-radius:99px;color:var(--soft);background:var(--bg2);font-size:.95rem;transition:border-color .3s,color .3s}
-.names span:hover{border-color:var(--gold);color:var(--ink)}
+/* ---------- CLIENTS (light band, logos with no boxes) ---------- */
+#clients{background:#efeae1;color:#141414;padding-top:clamp(70px,14vh,150px)}
+#clients .shead{border-color:#d6cfc2}
+#clients .shead h2 em{color:#9c7a33}
+#clients .shead p{color:#4f4a42}
+.logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));border-top:1px solid #d6cfc2;border-left:1px solid #d6cfc2;margin-bottom:clamp(28px,6vh,50px)}
+.logo-cell{position:relative;aspect-ratio:3/2;display:grid;place-items:center;padding:clamp(16px,2.4vw,30px);border-right:1px solid #d6cfc2;border-bottom:1px solid #d6cfc2;overflow:hidden;min-width:0}
+.logo-cell img{width:100%;height:100%;object-fit:contain;filter:grayscale(1);opacity:.8;transition:filter .4s,opacity .4s,transform .5s var(--ease)}
+.logo-cell:hover img{filter:none;opacity:1;transform:scale(1.04)}
+.logo-cell.ink img{filter:brightness(0);opacity:.78}
+.logo-cell.ink:hover img{filter:brightness(0);opacity:1}
+.logo-cell.word span{font:400 clamp(1.05rem,1.6vw,1.45rem)/1.1 var(--display);letter-spacing:.03em;text-transform:uppercase;text-align:center;color:#2a2722;transition:color .3s}
+.logo-cell.word:hover span{color:#9c7a33}
+.names{display:none}
 
 /* ---------- ABOUT ---------- */
 .about{display:grid;grid-template-columns:minmax(260px,4fr) 7fr;gap:clamp(30px,6vw,90px);align-items:start}
@@ -342,13 +346,13 @@ footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;paddin
   <div class="archive"><a class="btn" href="https://www.behance.net/ahmed-khatab" target="_blank" rel="noopener">Full archive on Behance ↗</a></div>
 </section>
 
-<section class="wrap" id="clients" style="padding-top:0">
+<section class="wrap" id="clients">
   <div class="shead rv"><h2>Clients &<br/><em>Collaborators</em></h2><p>Brands, charities and companies I've designed and animated for — in-house at Target and as a freelancer.</p></div>
   <div class="logos rv" id="logos"></div>
   <div class="names rv" id="names"></div>
 </section>
 
-<section class="wrap" id="about" style="padding-top:0">
+<section class="wrap" id="about">
   <div class="shead rv"><h2>About<br/><em>Me</em></h2><p>Ahmed Mosad Khatab — أحمد مسعد خطاب</p></div>
   <div class="about">
     <div class="portrait rv">
@@ -489,8 +493,7 @@ const so=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return
 document.querySelectorAll('.rsec').forEach(s=>so.observe(s));
 
 /* CLIENTS */
-$('#logos').innerHTML=P.clients.filter(c=>c.logo).map(c=>`<div class="logo-card" title="${c.name}"><img src="${c.logo}" alt="${c.name}" loading="lazy"><span>${c.name}</span></div>`).join('');
-$('#names').innerHTML=P.clients.filter(c=>!c.logo).map(c=>`<span>${c.name}</span>`).join('');
+$('#logos').innerHTML=P.clients.map(c=>c.logo?`<div class="logo-cell${c.ink?' ink':''}" title="${c.name}"><img src="${c.logo}" alt="${c.name}" loading="lazy"></div>`:`<div class="logo-cell word" title="${c.name}"><span>${c.name}</span></div>`).join('');
 
 /* LIGHTBOX */
 const lb=$('#lb'),lbm=$('#lbm');let cur=-1;
