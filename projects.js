@@ -331,7 +331,7 @@ window.PROJECTS = {
    "year": 2025,
    "type": "Case study · Behance",
    "url": "https://www.behance.net/gallery/254853511/Al-Mouled-Al-Nabawy-(AI-Project)",
-   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/0c1a62254853511.Y3JvcCwyNDI3LDE4OTgsOTYsOTY.webp"
+   "cover": "assets/covers/1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5.webp"
   },
   {
    "section": "animation",
@@ -396,15 +396,6 @@ window.PROJECTS = {
   {
    "section": "animation",
    "kind": "video",
-   "drive": "1Y_2daUZFP06YlU9IWvfFOhRYtTktXoSs",
-   "title": "Wed Edris",
-   "client": "Wed Edris",
-   "year": 2025,
-   "type": "2D animation"
-  },
-  {
-   "section": "animation",
-   "kind": "video",
    "drive": "1_xOtSHuC9xVavjYccRzKiJuoSVVmSxCt",
    "title": "Akady — Reel 2",
    "client": "Akady",
@@ -419,7 +410,7 @@ window.PROJECTS = {
    "year": 2023,
    "type": "Case study · Behance",
    "url": "https://www.behance.net/gallery/187473771/Mary-Anning-_-",
-   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/669ea3187473771.Y3JvcCwxNDAwLDEwOTUsMCww.webp"
+   "cover": "assets/covers/1aGchsZm7sXBFdxEIynyEt3FZ73w4QEdy.webp"
   },
   {
    "section": "logo",
@@ -735,7 +726,7 @@ window.PROJECTS = {
    "year": 2022,
    "type": "2D design · Behance",
    "url": "https://www.behance.net/gallery/142124365/ITI-Graduation-Project-(2D-Design-Track)-GODWIT",
-   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/b967a7142124365.Y3JvcCwyNTU2LDIwMDAsMTIwLDA.webp"
+   "cover": "assets/covers/behance-godwit.webp"
   },
   {
    "section": "brand",
@@ -745,7 +736,7 @@ window.PROJECTS = {
    "year": 2022,
    "type": "Editorial · Behance",
    "url": "https://www.behance.net/gallery/142634833/Otaku-magazine-pamphlet-and-calendar",
-   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/b6476d142634833.Y3JvcCwyNTU2LDIwMDAsMTIwLDA.webp"
+   "cover": "assets/covers/behance-otaku.webp"
   },
   {
    "section": "brand",
@@ -755,7 +746,7 @@ window.PROJECTS = {
    "year": 2022,
    "type": "Rebranding · Behance",
    "url": "https://www.behance.net/gallery/134937433/Grand-egyptien-museum-rebranding",
-   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/5f57bd134937433.Y3JvcCwyMjAxLDE3MjEsMCww.jpg"
+   "cover": "assets/covers/behance-gem.webp"
   },
   {
    "section": "brand",
@@ -765,7 +756,7 @@ window.PROJECTS = {
    "year": 2023,
    "type": "Web design · Behance",
    "url": "https://www.behance.net/gallery/183856723/Nova-Medical-Web-Design-Development",
-   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/3879af183856723.Y3JvcCwyODAwLDIxOTAsMCww.webp"
+   "cover": "assets/covers/behance-nova.webp"
   },
   {
    "section": "social",
@@ -1039,7 +1030,7 @@ window.PROJECTS = {
    "year": 2024,
    "type": "Social visuals · Behance",
    "url": "https://www.behance.net/gallery/189075909/Wed-Edris-Social-Media-Visuals",
-   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/66b274189075909.6ad9d0a12b0a2.webp"
+   "cover": "assets/covers/behance-wededris.webp"
   },
   {
    "section": "social",
@@ -1049,7 +1040,7 @@ window.PROJECTS = {
    "year": 2024,
    "type": "Social visuals · Behance",
    "url": "https://www.behance.net/gallery/190215621/IRTH-Competition-Social-Media-Visuals",
-   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/644f26190215621.Y3JvcCwxMDEwLDc5MCwxNTUsMA.webp"
+   "cover": "assets/covers/behance-irth.webp"
   },
   {
    "section": "illustration",

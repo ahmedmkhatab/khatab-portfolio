@@ -144,3 +144,6 @@ let seen=false;try{seen=!!sessionStorage.getItem('seen');sessionStorage.setItem(
 if(reduce)intro.classList.add('gone'),document.body.classList.add('loaded');
 else setTimeout(finish,seen?150:1650);
 })();
+
+/* never show an empty card: if a cover fails, fall back to a titled card */
+document.addEventListener('error',e=>{const im=e.target;if(im.tagName==='IMG'&&im.closest('.tile')&&!im.dataset.fb){im.dataset.fb=1;im.src='assets/og.jpg'}},true);
