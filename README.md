@@ -1,7 +1,20 @@
 # Ahmed Khatab — Portfolio
 
-One-file cinematic portfolio (`index.html`) — deployed on Vercel from this repo.
+Static site (`index.html` + `projects.js` + `assets/`), deployed on Vercel from `main` — every push goes live in about a minute.
 
-- Edit projects / clients: the `work` and `clients` arrays at the top of the `<script>` in `index.html`.
-- Put your own images and videos in `assets/` and point `img:` to them (e.g. `assets/ecb.jpg`).
-- Every push to `main` redeploys automatically.
+## Add a project
+1. Share the file on Google Drive as "Anyone with the link".
+2. Add an item to `items` in `projects.js`:
+   ```js
+   { "section": "films", "kind": "video", "drive": "<Drive file id>",
+     "title": "…", "client": "…", "year": 2026, "type": "Commercial" }
+   ```
+   `section`: films · animation · logo · brand · social · illustration
+   `kind`: video · image · pdf · link (link needs `url` + `cover`)
+3. Run `python3 scripts/covers.py` — it makes a real cover from inside the video
+   (never the black first frame) in `assets/covers/` and a 5-second silent hover
+   preview in `assets/previews/`. Images and PDFs get a cover too.
+4. Commit and push.
+
+## Add a client
+Add `{ "name": "…", "logo": "assets/covers/<file>.webp" }` to `clients` (logo optional).

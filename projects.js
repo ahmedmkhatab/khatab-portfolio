@@ -1,0 +1,991 @@
+/* =====================================================================
+   PROJECTS — the only file you need to edit to add work.
+   Add an item to "items":
+     { "section": "films", "kind": "video", "drive": "<Google Drive file id>",
+       "title": "...", "client": "...", "year": 2026, "type": "Commercial" }
+   kind: video | image | pdf | link   (link needs "url" and "cover")
+   Then run:  python3 scripts/covers.py   → makes assets/covers/<id>.webp
+   (a real frame from inside the video, never the black first frame)
+   and assets/previews/<id>.mp4 (silent hover preview) for videos.
+   Clients: add { "name": "...", "logo": "assets/covers/<file>.webp" } to "clients"
+   (logo is optional — without it the name is shown).
+   Optional per item: "cover": "assets/covers/custom.webp", "featured": true
+   ===================================================================== */
+window.PROJECTS = {
+ "sections": [
+  {
+   "key": "films",
+   "title": "Films & Commercials",
+   "sub": "AI films, cause films, product ads and reels.",
+   "layout": "wide"
+  },
+  {
+   "key": "animation",
+   "title": "2D Animation & Storytelling",
+   "sub": "Character animation, animatics and music clips.",
+   "layout": "wide"
+  },
+  {
+   "key": "logo",
+   "title": "Logo Motion",
+   "sub": "Logo animations, intros and outros.",
+   "layout": "square"
+  },
+  {
+   "key": "brand",
+   "title": "Branding, Packaging & Print",
+   "sub": "Identities, packaging, editorial, company profiles, web and print.",
+   "layout": "doc"
+  },
+  {
+   "key": "social",
+   "title": "Social & Key Visuals",
+   "sub": "Campaign key visuals, occasions and social posts.",
+   "layout": "portrait"
+  },
+  {
+   "key": "illustration",
+   "title": "Illustration & Characters",
+   "sub": "Characters, environments, style frames and storyboards.",
+   "layout": "doc"
+  }
+ ],
+ "items": [
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1eawlH8642Wb2sD2BcZa1m_sFlyCoFxiO",
+   "title": "15 Years of Egyptian Cure Bank",
+   "client": "Egyptian Cure Bank",
+   "year": 2025,
+   "type": "Anniversary film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5",
+   "title": "Al-Mouled Al-Nabawy",
+   "client": "Target",
+   "year": 2025,
+   "type": "AI film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1XsBFF00qW43cvGJ9c4iSGC8aSKrz9QcK",
+   "title": "Egyptian Cure Bank — Film 2",
+   "client": "Egyptian Cure Bank",
+   "year": 2025,
+   "type": "Cause film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1KVTijNcoLZk-cO7To7wFBEBO0TsY_Ga1",
+   "title": "Egyptian Cure Bank — Film 3",
+   "client": "Egyptian Cure Bank",
+   "year": 2025,
+   "type": "Cause film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1eWQ3J3GgTNIpNddQJpe0jZOVdCwR4Evc",
+   "title": "Together For Better Life — Film 2",
+   "client": "Together For Better Life",
+   "year": 2025,
+   "type": "Cause film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1CeGV_h85l0IXoLp8xTceLTJNKsc-htH1",
+   "title": "Together For Better Life — Film 1",
+   "client": "Together For Better Life",
+   "year": 2025,
+   "type": "Cause film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1O-76wH4RtpddyvkDT7znAEjyI5CtEe6s",
+   "title": "Al-Baqiyat Al-Salihat — Film 2",
+   "client": "Al-Baqiyat Al-Salihat",
+   "year": 2025,
+   "type": "Cause film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1vijJveiEuuQZEHYWI_9KleWa6rOvSKTS",
+   "title": "Al-Baqiyat Al-Salihat — Film 1",
+   "client": "Al-Baqiyat Al-Salihat",
+   "year": 2024,
+   "type": "Cause film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1fCb1sVRhL4-5QZNsIR8wyShPd7QwFbw5",
+   "title": "SIPES Retail Activation",
+   "client": "SIPES",
+   "year": 2025,
+   "type": "Activation film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1zn88HAvw2hEQH68YCnF98Mvmlap8ih5I",
+   "title": "SIPES — Brand Film",
+   "client": "SIPES",
+   "year": 2025,
+   "type": "Commercial"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1xMb9SCg2mBJDnWkxOe4dMiDArGQK--O3",
+   "title": "SIPES — Winner Announcement",
+   "client": "SIPES",
+   "year": 2025,
+   "type": "Campaign video"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "19fTehb-qFkokftxlwT80ptvRwmrROYRn",
+   "title": "SAG — MG Service",
+   "client": "SAG",
+   "year": 2025,
+   "type": "Commercial"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1fCRWnWVB23s3psWpABQb_lkFPua0uVSp",
+   "title": "Egyptian Cure Bank — Video 1",
+   "client": "Egyptian Cure Bank",
+   "year": 2025,
+   "type": "Motion video"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1p4olJXfWmFReXuDPVdpYqZyiorRaNG4J",
+   "title": "Egyptian Cure Bank — Video 3",
+   "client": "Egyptian Cure Bank",
+   "year": 2025,
+   "type": "Motion video"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1FLqn4Kn1_wDmflHn1Wv_uX4Gwhtkh7p2",
+   "title": "Markaship — Reel",
+   "client": "Markaship",
+   "year": 2025,
+   "type": "Reel"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1SQ9c2B5tjOnGKje0qcIvGgSCuRWt3MRJ",
+   "title": "Markaship — Step by Step",
+   "client": "Markaship",
+   "year": 2025,
+   "type": "Explainer"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1Z3JwSPRnBYE7LVMIVyHVpg9FfNWVyggI",
+   "title": "Arabiata Kuwait — Reel",
+   "client": "Arabiata Kuwait",
+   "year": 2025,
+   "type": "Food reel"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1ae9YrGhi_FG9CyTgw5bEWzqxWnkB9EiS",
+   "title": "Qaid — Film 2",
+   "client": "Qaid",
+   "year": 2025,
+   "type": "Commercial"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1XDhq4xKwCdUfQSCMR_ty5lwf3DtcieNN",
+   "title": "Abo El Seed — Reel",
+   "client": "Abo El Seed",
+   "year": 2025,
+   "type": "Reel"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1TuuGW6t1E25suthDlVqfuV5VH9bwYmEg",
+   "title": "Aldora — Video 4",
+   "client": "Aldora",
+   "year": 2025,
+   "type": "Motion video"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1IgoeNO8IBNQTagpfBBAfw6yfLaoqmr4D",
+   "title": "Mangia Una",
+   "client": "Mangia Una",
+   "year": 2025,
+   "type": "Food film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1W95A_rbFrf7PG4EZbSWxvqanrC-wHpZ6",
+   "title": "FTTH",
+   "client": "Telecom",
+   "year": 2025,
+   "type": "Explainer"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1ydoatblcigs6GxQ4ce65TEpGo_zzsA01",
+   "title": "Palestine Cola — Reel",
+   "client": "Palestine Cola",
+   "year": 2025,
+   "type": "Product reel"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1fVn13tamynP0aJTHTk3I07_72pTV5faX",
+   "title": "POA Showreel",
+   "client": "POA",
+   "year": 2024,
+   "type": "Showreel"
+  },
+  {
+   "section": "films",
+   "kind": "link",
+   "title": "Al-Mouled Al-Nabawy — Case Study",
+   "client": "Target",
+   "year": 2025,
+   "type": "Case study · Behance",
+   "url": "https://www.behance.net/gallery/254853511/Al-Mouled-Al-Nabawy-(AI-Project)",
+   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/0c1a62254853511.Y3JvcCwyNDI3LDE4OTgsOTYsOTY.png"
+  },
+  {
+   "section": "animation",
+   "kind": "video",
+   "drive": "1IirLahZ3pLg44drZM4zzmi34vRxncRYV",
+   "title": "Mary Anning — ماري أنينج",
+   "client": "ITI",
+   "year": 2025,
+   "type": "2D animation"
+  },
+  {
+   "section": "animation",
+   "kind": "video",
+   "drive": "1aGchsZm7sXBFdxEIynyEt3FZ73w4QEdy",
+   "title": "Mary Anning — Animatic",
+   "client": "ITI",
+   "year": 2025,
+   "type": "Animatic"
+  },
+  {
+   "section": "animation",
+   "kind": "video",
+   "drive": "1Y_2daUZFP06YlU9IWvfFOhRYtTktXoSs",
+   "title": "Wed Edris",
+   "client": "Wed Edris",
+   "year": 2025,
+   "type": "2D animation"
+  },
+  {
+   "section": "animation",
+   "kind": "video",
+   "drive": "1b9YB9iHy4Nd-Xg8Rjvfg9jM0n7kRLtP9",
+   "title": "E7sasek — Music Clip",
+   "client": "E7sasek",
+   "year": 2025,
+   "type": "Music clip"
+  },
+  {
+   "section": "animation",
+   "kind": "video",
+   "drive": "1_xOtSHuC9xVavjYccRzKiJuoSVVmSxCt",
+   "title": "Akady — Reel 2",
+   "client": "Akady",
+   "year": 2025,
+   "type": "Reel"
+  },
+  {
+   "section": "animation",
+   "kind": "video",
+   "drive": "1t-T7ZW2sjq8yegsfyROq_dLQMe3tCtBr",
+   "title": "Target — Reel",
+   "client": "Target",
+   "year": 2025,
+   "type": "Agency reel"
+  },
+  {
+   "section": "animation",
+   "kind": "link",
+   "title": "Mary Anning — Case Study",
+   "client": "ITI",
+   "year": 2023,
+   "type": "Case study · Behance",
+   "url": "https://www.behance.net/gallery/187473771/Mary-Anning-_-",
+   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/669ea3187473771.Y3JvcCwxNDAwLDEwOTUsMCww.png"
+  },
+  {
+   "section": "logo",
+   "kind": "video",
+   "drive": "1sGm_lU6lPYBSBCqdsAsPs6cdnFFUz3rA",
+   "title": "Egyptian Cure Bank",
+   "client": "Egyptian Cure Bank",
+   "year": 2025,
+   "type": "Logo motion"
+  },
+  {
+   "section": "logo",
+   "kind": "video",
+   "drive": "1ReEN953cqn1KV_aMpa0HZR-rCNUbUT5n",
+   "title": "Cairo Gourmet",
+   "client": "Cairo Gourmet",
+   "year": 2025,
+   "type": "Logo motion"
+  },
+  {
+   "section": "logo",
+   "kind": "video",
+   "drive": "1H2_ddKtfYgKybPwK9ucKE-p3o7u2G-AV",
+   "title": "SIPES",
+   "client": "SIPES",
+   "year": 2025,
+   "type": "Outro"
+  },
+  {
+   "section": "logo",
+   "kind": "video",
+   "drive": "1--fzkrRg6fxyx0WToi_qwXZIF6oiF5PH",
+   "title": "Fitova",
+   "client": "Fitova",
+   "year": 2025,
+   "type": "Logo motion"
+  },
+  {
+   "section": "logo",
+   "kind": "video",
+   "drive": "1A6fiU18l4qib-7FjlfG4lJm4proVFQHb",
+   "title": "Markaship",
+   "client": "Markaship",
+   "year": 2025,
+   "type": "Outro"
+  },
+  {
+   "section": "logo",
+   "kind": "video",
+   "drive": "1fzxIkj2pfbazGXIcgnu5Ax0b_5qzi7_Z",
+   "title": "Aubusson Design",
+   "client": "Aubusson Design",
+   "year": 2025,
+   "type": "Outro"
+  },
+  {
+   "section": "logo",
+   "kind": "video",
+   "drive": "1p7pngi_QO7v1BDumUhuRPyZZrg2Fe91r",
+   "title": "Happy Home Academy",
+   "client": "Happy Home Academy",
+   "year": 2025,
+   "type": "Logo motion"
+  },
+  {
+   "section": "logo",
+   "kind": "video",
+   "drive": "1WxKL15uMLU9W_74IuyEddz-i2I5IzLpD",
+   "title": "Target Zone",
+   "client": "Target Zone",
+   "year": 2024,
+   "type": "Logo motion"
+  },
+  {
+   "section": "brand",
+   "kind": "pdf",
+   "drive": "1yB1xXFJANiELG1hvNUY9cHZOOIGwugIh",
+   "title": "Valore",
+   "client": "Valore",
+   "year": 2024,
+   "type": "Branding"
+  },
+  {
+   "section": "brand",
+   "kind": "pdf",
+   "drive": "1dz8fG3Vqp8yFsmx8-b2UTPENq0_sIo_K",
+   "title": "Bella",
+   "client": "Bella",
+   "year": 2023,
+   "type": "Branding"
+  },
+  {
+   "section": "brand",
+   "kind": "pdf",
+   "drive": "1WZwt0djofVVYV0AfFVS9AcycrVbwXoOA",
+   "title": "7areef",
+   "client": "7areef",
+   "year": 2024,
+   "type": "Logo & branding"
+  },
+  {
+   "section": "brand",
+   "kind": "pdf",
+   "drive": "1slgHTTnHLgk2k7gJkvNnO9EibgF7Thgo",
+   "title": "Base",
+   "client": "Base",
+   "year": 2024,
+   "type": "Logo & branding"
+  },
+  {
+   "section": "brand",
+   "kind": "pdf",
+   "drive": "1E2uZhBmcRsqZe197t3Uub3qqz-hOW_KA",
+   "title": "Aura",
+   "client": "Aura",
+   "year": 2024,
+   "type": "Packaging"
+  },
+  {
+   "section": "brand",
+   "kind": "pdf",
+   "drive": "1FkLYcWzOP6BdGEktFmwaxIFDhzqtZr3F",
+   "title": "Coral",
+   "client": "Coral",
+   "year": 2024,
+   "type": "Packaging"
+  },
+  {
+   "section": "brand",
+   "kind": "pdf",
+   "drive": "1Pc4KxwkuQ3UT_XUrYMHwZehefP1rcdfx",
+   "title": "Baroon",
+   "client": "Baroon",
+   "year": 2024,
+   "type": "Packaging"
+  },
+  {
+   "section": "brand",
+   "kind": "pdf",
+   "drive": "1H5Zu_bVQRbNWGochXSmC2Er8reHtH2F1",
+   "title": "Baroon — Menu",
+   "client": "Baroon",
+   "year": 2024,
+   "type": "Menu"
+  },
+  {
+   "section": "brand",
+   "kind": "pdf",
+   "drive": "1L7aK_UR-ufYuHaj4BObmfPmh6fXkq-64",
+   "title": "Sokoon",
+   "client": "Sokoon",
+   "year": 2025,
+   "type": "Company profile"
+  },
+  {
+   "section": "brand",
+   "kind": "pdf",
+   "drive": "17oemhSMNbioLwDQwpC1bFlT0oJsnBBDi",
+   "title": "Sokoon Al-Hamra 119",
+   "client": "Sokoon",
+   "year": 2025,
+   "type": "Brochure"
+  },
+  {
+   "section": "brand",
+   "kind": "pdf",
+   "drive": "13JAursQ13IA2Eg7NT3OqZtswbdfKhQUL",
+   "title": "Lem Contracting",
+   "client": "Lem",
+   "year": 2025,
+   "type": "Company profile"
+  },
+  {
+   "section": "brand",
+   "kind": "pdf",
+   "drive": "1x6_-BQP8N-_fqL4MEgvzZr51qhWTvyM6",
+   "title": "Elaf",
+   "client": "Elaf",
+   "year": 2024,
+   "type": "Company profile"
+  },
+  {
+   "section": "brand",
+   "kind": "pdf",
+   "drive": "1JpVjit50X6K_r0wRA_rFc_9WuT4EMfT-",
+   "title": "El Yusser",
+   "client": "El Yusser",
+   "year": 2024,
+   "type": "Company profile"
+  },
+  {
+   "section": "brand",
+   "kind": "pdf",
+   "drive": "1yTvdHI-AP6pd-46m_jsGJLef_ktf05hc",
+   "title": "Aldora",
+   "client": "Aldora",
+   "year": 2024,
+   "type": "Brochure"
+  },
+  {
+   "section": "brand",
+   "kind": "pdf",
+   "drive": "1IYCUfsQd93wrZnnhhBezki4vrS-WSFhj",
+   "title": "Saudi Sports Academies Forum",
+   "client": "Saudi Sports Academies Forum",
+   "year": 2025,
+   "type": "Event identity"
+  },
+  {
+   "section": "brand",
+   "kind": "pdf",
+   "drive": "1J02DhVTi5Pi7L7zP6RxME7E4f8Tv6hAW",
+   "title": "4Sure Events",
+   "client": "4Sure",
+   "year": 2023,
+   "type": "Presentation"
+  },
+  {
+   "section": "brand",
+   "kind": "pdf",
+   "drive": "1o8pselLWMKlBuR6F1THOhgBfuaEPHMc5",
+   "title": "AW Cooling",
+   "client": "AW Cooling",
+   "year": 2023,
+   "type": "Presentation"
+  },
+  {
+   "section": "brand",
+   "kind": "pdf",
+   "drive": "1rPlBuG3ytoYvdzY8YymtiTD7yN0jjucS",
+   "title": "Roll-up",
+   "client": "Print",
+   "year": 2024,
+   "type": "Print"
+  },
+  {
+   "section": "brand",
+   "kind": "link",
+   "title": "GODWIT — ITI Graduation",
+   "client": "ITI",
+   "year": 2022,
+   "type": "2D design · Behance",
+   "url": "https://www.behance.net/gallery/142124365/ITI-Graduation-Project-(2D-Design-Track)-GODWIT",
+   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/b967a7142124365.Y3JvcCwyNTU2LDIwMDAsMTIwLDA.png"
+  },
+  {
+   "section": "brand",
+   "kind": "link",
+   "title": "Otaku Magazine",
+   "client": "Personal",
+   "year": 2022,
+   "type": "Editorial · Behance",
+   "url": "https://www.behance.net/gallery/142634833/Otaku-magazine-pamphlet-and-calendar",
+   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/b6476d142634833.Y3JvcCwyNTU2LDIwMDAsMTIwLDA.png"
+  },
+  {
+   "section": "brand",
+   "kind": "link",
+   "title": "Grand Egyptian Museum",
+   "client": "Concept",
+   "year": 2022,
+   "type": "Rebranding · Behance",
+   "url": "https://www.behance.net/gallery/134937433/Grand-egyptien-museum-rebranding",
+   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/5f57bd134937433.Y3JvcCwyMjAxLDE3MjEsMCww.jpg"
+  },
+  {
+   "section": "brand",
+   "kind": "link",
+   "title": "Nova Medical",
+   "client": "Nova Medical",
+   "year": 2023,
+   "type": "Web design · Behance",
+   "url": "https://www.behance.net/gallery/183856723/Nova-Medical-Web-Design-Development",
+   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/3879af183856723.Y3JvcCwyODAwLDIxOTAsMCww.png"
+  },
+  {
+   "section": "social",
+   "kind": "image",
+   "drive": "1GsqFwSFuKMyF96fKOLFx0w6hPz7cajTu",
+   "title": "Happy New Year",
+   "client": "Key visual",
+   "year": 2025,
+   "type": "Key visual"
+  },
+  {
+   "section": "social",
+   "kind": "image",
+   "drive": "1TReQfEyMxRvFY69V9XsosxFZOxHlskxY",
+   "title": "Aldora",
+   "client": "Aldora",
+   "year": 2024,
+   "type": "Social"
+  },
+  {
+   "section": "social",
+   "kind": "image",
+   "drive": "1OyMDAv8BL3wDqjr4EvqZ5CCJo5nYtiv5",
+   "title": "SAG — 01",
+   "client": "SAG",
+   "year": 2024,
+   "type": "Social"
+  },
+  {
+   "section": "social",
+   "kind": "image",
+   "drive": "1Uu10uWF7vVvcLXslv3Ynwts7Hu4L89V3",
+   "title": "SAG — 02",
+   "client": "SAG",
+   "year": 2024,
+   "type": "Social"
+  },
+  {
+   "section": "social",
+   "kind": "image",
+   "drive": "1q1_FNeNcz__Cq_Em8En4dTdzz97m0UES",
+   "title": "SAG — 03",
+   "client": "SAG",
+   "year": 2024,
+   "type": "Social"
+  },
+  {
+   "section": "social",
+   "kind": "image",
+   "drive": "1-SYI5O4KHRaK7FFxAPcaeReOb0tpwSho",
+   "title": "Target — 6 October",
+   "client": "Target",
+   "year": 2024,
+   "type": "Occasion"
+  },
+  {
+   "section": "social",
+   "kind": "image",
+   "drive": "1gJ0pV8J_EAS_D_ZDa1XndMjlz5xU_yen",
+   "title": "Brown Sofa Chair",
+   "client": "Furniture",
+   "year": 2024,
+   "type": "Product"
+  },
+  {
+   "section": "social",
+   "kind": "image",
+   "drive": "1qhDz3pO6dTo8kpD2txBO_gUYWK8OGF_8",
+   "title": "Eid — 01",
+   "client": "Occasion",
+   "year": 2024,
+   "type": "Occasion"
+  },
+  {
+   "section": "social",
+   "kind": "image",
+   "drive": "1ZgbLa2WAUw1lC09MLqkH33FKradlzfpj",
+   "title": "Eid — 02",
+   "client": "Occasion",
+   "year": 2024,
+   "type": "Occasion"
+  },
+  {
+   "section": "social",
+   "kind": "image",
+   "drive": "1lhak9GE_J9SdzmJA05xTGhyNPISYWMm8",
+   "title": "Aldora — Visual One",
+   "client": "Aldora",
+   "year": 2024,
+   "type": "Key visual"
+  },
+  {
+   "section": "social",
+   "kind": "image",
+   "drive": "1aC1QBRpXi8N_kdrOHLg31M62WVUs7sMv",
+   "title": "Visual Two",
+   "client": "Aldora",
+   "year": 2024,
+   "type": "Key visual"
+  },
+  {
+   "section": "social",
+   "kind": "image",
+   "drive": "1A4c0YRzfXXTY9aEkmZIwNwgPT7smuFu3",
+   "title": "Visual Three",
+   "client": "Aldora",
+   "year": 2024,
+   "type": "Key visual"
+  },
+  {
+   "section": "social",
+   "kind": "image",
+   "drive": "1aueZSZBHvlhDYG0NvQLfaJ6HMLvQHDSB",
+   "title": "Visual Four",
+   "client": "Aldora",
+   "year": 2024,
+   "type": "Key visual"
+  },
+  {
+   "section": "social",
+   "kind": "image",
+   "drive": "1KiijRtMy3arXhHaKB6MXriWqSHhiu0o7",
+   "title": "Sham El Nessim",
+   "client": "Occasion",
+   "year": 2024,
+   "type": "Occasion"
+  },
+  {
+   "section": "social",
+   "kind": "image",
+   "drive": "1Y5kiDU7Vkg8uMMmaUOSFsSQm1_5zcu8k",
+   "title": "10% Offer",
+   "client": "Campaign",
+   "year": 2024,
+   "type": "Campaign"
+  },
+  {
+   "section": "social",
+   "kind": "image",
+   "drive": "1FX5SVsCDW_GO9yizqxcUKimfa3JApQbz",
+   "title": "Ramadan",
+   "client": "Occasion",
+   "year": 2024,
+   "type": "Occasion"
+  },
+  {
+   "section": "social",
+   "kind": "link",
+   "title": "Wed Edris",
+   "client": "Wed Edris",
+   "year": 2024,
+   "type": "Social visuals · Behance",
+   "url": "https://www.behance.net/gallery/189075909/Wed-Edris-Social-Media-Visuals",
+   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/66b274189075909.6ad9d0a12b0a2.png"
+  },
+  {
+   "section": "social",
+   "kind": "link",
+   "title": "IRTH Competition",
+   "client": "IRTH",
+   "year": 2024,
+   "type": "Social visuals · Behance",
+   "url": "https://www.behance.net/gallery/190215621/IRTH-Competition-Social-Media-Visuals",
+   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/644f26190215621.Y3JvcCwxMDEwLDc5MCwxNTUsMA.png"
+  },
+  {
+   "section": "illustration",
+   "kind": "image",
+   "drive": "1m8YpS4XFMSBTRN_ThtMDsN__hpPV0Z1O",
+   "title": "Character Line-up",
+   "client": "ITI",
+   "year": 2023,
+   "type": "Characters"
+  },
+  {
+   "section": "illustration",
+   "kind": "image",
+   "drive": "1cr54jjraWo4y1Qz2Kh-lagWYjrMWuftP",
+   "title": "Character 01",
+   "client": "ITI",
+   "year": 2023,
+   "type": "Characters"
+  },
+  {
+   "section": "illustration",
+   "kind": "image",
+   "drive": "1cNFSJfcu9Yoa0a5Lqi3ZHgx7qSJFuWwh",
+   "title": "Character 02",
+   "client": "ITI",
+   "year": 2023,
+   "type": "Characters"
+  },
+  {
+   "section": "illustration",
+   "kind": "image",
+   "drive": "1F9z55Q5QfSjOeuKj9bp7-2Hjnie9ulls",
+   "title": "Style Frame — CT",
+   "client": "ITI",
+   "year": 2023,
+   "type": "Style frame"
+  },
+  {
+   "section": "illustration",
+   "kind": "image",
+   "drive": "14oXEcnKg83aPn_ftJLtfpZX_b8f-oq-b",
+   "title": "Style Frame",
+   "client": "ITI",
+   "year": 2023,
+   "type": "Style frame"
+  },
+  {
+   "section": "illustration",
+   "kind": "image",
+   "drive": "1HoriosUg-cx1NrWqMQeaCm5oMXHbgaZF",
+   "title": "Environment — Color",
+   "client": "ITI",
+   "year": 2023,
+   "type": "Environment"
+  },
+  {
+   "section": "illustration",
+   "kind": "image",
+   "drive": "1vdHaM0ZA0egV9qDnaUjsvm8Xon6-TPP3",
+   "title": "Environment — Greyscale",
+   "client": "ITI",
+   "year": 2023,
+   "type": "Environment"
+  },
+  {
+   "section": "illustration",
+   "kind": "image",
+   "drive": "18HtJqJHVsoGkzbOyt32dui0e4iN1gP1g",
+   "title": "Environment Thumbnails",
+   "client": "ITI",
+   "year": 2023,
+   "type": "Environment"
+  },
+  {
+   "section": "illustration",
+   "kind": "image",
+   "drive": "1G2rLwaXuKuFUI_Iva8iggvOFQgM92EOJ",
+   "title": "Storyboard",
+   "client": "ITI",
+   "year": 2023,
+   "type": "Storyboard"
+  },
+  {
+   "section": "illustration",
+   "kind": "image",
+   "drive": "1FEWQEGo5WWIlzbXRufjXpXA2qwDTuOLC",
+   "title": "Illustration 05",
+   "client": "Personal",
+   "year": 2023,
+   "type": "Illustration"
+  },
+  {
+   "section": "illustration",
+   "kind": "image",
+   "drive": "19qrke3djYr0IsU9IpoECjknmMMWZ5suD",
+   "title": "Illustration 06",
+   "client": "Personal",
+   "year": 2023,
+   "type": "Illustration"
+  },
+  {
+   "section": "illustration",
+   "kind": "image",
+   "drive": "11FQxmaUXD26hZ0jzxqsy3JV2geu-ucnW",
+   "title": "Illustration 12",
+   "client": "Personal",
+   "year": 2023,
+   "type": "Illustration"
+  }
+ ],
+ "clients": [
+  {
+   "name": "Egyptian Cure Bank",
+   "logo": "assets/covers/1sGm_lU6lPYBSBCqdsAsPs6cdnFFUz3rA.webp"
+  },
+  {
+   "name": "SIPES · SI-TECH",
+   "logo": "assets/covers/1H2_ddKtfYgKybPwK9ucKE-p3o7u2G-AV.webp"
+  },
+  {
+   "name": "Markaship",
+   "logo": "assets/covers/1A6fiU18l4qib-7FjlfG4lJm4proVFQHb.webp"
+  },
+  {
+   "name": "Cairo Gourmet",
+   "logo": "assets/covers/1ReEN953cqn1KV_aMpa0HZR-rCNUbUT5n.webp"
+  },
+  {
+   "name": "Fitova",
+   "logo": "assets/covers/1--fzkrRg6fxyx0WToi_qwXZIF6oiF5PH.webp"
+  },
+  {
+   "name": "Aubusson Design",
+   "logo": "assets/covers/1fzxIkj2pfbazGXIcgnu5Ax0b_5qzi7_Z.webp"
+  },
+  {
+   "name": "Happy Home Academy",
+   "logo": "assets/covers/1p7pngi_QO7v1BDumUhuRPyZZrg2Fe91r.webp"
+  },
+  {
+   "name": "Target Zone",
+   "logo": "assets/covers/1WxKL15uMLU9W_74IuyEddz-i2I5IzLpD.webp"
+  },
+  {
+   "name": "Cure Bank For Kids"
+  },
+  {
+   "name": "Al-Baqiyat Al-Salihat"
+  },
+  {
+   "name": "Together For Better Life"
+  },
+  {
+   "name": "SAG · MG Service"
+  },
+  {
+   "name": "Arabiata Kuwait"
+  },
+  {
+   "name": "Cooperation Petroleum"
+  },
+  {
+   "name": "TPS Zambia"
+  },
+  {
+   "name": "EGY Silver"
+  },
+  {
+   "name": "Samy Salem"
+  },
+  {
+   "name": "Mainfold · Earthfolds"
+  },
+  {
+   "name": "Aldora"
+  },
+  {
+   "name": "Qaid"
+  },
+  {
+   "name": "Abo El Seed"
+  },
+  {
+   "name": "Mangia Una"
+  },
+  {
+   "name": "Palestine Cola"
+  },
+  {
+   "name": "Sokoon"
+  },
+  {
+   "name": "Elaf"
+  },
+  {
+   "name": "El Yusser"
+  },
+  {
+   "name": "Valore"
+  },
+  {
+   "name": "Bella"
+  },
+  {
+   "name": "Baroon"
+  },
+  {
+   "name": "Saudi Sports Academies Forum"
+  }
+ ]
+};
