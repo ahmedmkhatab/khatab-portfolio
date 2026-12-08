@@ -987,6 +987,38 @@ window.PROJECTS = {
    "logo": "assets/logos/wed-edris.png"
   },
   {
+   "name": "Valore",
+   "logo": "assets/logos/valore.png"
+  },
+  {
+   "name": "Bella",
+   "logo": "assets/logos/bella.png"
+  },
+  {
+   "name": "7areef",
+   "logo": "assets/logos/7areef.png"
+  },
+  {
+   "name": "Aura",
+   "logo": "assets/logos/aura.png"
+  },
+  {
+   "name": "Coral",
+   "logo": "assets/logos/coral.png"
+  },
+  {
+   "name": "Lem Contracting",
+   "logo": "assets/logos/lem.png"
+  },
+  {
+   "name": "4Sure Events",
+   "logo": "assets/logos/4sure.png"
+  },
+  {
+   "name": "24 Clinic",
+   "logo": "assets/logos/24-clinic.png"
+  },
+  {
    "name": "Together For Better Life"
   },
   {
@@ -1014,31 +1046,13 @@ window.PROJECTS = {
    "name": "IRTH"
   },
   {
-   "name": "Valore"
-  },
-  {
-   "name": "Bella"
-  },
-  {
-   "name": "7areef"
-  },
-  {
    "name": "Base"
-  },
-  {
-   "name": "Aura"
-  },
-  {
-   "name": "Coral"
   },
   {
    "name": "Baroon"
   },
   {
    "name": "Sokoon"
-  },
-  {
-   "name": "Lem Contracting"
   },
   {
    "name": "Elaf"
@@ -1050,9 +1064,6 @@ window.PROJECTS = {
    "name": "Saudi Sports Academies Forum"
   },
   {
-   "name": "4Sure Events"
-  },
-  {
    "name": "AW Cooling"
   },
   {
@@ -1060,9 +1071,6 @@ window.PROJECTS = {
   },
   {
    "name": "Kady Derm"
-  },
-  {
-   "name": "24 Clinic"
   },
   {
    "name": "Best Blend"
