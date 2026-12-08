@@ -41,7 +41,7 @@ if(hw&&matchMedia('(min-width:1181px)').matches){
   new IntersectionObserver(es=>hw.classList.toggle('off',!es[0].isIntersecting)).observe(hw);
 }
 /* WORK */
-const LIM={wide:mobile?4:10,square:mobile?6:10,doc:mobile?6:8,portrait:mobile?6:8};
+const LIM={wide:mobile?4:10,square:mobile?6:10,doc:mobile?6:8,portrait:mobile?6:10};
 const host=$('#sections'),chap=$('#chapters');
 const flat=[];
 P.sections.forEach((s,si)=>{

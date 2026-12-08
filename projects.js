@@ -41,7 +41,7 @@ window.PROJECTS = {
   {
    "key": "social",
    "title": "Social & Key Visuals",
-   "sub": "Campaign key visuals, occasions and social posts.",
+   "sub": "Social motion ads, key visuals and campaign posts.",
    "layout": "portrait"
   },
   {
@@ -96,6 +96,36 @@ window.PROJECTS = {
    "client": "معًا لحياة أفضل · TFBL",
    "year": 2026,
    "type": "AI cause film · 1:12"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/toyota-amtc-ramadan.mp4",
+   "preview": "assets/previews/toyota-amtc-ramadan.mp4",
+   "cover": "assets/covers/toyota-amtc-ramadan.webp",
+   "title": "Toyota × AMTC — Ramadan",
+   "client": "Toyota · AMTC",
+   "type": "Motion commercial"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/wededris-powder-pukka.mp4",
+   "preview": "assets/previews/wededris-powder-pukka.mp4",
+   "cover": "assets/covers/wededris-powder-pukka.webp",
+   "title": "Wed Edris — Powder & Pukka",
+   "client": "Wed Edris Perfume",
+   "type": "AI perfume film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/sipes-eid.mp4",
+   "preview": "assets/previews/sipes-eid.mp4",
+   "cover": "assets/covers/sipes-eid.webp",
+   "title": "SIPES — Eid Mubarak",
+   "client": "SIPES",
+   "type": "Motion film"
   },
   {
    "section": "films",
@@ -343,6 +373,16 @@ window.PROJECTS = {
    "client": "بنك شفاء الأطفال · Cure Bank For Kids",
    "year": 2026,
    "type": "Motion explainer · mascot"
+  },
+  {
+   "section": "animation",
+   "kind": "video",
+   "file": "assets/videos/ksa-prisons-safety.mp4",
+   "preview": "assets/previews/ksa-prisons-safety.mp4",
+   "cover": "assets/covers/ksa-prisons-safety.webp",
+   "title": "General Directorate of Prisons — Safety",
+   "client": "General Directorate of Prisons · KSA",
+   "type": "Motion infographic · 1:51"
   },
   {
    "section": "animation",
@@ -729,6 +769,126 @@ window.PROJECTS = {
   },
   {
    "section": "social",
+   "kind": "video",
+   "file": "assets/videos/wededris-aura.mp4",
+   "preview": "assets/previews/wededris-aura.mp4",
+   "cover": "assets/covers/wededris-aura.webp",
+   "title": "Wed Edris — Aura",
+   "client": "Wed Edris Perfume",
+   "type": "Social motion ad"
+  },
+  {
+   "section": "social",
+   "kind": "video",
+   "file": "assets/videos/sag-royal-club.mp4",
+   "preview": "assets/previews/sag-royal-club.mp4",
+   "cover": "assets/covers/sag-royal-club.webp",
+   "title": "SAG — Royal Club",
+   "client": "SAG · Salama Automotive",
+   "type": "Social motion ad"
+  },
+  {
+   "section": "social",
+   "kind": "video",
+   "file": "assets/videos/go-green-ev.mp4",
+   "preview": "assets/previews/go-green-ev.mp4",
+   "cover": "assets/covers/go-green-ev.webp",
+   "title": "Go Green — Go Electric",
+   "client": "Go Green",
+   "type": "Social motion ad"
+  },
+  {
+   "section": "social",
+   "kind": "video",
+   "file": "assets/videos/aldora-salon.mp4",
+   "preview": "assets/previews/aldora-salon.mp4",
+   "cover": "assets/covers/aldora-salon.webp",
+   "title": "Aldora — The Salon",
+   "client": "Aldora",
+   "type": "Social motion ad"
+  },
+  {
+   "section": "social",
+   "kind": "video",
+   "file": "assets/videos/arabiata-om-ali.mp4",
+   "preview": "assets/previews/arabiata-om-ali.mp4",
+   "cover": "assets/covers/arabiata-om-ali.webp",
+   "title": "Arabiata — Om Ali",
+   "client": "Arabiata Kuwait",
+   "type": "Social motion ad"
+  },
+  {
+   "section": "social",
+   "kind": "video",
+   "file": "assets/videos/sipes-painters.mp4",
+   "preview": "assets/previews/sipes-painters.mp4",
+   "cover": "assets/covers/sipes-painters.webp",
+   "title": "SIPES — Painters Map",
+   "client": "SIPES",
+   "type": "Social motion"
+  },
+  {
+   "section": "social",
+   "kind": "video",
+   "file": "assets/videos/wededris-gift.mp4",
+   "preview": "assets/previews/wededris-gift.mp4",
+   "cover": "assets/covers/wededris-gift.webp",
+   "title": "Wed Edris — Gift Box",
+   "client": "Wed Edris Perfume",
+   "type": "Social motion ad"
+  },
+  {
+   "section": "social",
+   "kind": "video",
+   "file": "assets/videos/sag-maintenance-km.mp4",
+   "preview": "assets/previews/sag-maintenance-km.mp4",
+   "cover": "assets/covers/sag-maintenance-km.webp",
+   "title": "SAG — Every 10,000 km",
+   "client": "SAG · Salama Automotive",
+   "type": "Social motion ad"
+  },
+  {
+   "section": "social",
+   "kind": "video",
+   "file": "assets/videos/aldora-recliner.mp4",
+   "preview": "assets/previews/aldora-recliner.mp4",
+   "cover": "assets/covers/aldora-recliner.webp",
+   "title": "Aldora — Lazy Boy",
+   "client": "Aldora",
+   "type": "Social motion ad"
+  },
+  {
+   "section": "social",
+   "kind": "video",
+   "file": "assets/videos/wededris-national-day.mp4",
+   "preview": "assets/previews/wededris-national-day.mp4",
+   "cover": "assets/covers/wededris-national-day.webp",
+   "title": "Wed Edris — Saudi National Day",
+   "client": "Wed Edris Perfume",
+   "type": "Social motion ad"
+  },
+  {
+   "section": "social",
+   "kind": "video",
+   "file": "assets/videos/sag-service-center.mp4",
+   "preview": "assets/previews/sag-service-center.mp4",
+   "cover": "assets/covers/sag-service-center.webp",
+   "title": "SAG — Biggest Service Center",
+   "client": "SAG · Salama Automotive",
+   "type": "Social motion ad"
+  },
+  {
+   "section": "social",
+   "kind": "video",
+   "file": "assets/videos/wededris-blend.mp4",
+   "preview": "assets/previews/wededris-blend.mp4",
+   "cover": "assets/covers/wededris-blend.webp",
+   "title": "Wed Edris — Enchanting Blend",
+   "client": "Wed Edris Perfume",
+   "type": "Social motion ad"
+  },
+  {
+   "section": "social",
    "kind": "image",
    "drive": "1GsqFwSFuKMyF96fKOLFx0w6hPz7cajTu",
    "title": "Happy New Year",
@@ -1051,6 +1211,16 @@ window.PROJECTS = {
    "ar": 2.887
   },
   {
+   "name": "Go Green — Go Electric",
+   "logo": "assets/logos/go-green.webp",
+   "ar": 1.362
+  },
+  {
+   "name": "Alienz — EV Hub",
+   "logo": "assets/logos/alienz.webp",
+   "ar": 1.107
+  },
+  {
    "name": "General Directorate of Prisons — KSA",
    "logo": "assets/logos/saudi-prisons.webp",
    "ar": 0.965,
@@ -1228,6 +1398,16 @@ window.PROJECTS = {
    "name": "Up Towels",
    "logo": "assets/logos/up-towels.webp",
    "ar": 1.252
+  },
+  {
+   "name": "OneCon",
+   "logo": "assets/logos/onecon.webp",
+   "ar": 0.892
+  },
+  {
+   "name": "PAT",
+   "logo": "assets/logos/pat.webp",
+   "ar": 0.88
   },
   {
    "name": "Shrubs — Creative Woodenwork",
