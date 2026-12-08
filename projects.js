@@ -1043,8 +1043,7 @@ window.PROJECTS = {
   },
   {
    "name": "ISL Catering",
-   "logo": "assets/logos/isl.webp",
-   "scale": 1.3
+   "logo": "assets/logos/isl.webp"
   },
   {
    "name": "SAG — Salama Automotive Group",
@@ -1076,7 +1075,8 @@ window.PROJECTS = {
   },
   {
    "name": "T Break",
-   "logo": "assets/logos/t-break.webp"
+   "logo": "assets/logos/t-break.webp",
+   "scale": 1.3
   },
   {
    "name": "Future Commercial Center",
