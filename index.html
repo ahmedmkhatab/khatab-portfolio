@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Ahmed Khatab — Director · Motion · Design</title>
-<meta name="description" content="Ahmed Khatab (أحمد خطاب) — director, motion designer and graphic designer at Target Digital Solutions, Cairo." />
+<title>Ahmed Khatab — Creative Motion Designer</title>
+<meta name="description" content="Ahmed Khatab (أحمد خطاب) — Creative Motion Designer at Target Digital Solutions, Cairo." />
 <link rel="icon" href="https://ugc.production.linktr.ee/x0IZQycaQ7mUgTQqVLLc_bdjEv76cV5UzQh8M?io=true&size=avatar-v3_0" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -165,6 +165,45 @@ section{position:relative}
 .tl h4{font-size:1.25rem;font-weight:600}
 .tl p{color:var(--mute);font-size:.95rem}
 
+/* ---------- REELS ---------- */
+.chapters{position:sticky;top:76px;z-index:20;display:flex;gap:6px;flex-wrap:wrap;padding:10px;margin-bottom:8vh;background:rgba(7,7,7,.8);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:99px;width:fit-content}
+.chapters a{padding:9px 16px;border-radius:99px;color:var(--mute);transition:all .3s}
+.chapters a:hover{color:var(--ink)}
+.chapters a.on{background:var(--accent);color:#000}
+.reel-sec{margin-bottom:16vh;scroll-margin-top:150px}
+.reel-head{display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:end;margin-bottom:4vh}
+.reel-head .no{font:400 clamp(3rem,7vw,6rem)/.8 var(--display);color:transparent;-webkit-text-stroke:1px var(--accent)}
+.reel-head h3{font:400 clamp(2rem,4.5vw,4rem)/.9 var(--display);text-transform:uppercase}
+.reel-head p{color:var(--mute);max-width:320px;text-align:right}
+.tiles{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(var(--min,280px),1fr))}
+.tile{position:relative;display:block;cursor:pointer;opacity:0;transform:translateY(40px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.tile.in{opacity:1;transform:none}
+.tile .th{position:relative;overflow:hidden;border-radius:6px;background:#121212;aspect-ratio:var(--ar,16/9)}
+.tile .th img{width:100%;height:100%;object-fit:cover;filter:grayscale(.8) brightness(.85);transform:scale(1.06);transition:transform 1.2s var(--ease),filter .8s}
+.tile:hover .th img{filter:none;transform:scale(1)}
+.tile .th::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.6),transparent 50%)}
+.tile .play{position:absolute;z-index:2;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);display:grid;place-items:center;font-size:.9rem;transition:transform .4s var(--ease),background .3s}
+.tile:hover .play{transform:scale(1.15);background:var(--accent);color:#000}
+.tile .tag{position:absolute;z-index:2;top:12px;left:12px;background:rgba(0,0,0,.55);backdrop-filter:blur(8px);padding:5px 9px;border-radius:4px}
+.tile .meta{display:flex;justify-content:space-between;gap:12px;padding-top:10px}
+.tile .meta b{font-weight:600;font-size:.98rem}
+.tile .meta span{color:var(--mute);white-space:nowrap}
+.tiles.feature .tile:first-child{grid-column:1/-1}
+.tiles.feature .tile:first-child .th{aspect-ratio:21/9}
+.showmore{margin-top:4vh;display:flex;justify-content:center}
+.lb{position:fixed;inset:0;z-index:120;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;padding:4vw}
+.lb.open{display:flex}
+.lb-in{width:min(1200px,100%)}
+.lb-media{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:6px;overflow:hidden}
+.lb-media iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.lb-media img{width:100%;height:100%;object-fit:contain}
+.lb-cap{display:flex;gap:18px;align-items:baseline;flex-wrap:wrap;margin-top:16px}
+.lb-cap span{color:var(--accent)}
+.lb-cap h3{font-size:1.3rem;font-weight:600;flex:1}
+.lb-cap a{color:var(--mute)}
+.lb-cap a:hover{color:var(--ink)}
+.lb-x{position:absolute;top:22px;right:4vw;background:none;border:1px solid var(--line);color:var(--ink);padding:10px 16px;border-radius:99px;cursor:pointer}
+@media (max-width:900px){.reel-head{grid-template-columns:auto 1fr}.reel-head p{grid-column:1/-1;text-align:left}.chapters{top:64px;border-radius:14px}.tiles.feature .tile:first-child .th{aspect-ratio:16/9}}
 /* ---------- STATS ---------- */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line)}
 .stats div{padding:6vh 3vw;border-left:1px solid var(--line)}
@@ -243,7 +282,7 @@ footer{display:flex;justify-content:space-between;padding:26px 4vw;border-top:1p
 <div class="leader" id="leader" aria-hidden="true">
   <div class="ring"><div class="sweep" id="sweep"></div><div class="num" id="num">3</div></div>
   <div class="lg"><img class="logo" src="https://ugc.production.linktr.ee/x0IZQycaQ7mUgTQqVLLc_bdjEv76cV5UzQh8M?io=true&size=avatar-v3_0" alt="Khatab logo" /></div>
-  <div class="meta mono"><span>Ahmed Khatab — Showreel</span><span>Cairo · EG</span></div>
+  <div class="meta mono"><span>Ahmed Khatab — Creative Motion Designer</span><span>Cairo · EG</span></div>
 </div>
 
 <nav class="top">
@@ -261,7 +300,7 @@ footer{display:flex;justify-content:space-between;padding:26px 4vw;border-top:1p
 <header class="hero bars" id="top">
   <div class="reel" id="reel"></div>
   <div class="hero-in">
-    <div class="kicker mono"><span class="line"></span><span>Director · Motion Designer · Graphic Designer</span></div>
+    <div class="kicker mono"><span class="line"></span><span>Creative Motion Designer</span></div>
     <h1 class="title">
       <span class="row"><span>Ahmed</span></span>
       <span class="row"><span><span class="outline">Khatab</span><span class="dot">.</span></span></span>
@@ -281,20 +320,18 @@ footer{display:flex;justify-content:space-between;padding:26px 4vw;border-top:1p
 <!-- WORK -->
 <section id="work" class="wrap">
   <div class="shead rv">
-    <h2>Selected<br/><em>Scenes</em></h2>
-    <p class="side mono">From the film set to the print shop — branding, social, editorial, web and AI.</p>
+    <h2>Selected<br/><em>Reels</em></h2>
+    <p class="side mono">Films, motion, branding, packaging, social and illustration — real work for real clients.</p>
   </div>
-  <div class="filters rv" id="filters">
-    <button class="on" data-f="all">All</button>
-    <button data-f="ai">AI</button>
-    <button data-f="branding">Branding</button>
-    <button data-f="social">Social</button>
-    <button data-f="editorial">Editorial</button>
-    <button data-f="web">Web</button>
-  </div>
-  <div class="scenes" id="scenes"></div>
-  <div class="more"><a class="btn" href="https://www.behance.net/ahmed-khatab" target="_blank" rel="noopener">Full archive on Behance ↗</a></div>
+  <nav class="chapters mono" id="chapters"></nav>
+  <div id="reels"></div>
 </section>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb" aria-hidden="true">
+  <button class="lb-x mono" id="lbx" aria-label="Close">Close ✕</button>
+  <div class="lb-in"><div class="lb-media" id="lbm"></div><div class="lb-cap"><span class="mono" id="lbn"></span><h3 id="lbt"></h3><a class="mono" id="lbo" target="_blank" rel="noopener">Open original ↗</a></div></div>
+</div>
 
 <!-- STATS -->
 <div class="stats">
@@ -312,15 +349,15 @@ footer{display:flex;justify-content:space-between;padding:26px 4vw;border-top:1p
       <div class="cap mono"><span>INT. STUDIO — DAY</span><span>Cairo, EG</span></div>
     </div>
     <div class="script">
-      <p class="scn mono">Scene 01 · The Director</p>
-      <p class="big" id="scrub">I'm <strong>Ahmed Khatab</strong> — a director, producer, motion designer and graphic designer at <strong>Target Digital Solutions</strong>. I think before I shoot: one strong idea, frames that mean something, and the shortest road to the best result. From charity films and hospital stories to products, restaurants and real estate — I take a brief from the first word to the last frame.</p>
+      <p class="scn mono">Scene 01 · The Creative</p>
+      <p class="big" id="scrub">I'm <strong>Ahmed Khatab</strong> — a <strong>creative motion designer</strong> at <strong>Target Digital Solutions</strong>. I think before I shoot: one strong idea, frames that mean something, and the shortest road to the best result. From charity films and hospital stories to products, restaurants and real estate — I take a brief from the first word to the last frame.</p>
 
       <div class="timeline">
         <div class="tl rv"><span class="y mono">2015</span><div><h4>The first frame</h4><p>Started publishing work on Behance — graphic design, branding and photo manipulation.</p></div><span class="mono">Behance</span></div>
         <div class="tl rv"><span class="y mono">Studio</span><div><h4>Junior Graphic Designer — Scale</h4><p>Branding and visual design for clients in Egypt.</p></div><span class="mono">Egypt</span></div>
         <div class="tl rv"><span class="y mono">Social</span><div><h4>Social Media Designer — Vitals</h4><p>Campaign visuals and content for social platforms.</p></div><span class="mono">Cairo</span></div>
         <div class="tl rv"><span class="y mono">ITI</span><div><h4>2D Design Track</h4><p>Graduated with GODWIT, a 2D design graduation project.</p></div><span class="mono">ITI</span></div>
-        <div class="tl rv"><span class="y mono">Now</span><div><h4>Director & Motion Designer — Target</h4><p>Directing AI films, motion and brand work for a wide roster of clients — and building the systems behind them.</p></div><span class="mono">Target</span></div>
+        <div class="tl rv"><span class="y mono">Now</span><div><h4>Creative Motion Designer — Target</h4><p>Directing AI films, motion and brand work for a wide roster of clients — and building the systems behind them.</p></div><span class="mono">Target</span></div>
       </div>
     </div>
   </div>
@@ -374,18 +411,119 @@ footer{display:flex;justify-content:space-between;padding:26px 4vw;border-top:1p
 (()=>{
 const CDN='https://mir-s3-cdn-cf.behance.net/projects/';
 /* ---------- DATA: edit here ---------- */
-const work=[
- {t:'Al-Mouled Al-Nabawy',c:'AI Project',f:'ai',img:CDN+'max_808_webp/0c1a62254853511.Y3JvcCwyNDI3LDE4OTgsOTYsOTY.png',u:'https://www.behance.net/gallery/254853511/Al-Mouled-Al-Nabawy-(AI-Project)',v:796,wide:1},
- {t:'Mary Anning — ماري أنينج',c:'Visual Story',f:'social',img:CDN+'max_808_webp/669ea3187473771.Y3JvcCwxNDAwLDEwOTUsMCww.png',u:'https://www.behance.net/gallery/187473771/Mary-Anning-_-',v:700},
- {t:'GODWIT',c:'ITI Graduation · 2D Design',f:'branding',img:CDN+'max_808_webp/b967a7142124365.Y3JvcCwyNTU2LDIwMDAsMTIwLDA.png',u:'https://www.behance.net/gallery/142124365/ITI-Graduation-Project-(2D-Design-Track)-GODWIT',v:928},
- {t:'Otaku Magazine',c:'Editorial · Pamphlet · Calendar',f:'editorial',img:CDN+'max_808_webp/b6476d142634833.Y3JvcCwyNTU2LDIwMDAsMTIwLDA.png',u:'https://www.behance.net/gallery/142634833/Otaku-magazine-pamphlet-and-calendar',v:623,wide:1},
- {t:'Wed Edris',c:'Social Media Visuals',f:'social',img:CDN+'max_808_webp/66b274189075909.6ad9d0a12b0a2.png',u:'https://www.behance.net/gallery/189075909/Wed-Edris-Social-Media-Visuals',v:315},
- {t:'IRTH Competition',c:'Social Media Visuals',f:'social',img:CDN+'max_808_webp/644f26190215621.Y3JvcCwxMDEwLDc5MCwxNTUsMA.png',u:'https://www.behance.net/gallery/190215621/IRTH-Competition-Social-Media-Visuals',v:204},
- {t:'Grand Egyptian Museum',c:'Rebranding',f:'branding',img:CDN+'max_808_webp/5f57bd134937433.Y3JvcCwyMjAxLDE3MjEsMCww.jpg',u:'https://www.behance.net/gallery/134937433/Grand-egyptien-museum-rebranding',v:150},
- {t:'Bella',c:'Visual Identity',f:'branding',img:CDN+'max_808_webp/d61f76184342339.Y3JvcCwxMjU5LDk4NCwzNTUsNzE.png',u:'https://www.behance.net/gallery/184342339/Bella-Visual-Identity-Design',v:58},
- {t:'Hareef',c:'Branding',f:'branding',img:CDN+'404/9601fd190186653.65b7eb69ee6e5.png',u:'https://www.behance.net/gallery/190186653/Hareef-Branding-Design',v:34},
- {t:'Nova Medical',c:'Web Design & Development',f:'web',img:CDN+'404/3879af183856723.Y3JvcCwyODAwLDIxOTAsMCww.png',u:'https://www.behance.net/gallery/183856723/Nova-Medical-Web-Design-Development',v:50},
+const D=id=>`https://drive.google.com/thumbnail?id=${id}&sz=w1000`;
+const DP=id=>`https://drive.google.com/file/d/${id}/preview`;
+const DV=id=>`https://drive.google.com/file/d/${id}/view`;
+/* ---------- REELS DATA: edit here (id = Google Drive file id) ---------- */
+const reels=[
+ {key:'films',title:'Films & Commercials',sub:'AI films, cause films, product ads and reels.',kind:'video',ar:'16/9',min:'340px',feature:1,items:[
+  ['1eawlH8642Wb2sD2BcZa1m_sFlyCoFxiO','15 Years of Egyptian Cure Bank','ECB'],
+  ['1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5','Al-Mouled — AI Film','Target'],
+  ['1XsBFF00qW43cvGJ9c4iSGC8aSKrz9QcK','Egyptian Cure Bank — Film 2','ECB'],
+  ['1KVTijNcoLZk-cO7To7wFBEBO0TsY_Ga1','Egyptian Cure Bank — Film 3','ECB'],
+  ['1eWQ3J3GgTNIpNddQJpe0jZOVdCwR4Evc','Together For Better Life — Film 2','TFBL'],
+  ['1CeGV_h85l0IXoLp8xTceLTJNKsc-htH1','Together For Better Life — Film 1','TFBL'],
+  ['1O-76wH4RtpddyvkDT7znAEjyI5CtEe6s','Al-Baqiyat Al-Salihat — Film 2','Al-Baqiyat'],
+  ['1vijJveiEuuQZEHYWI_9KleWa6rOvSKTS','Al-Baqiyat Al-Salihat — Film 1','Al-Baqiyat'],
+  ['1fCb1sVRhL4-5QZNsIR8wyShPd7QwFbw5','SIPES Retail Activation','SIPES'],
+  ['1zn88HAvw2hEQH68YCnF98Mvmlap8ih5I','SIPES — Brand Film','SIPES'],
+  ['1xMb9SCg2mBJDnWkxOe4dMiDArGQK--O3','SIPES Winner Announcement','SIPES'],
+  ['19fTehb-qFkokftxlwT80ptvRwmrROYRn','SAG — MG Service Film','SAG'],
+  ['1fCRWnWVB23s3psWpABQb_lkFPua0uVSp','ECB — Video 1','ECB'],
+  ['1p4olJXfWmFReXuDPVdpYqZyiorRaNG4J','ECB — Video 3','ECB'],
+  ['1FLqn4Kn1_wDmflHn1Wv_uX4Gwhtkh7p2','Markaship — Reel','Markaship'],
+  ['1SQ9c2B5tjOnGKje0qcIvGgSCuRWt3MRJ','Markaship — Step by Step','Markaship'],
+  ['1Z3JwSPRnBYE7LVMIVyHVpg9FfNWVyggI','Arabiata Kuwait — Reel','Arabiata'],
+  ['1ae9YrGhi_FG9CyTgw5bEWzqxWnkB9EiS','Qaid — Film 2','Qaid'],
+  ['1XDhq4xKwCdUfQSCMR_ty5lwf3DtcieNN','Abo El Seed — Reel','Abo El Seed'],
+  ['1TuuGW6t1E25suthDlVqfuV5VH9bwYmEg','Aldora — Video 4','Aldora'],
+  ['1IgoeNO8IBNQTagpfBBAfw6yfLaoqmr4D','Mangia Una','Food'],
+  ['1W95A_rbFrf7PG4EZbSWxvqanrC-wHpZ6','FTTH','Telecom'],
+  ['1ydoatblcigs6GxQ4ce65TEpGo_zzsA01','Palestine Cola — Reel','Palestine Cola'],
+  ['1fVn13tamynP0aJTHTk3I07_72pTV5faX','POA Showreel','Showreel'],
+ ]},
+ {key:'story',title:'Animation & Storytelling',sub:'2D animation, animatics and music clips.',kind:'video',ar:'16/9',min:'340px',items:[
+  ['1IirLahZ3pLg44drZM4zzmi34vRxncRYV','Mary Anning — ماري أنينج','2D Animation'],
+  ['1aGchsZm7sXBFdxEIynyEt3FZ73w4QEdy','Mary Anning — Animatic','Animatic'],
+  ['1Y_2daUZFP06YlU9IWvfFOhRYtTktXoSs','Wed Edris','2D Animation'],
+  ['1b9YB9iHy4Nd-Xg8Rjvfg9jM0n7kRLtP9','E7sasek — Music Clip','Clip'],
+  ['1_xOtSHuC9xVavjYccRzKiJuoSVVmSxCt','Akady — Reel 2','Reel'],
+  ['1t-T7ZW2sjq8yegsfyROq_dLQMe3tCtBr','Target — Reel','Target'],
+ ]},
+ {key:'logos',title:'Logo Motion',sub:'Logo animations, intros and outros.',kind:'video',ar:'1/1',min:'220px',items:[
+  ['1sGm_lU6lPYBSBCqdsAsPs6cdnFFUz3rA','Egyptian Cure Bank','Logo motion'],
+  ['1ReEN953cqn1KV_aMpa0HZR-rCNUbUT5n','Cairo Gourmet','Logo motion'],
+  ['1H2_ddKtfYgKybPwK9ucKE-p3o7u2G-AV','SIPES','Outro'],
+  ['1--fzkrRg6fxyx0WToi_qwXZIF6oiF5PH','Fitova','Logo motion'],
+  ['1A6fiU18l4qib-7FjlfG4lJm4proVFQHb','Markaship','Outro'],
+  ['1fzxIkj2pfbazGXIcgnu5Ax0b_5qzi7_Z','Audusson','Outro'],
+  ['1p7pngi_QO7v1BDumUhuRPyZZrg2Fe91r','Happy Homes','Logo motion'],
+  ['1WxKL15uMLU9W_74IuyEddz-i2I5IzLpD','Target Zone','Logo motion'],
+ ]},
+ {key:'brand',title:'Branding, Packaging & Print',sub:'Identities, company profiles, packaging, menus and print.',kind:'doc',ar:'4/3',min:'260px',items:[
+  ['1yB1xXFJANiELG1hvNUY9cHZOOIGwugIh','Valore','Branding'],
+  ['1dz8fG3Vqp8yFsmx8-b2UTPENq0_sIo_K','Bella','Branding'],
+  ['1WZwt0djofVVYV0AfFVS9AcycrVbwXoOA','7areef','Logo & Branding'],
+  ['1slgHTTnHLgk2k7gJkvNnO9EibgF7Thgo','Base','Logo & Branding'],
+  ['1E2uZhBmcRsqZe197t3Uub3qqz-hOW_KA','Aura','Packaging'],
+  ['1FkLYcWzOP6BdGEktFmwaxIFDhzqtZr3F','Coral','Packaging'],
+  ['1Pc4KxwkuQ3UT_XUrYMHwZehefP1rcdfx','Baroon','Packaging'],
+  ['1H5Zu_bVQRbNWGochXSmC2Er8reHtH2F1','Baroon','Menu'],
+  ['1L7aK_UR-ufYuHaj4BObmfPmh6fXkq-64','Sokoon','Company profile'],
+  ['17oemhSMNbioLwDQwpC1bFlT0oJsnBBDi','Sokoon Al-Hamra 119','Brochure'],
+  ['13JAursQ13IA2Eg7NT3OqZtswbdfKhQUL','Lem Contracting','Company profile'],
+  ['1x6_-BQP8N-_fqL4MEgvzZr51qhWTvyM6','Elaf','Company profile'],
+  ['1JpVjit50X6K_r0wRA_rFc_9WuT4EMfT-','El Yusser','Company profile'],
+  ['1yTvdHI-AP6pd-46m_jsGJLef_ktf05hc','Aldora','Brochure'],
+  ['1IYCUfsQd93wrZnnhhBezki4vrS-WSFhj','Saudi Sports Academies Forum 2025','Event identity'],
+  ['1J02DhVTi5Pi7L7zP6RxME7E4f8Tv6hAW','4Sure Events','Presentation'],
+  ['1o8pselLWMKlBuR6F1THOhgBfuaEPHMc5','AW Cooling','Presentation'],
+  ['1rPlBuG3ytoYvdzY8YymtiTD7yN0jjucS','Roll-up','Print'],
+ ]},
+ {key:'social',title:'Social & Key Visuals',sub:'Campaign key visuals, occasions and social posts.',kind:'image',ar:'4/5',min:'230px',items:[
+  ['1GsqFwSFuKMyF96fKOLFx0w6hPz7cajTu','Happy New Year','Key visual'],
+  ['1TReQfEyMxRvFY69V9XsosxFZOxHlskxY','Aldora','Social'],
+  ['1OyMDAv8BL3wDqjr4EvqZ5CCJo5nYtiv5','SAG — 01','Social'],
+  ['1Uu10uWF7vVvcLXslv3Ynwts7Hu4L89V3','SAG — 02','Social'],
+  ['1q1_FNeNcz__Cq_Em8En4dTdzz97m0UES','SAG — 03','Social'],
+  ['1-SYI5O4KHRaK7FFxAPcaeReOb0tpwSho','Target — 6 October','Occasion'],
+  ['1gJ0pV8J_EAS_D_ZDa1XndMjlz5xU_yen','Brown Sofa Chair','Product'],
+  ['1qhDz3pO6dTo8kpD2txBO_gUYWK8OGF_8','Eid — 01','Occasion'],
+  ['1ZgbLa2WAUw1lC09MLqkH33FKradlzfpj','Eid — 02','Occasion'],
+  ['1lhak9GE_J9SdzmJA05xTGhyNPISYWMm8','Aldora — Visual One','Key visual'],
+  ['1aC1QBRpXi8N_kdrOHLg31M62WVUs7sMv','Visual Two','Key visual'],
+  ['1A4c0YRzfXXTY9aEkmZIwNwgPT7smuFu3','Visual Three','Key visual'],
+  ['1aueZSZBHvlhDYG0NvQLfaJ6HMLvQHDSB','Visual Four','Key visual'],
+  ['1KiijRtMy3arXhHaKB6MXriWqSHhiu0o7','Sham El Nessim','Occasion'],
+  ['1Y5kiDU7Vkg8uMMmaUOSFsSQm1_5zcu8k','10% Offer','Campaign'],
+  ['1FX5SVsCDW_GO9yizqxcUKimfa3JApQbz','Ramadan','Occasion'],
+ ]},
+ {key:'illus',title:'Illustration & Characters',sub:'Characters, environments, style frames and storyboards.',kind:'image',ar:'4/3',min:'260px',items:[
+  ['1m8YpS4XFMSBTRN_ThtMDsN__hpPV0Z1O','Character Line-up','Characters'],
+  ['1cr54jjraWo4y1Qz2Kh-lagWYjrMWuftP','Character 01','Characters'],
+  ['1cNFSJfcu9Yoa0a5Lqi3ZHgx7qSJFuWwh','Character 02','Characters'],
+  ['1F9z55Q5QfSjOeuKj9bp7-2Hjnie9ulls','Style Frame — CT','Style frame'],
+  ['14oXEcnKg83aPn_ftJLtfpZX_b8f-oq-b','Style Frame','Style frame'],
+  ['1HoriosUg-cx1NrWqMQeaCm5oMXHbgaZF','Environment — Color','Environment'],
+  ['1vdHaM0ZA0egV9qDnaUjsvm8Xon6-TPP3','Environment — Greyscale','Environment'],
+  ['18HtJqJHVsoGkzbOyt32dui0e4iN1gP1g','Environment Thumbnails','Environment'],
+  ['1G2rLwaXuKuFUI_Iva8iggvOFQgM92EOJ','Storyboard','Storyboard'],
+  ['1FEWQEGo5WWIlzbXRufjXpXA2qwDTuOLC','Illustration 05','Illustration'],
+  ['19qrke3djYr0IsU9IpoECjknmMMWZ5suD','Illustration 06','Illustration'],
+  ['11FQxmaUXD26hZ0jzxqsy3JV2geu-ucnW','Illustration 12','Illustration'],
+ ]},
+ {key:'behance',title:'Behance Case Studies',sub:'Full case studies published on Behance.',kind:'link',ar:'4/3',min:'260px',items:[
+  ['https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/b967a7142124365.Y3JvcCwyNTU2LDIwMDAsMTIwLDA.png','GODWIT — ITI Graduation','2D Design','https://www.behance.net/gallery/142124365/ITI-Graduation-Project-(2D-Design-Track)-GODWIT'],
+  ['https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/669ea3187473771.Y3JvcCwxNDAwLDEwOTUsMCww.png','Mary Anning','Visual story','https://www.behance.net/gallery/187473771/Mary-Anning-_-'],
+  ['https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/0c1a62254853511.Y3JvcCwyNDI3LDE4OTgsOTYsOTY.png','Al-Mouled Al-Nabawy','AI project','https://www.behance.net/gallery/254853511/Al-Mouled-Al-Nabawy-(AI-Project)'],
+  ['https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/b6476d142634833.Y3JvcCwyNTU2LDIwMDAsMTIwLDA.png','Otaku Magazine','Editorial','https://www.behance.net/gallery/142634833/Otaku-magazine-pamphlet-and-calendar'],
+  ['https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/5f57bd134937433.Y3JvcCwyMjAxLDE3MjEsMCww.jpg','Grand Egyptian Museum','Rebranding','https://www.behance.net/gallery/134937433/Grand-egyptien-museum-rebranding'],
+  ['https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/66b274189075909.6ad9d0a12b0a2.png','Wed Edris','Social visuals','https://www.behance.net/gallery/189075909/Wed-Edris-Social-Media-Visuals'],
+  ['https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/644f26190215621.Y3JvcCwxMDEwLDc5MCwxNTUsMA.png','IRTH Competition','Social visuals','https://www.behance.net/gallery/190215621/IRTH-Competition-Social-Media-Visuals'],
+  ['https://mir-s3-cdn-cf.behance.net/projects/404/3879af183856723.Y3JvcCwyODAwLDIxOTAsMCww.png','Nova Medical','Web design','https://www.behance.net/gallery/183856723/Nova-Medical-Web-Design-Development'],
+ ]},
 ];
+const LIMIT=9;
 const clients=[
  ['Egyptian Cure Bank','Films · Motion'],['Cure Bank For Kids','Launch campaign'],['Al-Baqiyat Al-Salihat','Cause films'],
  ['Together For Better Life','AI films'],['SIPES · SI-TECH','AI ads'],['Arabiata Kuwait','Food · Social'],
@@ -396,24 +534,45 @@ const swaps=['AI films','motion','brands','packaging','characters','stories'];
 
 /* ---------- HERO REEL ---------- */
 const reel=document.getElementById('reel');
+const pool=[...reels[0].items.slice(0,8),...reels[4].items.slice(0,8)].map(x=>D(x[0]));
 for(let c=0;c<4;c++){const col=document.createElement('div');col.className='col';
-  const set=[...work.slice(c*2),...work.slice(0,c*2)];
-  [...set,...set].forEach(w=>{const i=new Image();i.src=w.img;i.alt='';i.loading='eager';col.appendChild(i)});
+  const set=[...pool.slice(c*4),...pool.slice(0,c*4)];
+  [...set,...set].forEach(src=>{const i=new Image();i.src=src;i.alt='';col.appendChild(i)});
   reel.appendChild(col)}
 
 /* ---------- MARQUEE ---------- */
-const mqItems=['Director','Motion Designer','Graphic Designer','AI Films','Branding','Packaging','Characters','Cairo'];
+const mqItems=['Creative Motion Designer','AI Films','Branding','Packaging','Characters','Cairo'];
 document.getElementById('mq').innerHTML=[...mqItems,...mqItems].map(x=>`<span>${x}</span>`).join('');
 
-/* ---------- WORK ---------- */
-const sc=document.getElementById('scenes');
-work.forEach((w,i)=>{const a=document.createElement('a');a.className='scene'+(w.wide?' wide':'');a.dataset.f=w.f;a.href=w.u;a.target='_blank';a.rel='noopener';
-  a.innerHTML=`<div class="frame"><span class="sc mono">SC ${String(i+1).padStart(2,'0')}</span><span class="stat mono">${w.v} views</span><img src="${w.img}" alt="${w.t}" loading="lazy"></div>
-  <div class="slate"><span class="n mono">${String(i+1).padStart(2,'0')}</span><h3>${w.t}</h3><span class="cat mono">${w.c}</span></div>`;
-  sc.appendChild(a)});
-document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
-  document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));
-  document.querySelectorAll('.scene').forEach(s=>{const show=b.dataset.f==='all'||s.dataset.f===b.dataset.f;s.classList.toggle('hide',!show);if(show)s.classList.add('in')})});
+/* ---------- REELS ---------- */
+const host=document.getElementById('reels'),chap=document.getElementById('chapters');
+const tile=(r,it,i)=>{const [id,t,tag,url]=it;const a=document.createElement('a');a.className='tile';a.href=r.kind==='link'?url:DV(id);a.target='_blank';a.rel='noopener';
+  const src=r.kind==='link'?id:D(id);
+  a.innerHTML=`<div class="th"><span class="tag mono">${String(i+1).padStart(2,'0')}</span>${r.kind==='video'?'<span class="play">▶</span>':''}<img src="${src}" alt="${t}" loading="lazy" referrerpolicy="no-referrer"></div><div class="meta"><b>${t}</b><span class="mono">${tag}</span></div>`;
+  if(r.kind!=='link')a.addEventListener('click',e=>{e.preventDefault();openLB(r,it,i)});
+  return a};
+reels.forEach((r,ri)=>{const n=String(ri+1).padStart(2,'0');
+  chap.insertAdjacentHTML('beforeend',`<a href="#r-${r.key}" data-k="${r.key}">${n} ${r.title.split(' ')[0].replace(',','')}</a>`);
+  const sec=document.createElement('div');sec.className='reel-sec';sec.id='r-'+r.key;
+  sec.innerHTML=`<div class="reel-head rv"><span class="no">${n}</span><h3>${r.title}</h3><p class="mono">${r.sub} · ${r.items.length} works</p></div>`;
+  const g=document.createElement('div');g.className='tiles'+(r.feature?' feature':'');g.style.setProperty('--ar',r.ar);g.style.setProperty('--min',r.min);
+  r.items.forEach((it,i)=>{const t=tile(r,it,i);if(i>=LIMIT)t.style.display='none',t.dataset.more=1;g.appendChild(t)});
+  sec.appendChild(g);
+  if(r.items.length>LIMIT){const m=document.createElement('div');m.className='showmore';m.innerHTML=`<button class="btn">Show all ${r.items.length} ↓</button>`;
+    m.firstChild.onclick=()=>{g.querySelectorAll('[data-more]').forEach(t=>{t.style.display='';io.observe(t)});m.remove()};sec.appendChild(m)}
+  host.appendChild(sec)});
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const k=e.target.id.slice(2);chap.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.dataset.k===k))}}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('.reel-sec').forEach(s=>so.observe(s));
+
+/* ---------- LIGHTBOX ---------- */
+const lb=document.getElementById('lb'),lbm=document.getElementById('lbm');
+function openLB(r,it,i){const [id,t,tag]=it;
+  lbm.style.aspectRatio=r.kind==='image'?'auto':(r.ar==='1/1'?'16/9':'16/9');
+  lbm.innerHTML=r.kind==='image'?`<img src="https://drive.google.com/thumbnail?id=${id}&sz=w2000" alt="${t}" referrerpolicy="no-referrer" style="max-height:80vh">`:`<iframe src="${DP(id)}" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
+  document.getElementById('lbn').textContent=`${String(i+1).padStart(2,'0')} · ${tag}`;document.getElementById('lbt').textContent=t;document.getElementById('lbo').href=DV(id);
+  lb.classList.add('open');document.body.style.overflow='hidden'}
+const closeLB=()=>{lb.classList.remove('open');lbm.innerHTML='';document.body.style.overflow=''};
+document.getElementById('lbx').onclick=closeLB;lb.addEventListener('click',e=>{if(e.target===lb)closeLB()});addEventListener('keydown',e=>{if(e.key==='Escape')closeLB()});
 
 /* ---------- CLIENTS ---------- */
 document.getElementById('roll').innerHTML=clients.map(([n,s])=>`<div>${n}<small>${s}</small></div>`).join('');
@@ -423,7 +582,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return
   const b=e.target.querySelector('b[data-to]');if(b&&!b.done){b.done=1;const to=+b.dataset.to,plain=b.dataset.plain,suf=b.dataset.suf||'';const t0=performance.now();
     const step=t=>{const k=Math.min(1,(t-t0)/1600),v=Math.round(to*(1-Math.pow(1-k,3)));b.innerHTML=(plain?v:v.toLocaleString('en'))+(suf?`<em>${suf}</em>`:'');if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
   io.unobserve(e.target)}),{threshold:.15});
-document.querySelectorAll('.rv,.scene').forEach(el=>io.observe(el));
+document.querySelectorAll('.rv,.tile').forEach(el=>{if(el.style.display!=='none')io.observe(el)});
 
 /* ---------- SCRIPT SCRUB ---------- */
 const scrub=document.getElementById('scrub');
@@ -445,7 +604,7 @@ document.getElementById('yr').textContent=new Date().getFullYear();
 const cur=document.getElementById('cursor');let cx=0,cy=0,tx=0,ty=0;
 addEventListener('mousemove',e=>{tx=e.clientX;ty=e.clientY});
 (function loop(){cx+=(tx-cx)*.2;cy+=(ty-cy)*.2;cur.style.left=cx+'px';cur.style.top=cy+'px';requestAnimationFrame(loop)})();
-document.addEventListener('mouseover',e=>cur.classList.toggle('big',!!e.target.closest('.scene')));
+document.addEventListener('mouseover',e=>cur.classList.toggle('big',!!e.target.closest('.tile')));
 
 /* ---------- FILM LEADER ---------- */
 const leader=document.getElementById('leader'),num=document.getElementById('num'),sweep=document.getElementById('sweep');
