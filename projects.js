@@ -88,6 +88,18 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
+   "file": "assets/videos/tfbl-sadaqa-doors.mp4",
+   "preview": "assets/previews/tfbl-sadaqa-doors.mp4",
+   "cover": "assets/covers/tfbl-sadaqa-doors.webp",
+   "pos": "50% 48%",
+   "title": "One Sadaqa, Many Doors — صدقة واحدة",
+   "client": "معًا لحياة أفضل · TFBL",
+   "year": 2026,
+   "type": "AI cause film · 1:12"
+  },
+  {
+   "section": "films",
+   "kind": "video",
    "drive": "1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5",
    "title": "Al-Mouled Al-Nabawy",
    "client": "Target",
