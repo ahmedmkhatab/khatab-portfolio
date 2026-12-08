@@ -500,6 +500,21 @@ footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;paddin
   .title{font-size:clamp(3.2rem,17vw,5rem)}
   .tl{grid-template-columns:78px 1fr}
 }
+
+/* hero reel wall */
+.hwall{position:absolute;z-index:1;top:0;bottom:0;right:clamp(24px,4vw,80px);width:min(36vw,660px);display:flex;gap:16px;pointer-events:none;
+  transform:perspective(1600px) rotateY(-16deg) rotateZ(5deg);transform-origin:right center;
+  opacity:0;transition:opacity 1.6s var(--ease) .6s}
+.loaded .hwall{opacity:1}
+.hwall .col{flex:1;overflow:hidden;min-width:0;-webkit-mask-image:linear-gradient(to bottom,transparent 2%,#000 24%,#000 72%,transparent 95%);mask-image:linear-gradient(to bottom,transparent 2%,#000 24%,#000 72%,transparent 95%)}
+.hwall .strip{display:flex;flex-direction:column;will-change:transform;animation:hw 70s linear infinite}
+.hwall .col:nth-child(2) .strip{animation-duration:88s;animation-direction:reverse}
+.hwall .col:nth-child(3) .strip{animation-duration:62s}
+.hwall img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;margin-bottom:16px;filter:saturate(.95) brightness(.72);box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.hwall.off .strip{animation-play-state:paused}
+@keyframes hw{from{transform:translate3d(0,0,0)}to{transform:translate3d(0,-50%,0)}}
+@media (max-width:1180px){.hwall{display:none}}
+@media (min-width:1181px){.hero-foot{grid-template-columns:minmax(0,700px)}.hero-actions{justify-content:flex-start}.hero-in{max-width:calc(100% - min(36vw,660px) - 40px)}.hero{padding-bottom:clamp(96px,12vh,120px)}}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
   .title .row>span,.tile,.rv{transform:none!important;opacity:1!important}
@@ -537,6 +552,7 @@ footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;paddin
 <main>
 <section class="hero" id="top">
   <div class="bgv" id="bgv" aria-hidden="true"></div>
+  <div class="hwall" id="hwall" aria-hidden="true"><div class="col"><div class="strip"></div></div><div class="col"><div class="strip"></div></div><div class="col"><div class="strip"></div></div></div>
   <div class="hero-in">
     <p class="kicker mono"><i></i>Creative Motion Designer · Cairo</p>
     <h1 class="title"><span class="row"><span>Ahmed</span></span><span class="row"><span><span class="outline">Khatab</span><span class="dot">.</span></span></span></h1>
@@ -662,6 +678,6 @@ footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;paddin
 </div>
 
 <script src="projects.js" defer></script>
-<script src="assets/app.js?v=f65780c2" defer></script>
+<script src="assets/app.js?v=ee7f1fdf" defer></script>
 </body>
 </html>

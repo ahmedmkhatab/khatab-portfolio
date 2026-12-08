@@ -31,6 +31,15 @@ if(!reduce&&reelItems.length){
   document.addEventListener('visibilitychange',sync);
 }
 
+/* HERO REEL WALL (desktop) */
+const hw=$('#hwall');
+if(hw&&matchMedia('(min-width:1181px)').matches){
+  const pick=['films','animation','brand','social','illustration','films','logo'];const pool=[];const by={};
+  P.items.forEach(i=>{if(cover(i))(by[i.section]=by[i.section]||[]).push(i)});
+  for(let r=0;pool.length<24&&r<12;r++)pick.forEach(k=>{const it=(by[k]||[])[r];if(it&&!pool.includes(it)&&pool.length<24)pool.push(it)});
+  hw.querySelectorAll('.strip').forEach((st,c)=>{const mine=pool.filter((_,i)=>i%3===c);const html=mine.map(it=>`<img src="${esc(cover(it))}" alt="" loading="lazy" decoding="async" style="${it.pos?`object-position:${esc(it.pos)}`:''}">`).join('');st.innerHTML=html+html});
+  new IntersectionObserver(es=>hw.classList.toggle('off',!es[0].isIntersecting)).observe(hw);
+}
 /* WORK */
 const LIM={wide:mobile?4:10,square:mobile?6:10,doc:mobile?6:8,portrait:mobile?6:8};
 const host=$('#sections'),chap=$('#chapters');
