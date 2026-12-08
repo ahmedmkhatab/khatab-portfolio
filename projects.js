@@ -1019,6 +1019,18 @@ window.PROJECTS = {
    "logo": "assets/logos/24-clinic.png"
   },
   {
+   "name": "Base",
+   "logo": "assets/logos/base.png"
+  },
+  {
+   "name": "Baroon",
+   "logo": "assets/logos/baroon.png"
+  },
+  {
+   "name": "Scale",
+   "logo": "assets/logos/scale.png"
+  },
+  {
    "name": "Together For Better Life"
   },
   {
@@ -1046,12 +1058,6 @@ window.PROJECTS = {
    "name": "IRTH"
   },
   {
-   "name": "Base"
-  },
-  {
-   "name": "Baroon"
-  },
-  {
    "name": "Sokoon"
   },
   {
@@ -1074,9 +1080,6 @@ window.PROJECTS = {
   },
   {
    "name": "Best Blend"
-  },
-  {
-   "name": "Scale"
   },
   {
    "name": "Vitals"
