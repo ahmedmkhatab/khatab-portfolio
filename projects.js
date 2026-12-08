@@ -1144,6 +1144,11 @@ window.PROJECTS = {
    "scale": 1.3
   },
   {
+   "name": "Açaí Vibes",
+   "logo": "assets/logos/acai-vibes.webp",
+   "ar": 1.439
+  },
+  {
    "name": "Samy Salem",
    "logo": "assets/logos/samy-salem.webp",
    "ar": 4.0
