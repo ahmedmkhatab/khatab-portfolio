@@ -293,6 +293,28 @@ window.PROJECTS = {
   {
    "section": "animation",
    "kind": "video",
+   "file": "assets/videos/cbk-missing-piece.mp4",
+   "preview": "assets/previews/cbk-missing-piece.mp4",
+   "cover": "assets/covers/cbk-missing-piece.webp",
+   "title": "The Missing Piece — القطعة الناقصة",
+   "client": "بنك شفاء الأطفال · Cure Bank For Kids",
+   "year": 2026,
+   "type": "2D animated film"
+  },
+  {
+   "section": "animation",
+   "kind": "video",
+   "file": "assets/videos/cbk-7esba.mp4",
+   "preview": "assets/previews/cbk-7esba.mp4",
+   "cover": "assets/covers/cbk-7esba.webp",
+   "title": "Another Calculation — حسبة تانية",
+   "client": "بنك شفاء الأطفال · Cure Bank For Kids",
+   "year": 2026,
+   "type": "Motion explainer · mascot"
+  },
+  {
+   "section": "animation",
+   "kind": "video",
    "drive": "1IirLahZ3pLg44drZM4zzmi34vRxncRYV",
    "title": "Mary Anning — ماري أنينج",
    "client": "ITI",
