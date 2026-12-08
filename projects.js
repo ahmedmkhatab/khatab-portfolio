@@ -446,6 +446,16 @@ window.PROJECTS = {
    "type": "Logo motion"
   },
   {
+   "section": "logo",
+   "kind": "video",
+   "file": "assets/videos/fcc-logo.mp4",
+   "cover": "assets/covers/fcc-logo.webp",
+   "title": "Future Commercial Center",
+   "client": "FCC",
+   "year": 2026,
+   "type": "Logo motion"
+  },
+  {
    "section": "brand",
    "kind": "video",
    "file": "assets/videos/maqam-branding.mp4",
@@ -1138,6 +1148,10 @@ window.PROJECTS = {
   {
    "name": "Shrubs — Creative Woodenwork",
    "logo": "assets/logos/shrubs.png"
+  },
+  {
+   "name": "Future Commercial Center",
+   "logo": "assets/logos/fcc.png"
   },
   {
    "name": "Mainfold · Earthfolds"
