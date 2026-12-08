@@ -992,214 +992,265 @@ window.PROJECTS = {
   {
    "name": "Egyptian Cure Bank",
    "logo": "assets/logos/ecb.webp",
-   "scale": 1.3
+   "scale": 1.3,
+   "ar": 1.532
   },
   {
    "name": "Al-Baqiyat Al-Salihat",
    "logo": "assets/logos/baqiyat.webp",
-   "scale": 1.2
+   "scale": 1.2,
+   "ar": 1.739
   },
   {
    "name": "Cure Bank For Kids",
    "logo": "assets/logos/cbk.webp",
-   "scale": 1.15
+   "scale": 1.15,
+   "ar": 1.497
   },
   {
    "name": "SIPES · SI-TECH",
    "logo": "assets/logos/sipes.webp",
-   "scale": 1.1
+   "scale": 1.1,
+   "ar": 1.662
   },
   {
    "name": "Cooperation Petroleum",
-   "logo": "assets/logos/cpc.webp"
+   "logo": "assets/logos/cpc.webp",
+   "ar": 1.816
   },
   {
    "name": "Maersk",
-   "logo": "assets/logos/maersk.webp"
+   "logo": "assets/logos/maersk.webp",
+   "ar": 3.972
   },
   {
    "name": "TPS Zambia",
-   "logo": "assets/logos/tps-zambia.webp"
+   "logo": "assets/logos/tps-zambia.webp",
+   "ar": 1.321
   },
   {
    "name": "Maqam Al Oud",
-   "logo": "assets/logos/maqam.webp"
+   "logo": "assets/logos/maqam.webp",
+   "ar": 0.455
   },
   {
    "name": "Together For Better Life",
-   "logo": "assets/logos/tfbl.webp"
+   "logo": "assets/logos/tfbl.webp",
+   "ar": 1.335
   },
   {
    "name": "IRTH Award",
-   "logo": "assets/logos/irth.webp"
+   "logo": "assets/logos/irth.webp",
+   "ar": 0.82
   },
   {
    "name": "Egyptian Society for Industrial Development",
-   "logo": "assets/logos/esid.webp"
+   "logo": "assets/logos/esid.webp",
+   "ar": 0.809
   },
   {
    "name": "Markaship",
-   "logo": "assets/logos/markaship.webp"
+   "logo": "assets/logos/markaship.webp",
+   "ar": 2.667
   },
   {
    "name": "ISL Catering",
-   "logo": "assets/logos/isl.webp"
+   "logo": "assets/logos/isl.webp",
+   "ar": 1.016
   },
   {
    "name": "SAG — Salama Automotive Group",
-   "logo": "assets/logos/sag.webp"
+   "logo": "assets/logos/sag.webp",
+   "ar": 0.659
   },
   {
    "name": "EGY Silver",
-   "logo": "assets/logos/egy-silver.webp"
+   "logo": "assets/logos/egy-silver.webp",
+   "ar": 1.938
   },
   {
    "name": "Meras Developments",
-   "logo": "assets/logos/meras.webp"
+   "logo": "assets/logos/meras.webp",
+   "ar": 2.295
   },
   {
    "name": "Arabiata Kuwait",
-   "logo": "assets/logos/arabiata.webp"
+   "logo": "assets/logos/arabiata.webp",
+   "ar": 2.839
   },
   {
    "name": "Zabehaty · Oasis Livestock",
-   "logo": "assets/logos/zabehaty.webp"
+   "logo": "assets/logos/zabehaty.webp",
+   "ar": 0.998
   },
   {
    "name": "Samy Salem",
-   "logo": "assets/logos/samy-salem.webp"
+   "logo": "assets/logos/samy-salem.webp",
+   "ar": 4.0
   },
   {
    "name": "Akady",
-   "logo": "assets/logos/akady.webp"
+   "logo": "assets/logos/akady.webp",
+   "ar": 0.78
   },
   {
    "name": "T Break",
    "logo": "assets/logos/t-break.webp",
-   "scale": 1.3
+   "scale": 1.3,
+   "ar": 0.736
   },
   {
    "name": "Future Commercial Center",
-   "logo": "assets/logos/fcc.webp"
+   "logo": "assets/logos/fcc.webp",
+   "ar": 4.828
   },
   {
    "name": "RPC Contracting",
-   "logo": "assets/logos/rpc.webp"
+   "logo": "assets/logos/rpc.webp",
+   "ar": 2.814
   },
   {
    "name": "Target Zone",
-   "logo": "assets/logos/target-zone.webp"
+   "logo": "assets/logos/target-zone.webp",
+   "ar": 1.801
   },
   {
    "name": "Happy Home Academy",
-   "logo": "assets/logos/happy-home.webp"
+   "logo": "assets/logos/happy-home.webp",
+   "ar": 0.859
   },
   {
    "name": "Cairo Gourmet",
-   "logo": "assets/logos/cairo-gourmet.webp"
+   "logo": "assets/logos/cairo-gourmet.webp",
+   "ar": 1.25
   },
   {
    "name": "Mood — Where Rome Meets the Nile",
-   "logo": "assets/logos/mood.webp"
+   "logo": "assets/logos/mood.webp",
+   "ar": 2.642
   },
   {
    "name": "Rewired to Grow",
-   "logo": "assets/logos/rewired.webp"
+   "logo": "assets/logos/rewired.webp",
+   "ar": 3.111
   },
   {
    "name": "Areej Furniture",
-   "logo": "assets/logos/areej.webp"
+   "logo": "assets/logos/areej.webp",
+   "ar": 2.059
   },
   {
    "name": "Shrubs — Creative Woodenwork",
-   "logo": "assets/logos/shrubs.webp"
+   "logo": "assets/logos/shrubs.webp",
+   "ar": 0.825
   },
   {
    "name": "Aubusson Design",
-   "logo": "assets/logos/aubusson.webp"
+   "logo": "assets/logos/aubusson.webp",
+   "ar": 1.505
   },
   {
    "name": "Fitova",
-   "logo": "assets/logos/fitova.webp"
+   "logo": "assets/logos/fitova.webp",
+   "ar": 2.187
   },
   {
    "name": "Palestine Drinks",
-   "logo": "assets/logos/palestine-cola.webp"
+   "logo": "assets/logos/palestine-cola.webp",
+   "ar": 2.623
   },
   {
    "name": "SAGmatics",
-   "logo": "assets/logos/sagmatecs.webp"
+   "logo": "assets/logos/sagmatecs.webp",
+   "ar": 4.211
   },
   {
    "name": "Mohamed Abdel Maaboud",
    "logo": "assets/logos/abdel-maaboud.webp",
-   "scale": 1.15
+   "scale": 1.15,
+   "ar": 1.499
   },
   {
    "name": "Lem Contracting",
-   "logo": "assets/logos/lem.webp"
+   "logo": "assets/logos/lem.webp",
+   "ar": 1.236
   },
   {
    "name": "Scale",
-   "logo": "assets/logos/scale.webp"
+   "logo": "assets/logos/scale.webp",
+   "ar": 2.179
   },
   {
    "name": "Base",
-   "logo": "assets/logos/base.webp"
+   "logo": "assets/logos/base.webp",
+   "ar": 3.353
   },
   {
    "name": "Baroon",
-   "logo": "assets/logos/baroon.webp"
+   "logo": "assets/logos/baroon.webp",
+   "ar": 2.882
   },
   {
    "name": "24 Clinic",
-   "logo": "assets/logos/24-clinic.webp"
+   "logo": "assets/logos/24-clinic.webp",
+   "ar": 4.48
   },
   {
    "name": "4Sure Events",
-   "logo": "assets/logos/4sure.webp"
+   "logo": "assets/logos/4sure.webp",
+   "ar": 2.039
   },
   {
    "name": "Aldora",
-   "logo": "assets/logos/aldora.webp"
+   "logo": "assets/logos/aldora.webp",
+   "ar": 4.606
   },
   {
    "name": "Qaid",
-   "logo": "assets/logos/qaid.webp"
+   "logo": "assets/logos/qaid.webp",
+   "ar": 2.188
   },
   {
    "name": "Abo El Seed",
-   "logo": "assets/logos/abo-el-seed.webp"
+   "logo": "assets/logos/abo-el-seed.webp",
+   "ar": 0.859
   },
   {
    "name": "Valore",
-   "logo": "assets/logos/valore.webp"
+   "logo": "assets/logos/valore.webp",
+   "ar": 1.0
   },
   {
    "name": "Bella",
-   "logo": "assets/logos/bella.webp"
+   "logo": "assets/logos/bella.webp",
+   "ar": 2.617
   },
   {
    "name": "7areef",
-   "logo": "assets/logos/7areef.webp"
+   "logo": "assets/logos/7areef.webp",
+   "ar": 2.514
   },
   {
    "name": "Aura",
    "logo": "assets/logos/aura.webp",
-   "scale": 0.85
+   "scale": 0.85,
+   "ar": 2.557
   },
   {
    "name": "Coral",
    "logo": "assets/logos/coral.webp",
-   "scale": 0.85
+   "scale": 0.85,
+   "ar": 2.902
   },
   {
    "name": "Wededris Perfume",
-   "logo": "assets/logos/wed-edris.webp"
+   "logo": "assets/logos/wed-edris.webp",
+   "ar": 1.011
   },
   {
    "name": "POA — Piece of Art",
-   "logo": "assets/logos/poa.webp"
+   "logo": "assets/logos/poa.webp",
+   "ar": 0.874
   },
   {
    "name": "Mainfold · Earthfolds"

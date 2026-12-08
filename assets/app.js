@@ -91,9 +91,12 @@ addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key
 
 
 /* LOGO MARQUEE */
-const lg=P.clients.filter(c=>c.logo);const tt=$('#trustTrack');
-tt.innerHTML=[...lg,...lg].map(c=>`<img src="${esc(c.logo)}" alt="${esc(c.name)} logo" loading="lazy" decoding="async">`).join('');
-tt.querySelectorAll('img').forEach(im=>{const f=()=>{const r=im.naturalWidth/im.naturalHeight||1;im.style.setProperty('--s',Math.min(1.35,Math.max(.6,Math.pow(1.6/r,.45))).toFixed(2))};im.complete?f():im.addEventListener('load',f,{once:true})});
+const lg=P.clients.filter(c=>c.logo).slice(0,24);const tt=$('#trustTrack');
+const H=mobile?40:54;
+const one=lg.map(c=>{const s=Math.min(1.3,Math.max(.62,Math.pow(1.6/(c.ar||1.6),.45))),h=Math.round(H*s*(+c.scale||1)),w=Math.round(h*(c.ar||1.6));const sm=c.logo.replace('assets/logos/','assets/logos/sm/');
+  return `<img src="${esc(sm)}" alt="${esc(c.name)} logo" width="${w}" height="${h}" decoding="async">`}).join('');
+tt.innerHTML=one+one.replace(/alt="[^"]*"/g,'alt="" aria-hidden="true"');
+Promise.all([...tt.querySelectorAll('img')].map(im=>im.decode?im.decode().catch(()=>{}):0)).then(()=>tt.classList.add('run'));
 /* pause looping animations that are off screen */
 const vis=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('off',!e.isIntersecting)));
 document.querySelectorAll('.trust,.end').forEach(el=>vis.observe(el));
