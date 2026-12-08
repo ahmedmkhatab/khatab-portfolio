@@ -426,6 +426,38 @@ window.PROJECTS = {
    "type": "Logo motion"
   },
   {
+   "section": "logo",
+   "kind": "video",
+   "file": "assets/videos/meras-logo.mp4",
+   "cover": "assets/covers/meras-logo.webp",
+   "title": "Meras Developments",
+   "client": "Meras Developments",
+   "year": 2026,
+   "type": "Logo motion"
+  },
+  {
+   "section": "brand",
+   "kind": "video",
+   "file": "assets/videos/maqam-branding.mp4",
+   "preview": "assets/previews/maqam-branding.mp4",
+   "cover": "assets/covers/maqam-branding.webp",
+   "title": "Maqam Al Oud — Award-winning Branding",
+   "client": "Maqam Al Oud · Target",
+   "year": 2026,
+   "type": "Branding & packaging"
+  },
+  {
+   "section": "brand",
+   "kind": "video",
+   "file": "assets/videos/markaship-branding.mp4",
+   "preview": "assets/previews/markaship-branding.mp4",
+   "cover": "assets/covers/markaship-branding.webp",
+   "title": "Markaship — Branding Motion",
+   "client": "Markaship · Target",
+   "year": 2026,
+   "type": "Branding motion"
+  },
+  {
    "section": "brand",
    "kind": "pdf",
    "drive": "1yB1xXFJANiELG1hvNUY9cHZOOIGwugIh",
@@ -1060,6 +1092,30 @@ window.PROJECTS = {
   {
    "name": "IRTH Award",
    "logo": "assets/logos/irth.png"
+  },
+  {
+   "name": "Meras Developments",
+   "logo": "assets/logos/meras.png"
+  },
+  {
+   "name": "Egyptian Society for Industrial Development",
+   "logo": "assets/logos/esid.png"
+  },
+  {
+   "name": "Zabehaty · Oasis Livestock",
+   "logo": "assets/logos/zabehaty.png"
+  },
+  {
+   "name": "Mood — Where Rome Meets the Nile",
+   "logo": "assets/logos/mood.png"
+  },
+  {
+   "name": "Maqam Al Oud",
+   "logo": "assets/logos/maqam.png"
+  },
+  {
+   "name": "Maersk",
+   "logo": "assets/logos/maersk.png"
   },
   {
    "name": "Mainfold · Earthfolds"
