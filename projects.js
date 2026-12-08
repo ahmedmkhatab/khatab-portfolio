@@ -110,16 +110,6 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
-   "file": "assets/videos/wededris-powder-pukka.mp4",
-   "preview": "assets/previews/wededris-powder-pukka.mp4",
-   "cover": "assets/covers/wededris-powder-pukka.webp",
-   "title": "Wed Edris — Powder & Pukka",
-   "client": "Wed Edris Perfume",
-   "type": "AI perfume film"
-  },
-  {
-   "section": "films",
-   "kind": "video",
    "file": "assets/videos/sipes-eid.mp4",
    "preview": "assets/previews/sipes-eid.mp4",
    "cover": "assets/covers/sipes-eid.webp",
@@ -373,6 +363,16 @@ window.PROJECTS = {
    "client": "بنك شفاء الأطفال · Cure Bank For Kids",
    "year": 2026,
    "type": "Motion explainer · mascot"
+  },
+  {
+   "section": "animation",
+   "kind": "video",
+   "file": "assets/videos/wededris-powder-pukka.mp4",
+   "preview": "assets/previews/wededris-powder-pukka.mp4",
+   "cover": "assets/covers/wededris-powder-pukka.webp",
+   "title": "Wed Edris — Powder & Pukka",
+   "client": "Wed Edris Perfume",
+   "type": "Collage animation · perfume"
   },
   {
    "section": "animation",
