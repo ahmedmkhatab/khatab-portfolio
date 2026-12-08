@@ -1,111 +1,450 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>خطاب | Khattab — Director · Motion · Design</title>
-  <meta name="description" content="Khattab — director, producer, motion designer and graphic designer. Portfolio of films, motion, branding, packaging and character design." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ahmed Khatab — Director · Motion · Design</title>
+<meta name="description" content="Ahmed Khatab (أحمد خطاب) — director, motion designer and graphic designer at Target Digital Solutions, Cairo." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cairo:wght@400;700;900&family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#070707; --ink:#f3efe8; --mute:#8b877f; --line:#1f1e1c;
+  --accent:#ff3b1f; --accent2:#ff8a00;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --display:"Anton",Impact,sans-serif; --mono:"JetBrains Mono",monospace; --ar:"Cairo",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Inter",sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+::selection{background:var(--accent);color:#000}
+.mono{font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase}
+.ar{font-family:var(--ar)}
+
+/* film grain + vignette */
+.grain{position:fixed;inset:-50%;z-index:90;pointer-events:none;opacity:.07;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:grain 1s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-5%,3%)}40%{transform:translate(4%,-6%)}60%{transform:translate(-3%,5%)}80%{transform:translate(6%,2%)}100%{transform:translate(0,0)}}
+
+/* cursor */
+.cursor{position:fixed;z-index:95;left:0;top:0;width:12px;height:12px;border-radius:50%;background:var(--accent);
+  pointer-events:none;transform:translate(-50%,-50%);transition:width .3s var(--ease),height .3s var(--ease),background .3s;mix-blend-mode:difference}
+.cursor.big{width:86px;height:86px;background:#fff}
+.cursor span{position:absolute;inset:0;display:grid;place-items:center;font:600 .62rem var(--mono);color:#000;opacity:0;letter-spacing:.1em}
+.cursor.big span{opacity:1}
+@media (hover:none){.cursor{display:none}}
+
+/* ---------- FILM LEADER INTRO ---------- */
+.leader{position:fixed;inset:0;z-index:100;background:#0c0c0c;display:grid;place-items:center;transition:opacity .8s var(--ease),visibility .8s}
+.leader.done{opacity:0;visibility:hidden}
+.leader .ring{position:relative;width:min(56vmin,420px);aspect-ratio:1;border-radius:50%;border:2px solid #444;display:grid;place-items:center;overflow:hidden}
+.leader .ring::before,.leader .ring::after{content:"";position:absolute;background:#444}
+.leader .ring::before{width:2px;height:100%}
+.leader .ring::after{height:2px;width:100%}
+.leader .sweep{position:absolute;inset:0;border-radius:50%;background:conic-gradient(rgba(255,59,31,.35) var(--a,0deg),transparent 0)}
+.leader .num{position:relative;font:400 clamp(6rem,22vmin,11rem)/1 var(--display);color:var(--ink);z-index:2}
+.leader .meta{position:absolute;bottom:6vh;left:0;right:0;display:flex;justify-content:space-between;padding:0 6vw;color:var(--mute)}
+
+/* ---------- NAV ---------- */
+nav.top{position:fixed;top:0;left:0;right:0;z-index:80;display:flex;justify-content:space-between;align-items:center;padding:22px 4vw;mix-blend-mode:difference}
+nav.top .brand{font:400 1.4rem var(--display);letter-spacing:.04em}
+nav.top .brand b{color:var(--accent)}
+nav.top ul{display:flex;gap:28px;list-style:none}
+nav.top a{position:relative}
+nav.top ul a::after{content:"";position:absolute;left:0;bottom:-4px;height:1px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease)}
+nav.top ul a:hover::after{transform:scaleX(1);transform-origin:left}
+.rec{display:flex;align-items:center;gap:8px}
+.rec i{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.15}}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;height:100vh;min-height:640px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+.reel{position:absolute;inset:0;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:10px;transform:rotate(-6deg) scale(1.35);opacity:.38;filter:grayscale(1) contrast(1.1)}
+.reel .col{display:flex;flex-direction:column;gap:10px;animation:up 60s linear infinite}
+.reel .col:nth-child(even){animation-name:down;animation-duration:70s}
+.reel img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+@keyframes up{to{transform:translateY(-50%)}}
+@keyframes down{from{transform:translateY(-50%)}to{transform:translateY(0)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  radial-gradient(120% 80% at 50% 40%,transparent 20%,rgba(7,7,7,.85) 70%),linear-gradient(to top,var(--bg) 8%,transparent 55%)}
+.bars::before,.bars::after{content:"";position:absolute;left:0;right:0;height:7vh;background:#000;z-index:3;transition:height 1.4s var(--ease)}
+.bars::before{top:0}.bars::after{bottom:0}
+.loaded .bars::before,.loaded .bars::after{height:0}
+.hero-in{position:relative;z-index:4;padding:0 4vw 6vh}
+.hero .kicker{display:flex;gap:18px;align-items:center;color:var(--mute);margin-bottom:2vh}
+.hero .kicker .line{flex:0 0 60px;height:1px;background:var(--accent)}
+.title{font:400 clamp(4rem,15.5vw,16rem)/.84 var(--display);letter-spacing:-.01em;text-transform:uppercase}
+.title .row{display:block;overflow:hidden}
+.title .row span{display:inline-block;transform:translateY(105%);transition:transform 1.3s var(--ease)}
+.loaded .title .row span{transform:none}
+.loaded .title .row:nth-child(2) span{transition-delay:.12s}
+.title .outline{color:transparent;-webkit-text-stroke:1.5px var(--ink)}
+.title .dot{color:var(--accent)}
+.hero-foot{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-top:4vh;flex-wrap:wrap}
+.roles{font-size:clamp(1.1rem,2vw,1.6rem);font-weight:300;max-width:640px;line-height:1.4}
+.roles .swap{color:var(--accent);font-weight:600;display:inline-block;min-width:8ch}
+.hero-name-ar{font:900 clamp(1.4rem,3vw,2.4rem) var(--ar);color:var(--mute)}
+.tc{color:var(--mute);text-align:right}
+.tc b{display:block;color:var(--ink);font:600 1.1rem var(--mono);letter-spacing:.08em}
+
+/* ---------- MARQUEE ---------- */
+.marquee{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:22px 0;background:#0a0a0a}
+.marquee .track{display:inline-flex;gap:60px;animation:mq 40s linear infinite;font:400 clamp(1.6rem,3.4vw,2.8rem) var(--display);text-transform:uppercase}
+.marquee .track span{display:inline-flex;align-items:center;gap:60px}
+.marquee .track span::after{content:"✦";color:var(--accent);font-size:.6em}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- SECTION HEAD ---------- */
+section{position:relative}
+.wrap{padding:16vh 4vw}
+.shead{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:8vh;border-bottom:1px solid var(--line);padding-bottom:24px}
+.shead h2{font:400 clamp(3rem,9vw,8rem)/.9 var(--display);text-transform:uppercase}
+.shead h2 em{font-style:normal;color:var(--accent)}
+.shead .side{color:var(--mute);max-width:360px;text-align:right}
+
+/* ---------- WORK ---------- */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:5vh}
+.filters button{font:600 .7rem var(--mono);letter-spacing:.14em;text-transform:uppercase;background:none;color:var(--mute);border:1px solid var(--line);padding:10px 16px;border-radius:99px;cursor:pointer;transition:all .3s}
+.filters button:hover{color:var(--ink);border-color:var(--mute)}
+.filters button.on{background:var(--accent);border-color:var(--accent);color:#000}
+.scenes{display:grid;grid-template-columns:repeat(12,1fr);gap:3vw 2vw}
+.scene{grid-column:span 6;position:relative;display:block;opacity:0;transform:translateY(60px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.scene.in{opacity:1;transform:none}
+.scene.wide{grid-column:span 12}
+.scene.hide{display:none}
+.scene .frame{position:relative;overflow:hidden;border-radius:6px;aspect-ratio:16/10;background:#111}
+.scene.wide .frame{aspect-ratio:21/9}
+.scene .frame img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.4s var(--ease),filter 1s;filter:grayscale(.85) brightness(.85)}
+.scene:hover .frame img{transform:scale(1);filter:none}
+.scene .frame::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.55),transparent 45%);pointer-events:none}
+.scene .sc{position:absolute;top:16px;left:16px;z-index:2;background:rgba(0,0,0,.55);backdrop-filter:blur(8px);padding:6px 10px;border-radius:4px}
+.scene .stat{position:absolute;top:16px;right:16px;z-index:2;color:#fff;opacity:.8}
+.slate{display:grid;grid-template-columns:auto 1fr auto;gap:18px;align-items:baseline;padding-top:16px}
+.slate .n{color:var(--accent)}
+.slate h3{font:600 clamp(1.1rem,1.8vw,1.5rem) "Inter";letter-spacing:-.01em}
+.slate .cat{color:var(--mute)}
+.more{margin-top:8vh;display:flex;justify-content:center}
+.btn{display:inline-flex;align-items:center;gap:14px;padding:18px 28px;border:1px solid var(--ink);border-radius:99px;font:600 .75rem var(--mono);letter-spacing:.14em;text-transform:uppercase;transition:background .4s,color .4s}
+.btn:hover{background:var(--ink);color:#000}
+.btn.solid{background:var(--accent);border-color:var(--accent);color:#000}
+.btn.solid:hover{background:var(--ink);border-color:var(--ink)}
+
+/* ---------- ABOUT / SCRIPT ---------- */
+.about{display:grid;grid-template-columns:5fr 7fr;gap:6vw;align-items:start}
+.portrait{position:sticky;top:14vh}
+.portrait .ph{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:#111}
+.portrait img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.15);transition:filter .8s}
+.portrait .ph:hover img{filter:grayscale(0)}
+.portrait .ph::before{content:"";position:absolute;inset:14px;border:1px solid rgba(255,255,255,.25);z-index:2;pointer-events:none}
+.portrait .cap{display:flex;justify-content:space-between;margin-top:14px;color:var(--mute)}
+.script .scn{color:var(--accent);margin-bottom:28px}
+.script p.big{font-size:clamp(1.6rem,3.2vw,2.8rem);line-height:1.25;font-weight:300;letter-spacing:-.015em}
+.script p.big .w{opacity:.14;transition:opacity .4s}
+.script p.big .w.on{opacity:1}
+.script p.big strong{font-weight:600}
+.timeline{margin-top:10vh;border-top:1px solid var(--line)}
+.tl{display:grid;grid-template-columns:120px 1fr auto;gap:20px;padding:26px 0;border-bottom:1px solid var(--line);align-items:baseline;transition:padding .4s var(--ease)}
+.tl:hover{padding-left:14px}
+.tl .y{color:var(--accent)}
+.tl h4{font-size:1.25rem;font-weight:600}
+.tl p{color:var(--mute);font-size:.95rem}
+
+/* ---------- STATS ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line)}
+.stats div{padding:6vh 3vw;border-left:1px solid var(--line)}
+.stats div:first-child{border-left:0}
+.stats b{display:block;font:400 clamp(3rem,7vw,6rem)/1 var(--display)}
+.stats b em{font-style:normal;color:var(--accent)}
+.stats span{color:var(--mute)}
+
+/* ---------- SERVICES ---------- */
+.svc{border-top:1px solid var(--line)}
+.svc-row{position:relative;display:grid;grid-template-columns:90px 1fr 1.2fr;gap:30px;padding:4.5vh 0;border-bottom:1px solid var(--line);align-items:center;overflow:hidden}
+.svc-row::before{content:"";position:absolute;inset:0;background:var(--accent);transform:scaleY(0);transform-origin:bottom;transition:transform .6s var(--ease);z-index:0}
+.svc-row:hover::before{transform:scaleY(1)}
+.svc-row>*{position:relative;z-index:1;transition:color .4s}
+.svc-row:hover>*{color:#000}
+.svc-row .i{color:var(--mute)}
+.svc-row h3{font:400 clamp(2rem,4.6vw,4.2rem)/1 var(--display);text-transform:uppercase}
+.svc-row p{color:var(--mute);font-size:1.05rem;max-width:520px}
+
+/* ---------- CLIENTS / CREDITS ---------- */
+.credits{text-align:center;overflow:hidden}
+.credits .roll{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.credits .roll div{padding:5vh 2vw;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font:600 1.05rem "Inter";color:var(--mute);transition:color .3s,background .3s}
+.credits .roll div small{display:block;font:400 .66rem var(--mono);letter-spacing:.14em;text-transform:uppercase;margin-top:6px;opacity:.6}
+.credits .roll div:hover{color:var(--ink);background:#0e0e0e}
+
+/* ---------- END CARD ---------- */
+.end{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:14vh 4vw;position:relative;overflow:hidden}
+.end::before{content:"";position:absolute;width:70vmax;height:70vmax;border-radius:50%;background:radial-gradient(circle,rgba(255,59,31,.22),transparent 60%);filter:blur(30px);animation:pulse 8s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.15)}}
+.end>*{position:relative}
+.end .fin{color:var(--mute);margin-bottom:4vh}
+.end h2{font:400 clamp(3.6rem,13vw,13rem)/.86 var(--display);text-transform:uppercase}
+.end h2 .outline{color:transparent;-webkit-text-stroke:1.5px var(--ink)}
+.end h2 em{font-style:normal;color:var(--accent)}
+.end .ctas{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin:6vh 0}
+.socials{display:flex;gap:30px;flex-wrap:wrap;justify-content:center}
+.socials a{color:var(--mute);transition:color .3s}
+.socials a:hover{color:var(--accent)}
+footer{display:flex;justify-content:space-between;padding:26px 4vw;border-top:1px solid var(--line);color:var(--mute);flex-wrap:wrap;gap:10px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width:900px){
+  nav.top ul{display:none}
+  .scene,.scene.wide{grid-column:span 12}
+  .scene.wide .frame{aspect-ratio:16/10}
+  .about{grid-template-columns:1fr}
+  .portrait{position:relative;top:0;max-width:420px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stats div:nth-child(3){border-left:0}
+  .stats div{border-top:1px solid var(--line)}
+  .svc-row{grid-template-columns:50px 1fr}
+  .svc-row p{grid-column:2}
+  .tl{grid-template-columns:80px 1fr}
+  .tl .mono:last-child{display:none}
+  .reel{grid-template-columns:repeat(2,1fr)}
+  .shead .side{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .title .row span,.scene,.rv{transform:none!important;opacity:1!important}
+  .leader{display:none}
+}
+</style>
 </head>
 <body>
+<div class="grain"></div>
+<div class="cursor" id="cursor"><span>VIEW</span></div>
 
-  <header class="nav">
-    <a href="#top" class="logo">خطاب<span>.</span></a>
-    <nav>
-      <a href="#work">الأعمال</a>
-      <a href="#services">بعمل إيه</a>
-      <a href="#about">عني</a>
-      <a href="#contact" class="nav-cta">تواصل</a>
-    </nav>
-  </header>
+<!-- FILM LEADER -->
+<div class="leader" id="leader" aria-hidden="true">
+  <div class="ring"><div class="sweep" id="sweep"></div><div class="num" id="num">3</div></div>
+  <div class="meta mono"><span>Ahmed Khatab — Showreel</span><span>Cairo · EG</span></div>
+</div>
 
-  <!-- HERO -->
-  <section id="top" class="hero">
-    <div class="hero-bg"></div>
-    <div class="hero-content">
-      <p class="eyebrow">Director · Producer · Motion Designer · Graphic Designer</p>
-      <h1>بحكي الحكاية<br /><span class="accent">بالصورة والحركة.</span></h1>
-      <p class="lead">أفلام، موشن، براندنج، تغليف، وتصميم شخصيات — من الفكرة لحد آخر فريم.</p>
-      <div class="hero-actions">
-        <a href="#work" class="btn btn-primary">شوف الشغل</a>
-        <a href="#contact" class="btn btn-ghost">نشتغل سوا</a>
+<nav class="top">
+  <a href="#top" class="brand">KHATAB<b>.</b></a>
+  <ul class="mono">
+    <li><a href="#work">Work</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="rec mono"><i></i><span id="clock">CAI 00:00</span></div>
+</nav>
+
+<!-- HERO -->
+<header class="hero bars" id="top">
+  <div class="reel" id="reel"></div>
+  <div class="hero-in">
+    <div class="kicker mono"><span class="line"></span><span>Director · Motion Designer · Graphic Designer</span></div>
+    <h1 class="title">
+      <span class="row"><span>Ahmed</span></span>
+      <span class="row"><span><span class="outline">Khatab</span><span class="dot">.</span></span></span>
+    </h1>
+    <div class="hero-foot">
+      <div>
+        <p class="roles">I direct stories and build them frame by frame —<br/><span class="swap" id="swap">AI films</span> for brands and causes.</p>
+        <p class="hero-name-ar" dir="rtl">أحمد خطاب</p>
       </div>
+      <div class="tc mono">Timecode<b id="tc">00:00:00:00</b>Target Digital Solutions · Cairo</div>
     </div>
-    <div class="scroll-hint">↓</div>
-  </section>
-
-  <!-- WORK -->
-  <section id="work" class="section">
-    <div class="section-head">
-      <h2>الأعمال <span class="en">Selected Work</span></h2>
-      <div class="filters" id="filters">
-        <button class="active" data-filter="all">الكل</button>
-        <button data-filter="film">أفلام AI</button>
-        <button data-filter="motion">موشن</button>
-        <button data-filter="branding">براندنج</button>
-        <button data-filter="packaging">تغليف وطباعة</button>
-        <button data-filter="characters">شخصيات</button>
-      </div>
-    </div>
-    <div class="grid" id="grid"><!-- cards from script.js --></div>
-  </section>
-
-  <!-- SERVICES -->
-  <section id="services" class="section section-alt">
-    <div class="section-head">
-      <h2>بعمل إيه <span class="en">What I Do</span></h2>
-    </div>
-    <div class="services">
-      <div class="service"><span class="num">01</span><h3>إخراج وأفلام AI</h3><p>ريلز وإعلانات وأفلام إنسانية — قصة، شوت ليست، وتنفيذ بأدوات الـAI.</p></div>
-      <div class="service"><span class="num">02</span><h3>موشن ديزاين</h3><p>Kinetic type عربي، لوجو أنيميشن، إنفوجرافيك، Tracking و2.5D.</p></div>
-      <div class="service"><span class="num">03</span><h3>براندنج</h3><p>هويات بصرية، براند بايبل، تطبيقات الهوية، وكوبي.</p></div>
-      <div class="service"><span class="num">04</span><h3>تغليف وطباعة</h3><p>دايلاينز، علب، منيو، رول أب — ملفات جاهزة للمطبعة.</p></div>
-      <div class="service"><span class="num">05</span><h3>تصميم شخصيات</h3><p>ماسكوتس، 3D cartoon، Flat 2D، وموديل شيتس جاهزة للحركة.</p></div>
-      <div class="service"><span class="num">06</span><h3>سوشيال ميديا</h3><p>بوستات، كاروسيلز، KVs، وكالندرز لعملاء في مجالات مختلفة.</p></div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section id="about" class="section">
-    <div class="about">
-      <div class="about-img"><span>صورتك هنا</span></div>
-      <div class="about-text">
-        <h2>عني <span class="en">About</span></h2>
-        <p>أنا خطاب، مخرج ومنتج وموشن ديزاينر ومصمم جرافيك في <strong>Target Digital Solutions</strong>. بشتغل مع جمعيات ومستشفيات وبنوك علاج ومنتجات ومطاعم وعقارات.</p>
-        <p>بفكر قبل ما أنفذ: فكرة واحدة قوية، كادرات ليها معنى، وأقصر طريق لأحسن نتيجة.</p>
-        <div class="stats">
-          <div><strong>+10</strong><span>عملاء</span></div>
-          <div><strong>6</strong><span>تخصصات</span></div>
-          <div><strong>∞</strong><span>فريمات</span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="section contact">
-    <h2>عندك فكرة؟ <span class="accent">يلا نعملها.</span></h2>
-    <a class="mail" href="mailto:your@email.com">your@email.com</a>
-    <div class="socials">
-      <a href="#" target="_blank" rel="noopener">Behance</a>
-      <a href="#" target="_blank" rel="noopener">Instagram</a>
-      <a href="#" target="_blank" rel="noopener">Vimeo</a>
-      <a href="#" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="#" target="_blank" rel="noopener">WhatsApp</a>
-    </div>
-  </section>
-
-  <footer class="footer">© <span id="year"></span> Khattab — كل الحقوق محفوظة</footer>
-
-  <!-- Lightbox -->
-  <div class="lightbox" id="lightbox" aria-hidden="true">
-    <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
-    <div class="lb-body" id="lbBody"></div>
   </div>
+</header>
 
-  <script src="script.js"></script>
+<div class="marquee" aria-hidden="true"><div class="track" id="mq"></div></div>
+
+<!-- WORK -->
+<section id="work" class="wrap">
+  <div class="shead rv">
+    <h2>Selected<br/><em>Scenes</em></h2>
+    <p class="side mono">From the film set to the print shop — branding, social, editorial, web and AI.</p>
+  </div>
+  <div class="filters rv" id="filters">
+    <button class="on" data-f="all">All</button>
+    <button data-f="ai">AI</button>
+    <button data-f="branding">Branding</button>
+    <button data-f="social">Social</button>
+    <button data-f="editorial">Editorial</button>
+    <button data-f="web">Web</button>
+  </div>
+  <div class="scenes" id="scenes"></div>
+  <div class="more"><a class="btn" href="https://www.behance.net/ahmed-khatab" target="_blank" rel="noopener">Full archive on Behance ↗</a></div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="rv"><b data-to="4776">0</b><span class="mono">Project views</span></div>
+  <div class="rv"><b data-to="286">0</b><span class="mono">Appreciations</span></div>
+  <div class="rv"><b data-to="10" data-suf="+">0</b><span class="mono">Brands served</span></div>
+  <div class="rv"><b data-to="2015" data-plain="1">0</b><span class="mono">On Behance since</span></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="wrap">
+  <div class="about">
+    <div class="portrait rv">
+      <div class="ph"><img src="https://pps.services.adobe.com/api/profile/D30AC8C2561C0E087F000101@AdobeID/image/9c439cb2-a7ae-4dc3-a3bd-bd7674b7f631/276" alt="Portrait of Ahmed Khatab" loading="lazy" /></div>
+      <div class="cap mono"><span>INT. STUDIO — DAY</span><span>Cairo, EG</span></div>
+    </div>
+    <div class="script">
+      <p class="scn mono">Scene 01 · The Director</p>
+      <p class="big" id="scrub">I'm <strong>Ahmed Khatab</strong> — a director, producer, motion designer and graphic designer at <strong>Target Digital Solutions</strong>. I think before I shoot: one strong idea, frames that mean something, and the shortest road to the best result. From charity films and hospital stories to products, restaurants and real estate — I take a brief from the first word to the last frame.</p>
+
+      <div class="timeline">
+        <div class="tl rv"><span class="y mono">2015</span><div><h4>The first frame</h4><p>Started publishing work on Behance — graphic design, branding and photo manipulation.</p></div><span class="mono">Behance</span></div>
+        <div class="tl rv"><span class="y mono">Studio</span><div><h4>Junior Graphic Designer — Scale</h4><p>Branding and visual design for clients in Egypt.</p></div><span class="mono">Egypt</span></div>
+        <div class="tl rv"><span class="y mono">Social</span><div><h4>Social Media Designer — Vitals</h4><p>Campaign visuals and content for social platforms.</p></div><span class="mono">Cairo</span></div>
+        <div class="tl rv"><span class="y mono">ITI</span><div><h4>2D Design Track</h4><p>Graduated with GODWIT, a 2D design graduation project.</p></div><span class="mono">ITI</span></div>
+        <div class="tl rv"><span class="y mono">Now</span><div><h4>Director & Motion Designer — Target</h4><p>Directing AI films, motion and brand work for a wide roster of clients — and building the systems behind them.</p></div><span class="mono">Target</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="wrap" style="padding-top:4vh">
+  <div class="shead rv">
+    <h2>What I<br/><em>Make</em></h2>
+    <p class="side mono">Six crafts, one way of thinking: understand → decide → execute → improve.</p>
+  </div>
+  <div class="svc">
+    <div class="svc-row rv"><span class="i mono">01</span><h3>AI Films</h3><p>Cinematic ads, cause films and product stories — script, shot list, consistent characters and prompt engineering.</p></div>
+    <div class="svc-row rv"><span class="i mono">02</span><h3>Direction</h3><p>Story, director's read and varied coverage — every shot has a job.</p></div>
+    <div class="svc-row rv"><span class="i mono">03</span><h3>Motion Design</h3><p>Arabic kinetic type, logo animation, tracking, infographics, 2.5D and paper collage in After Effects.</p></div>
+    <div class="svc-row rv"><span class="i mono">04</span><h3>Branding</h3><p>Visual identities, brand bibles, stationery, tone of voice and copy.</p></div>
+    <div class="svc-row rv"><span class="i mono">05</span><h3>Packaging & Print</h3><p>Dielines, boxes, menus and roll-ups — print-ready, every time.</p></div>
+    <div class="svc-row rv"><span class="i mono">06</span><h3>Characters</h3><p>Mascots, 3D cartoon, flat 2D and model sheets ready to animate.</p></div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section class="wrap credits" style="padding-top:4vh">
+  <div class="shead rv" style="text-align:left">
+    <h2>Starring<br/><em>Clients</em></h2>
+    <p class="side mono">Brands and causes I've made work for.</p>
+  </div>
+  <div class="roll rv" id="roll"></div>
+</section>
+
+<!-- END CARD -->
+<section class="end" id="contact">
+  <p class="fin mono">— Fin —</p>
+  <h2>Let's make<br/><span class="outline">the next</span> <em>scene.</em></h2>
+  <div class="ctas">
+    <a class="btn solid" href="https://wa.me/201149725300" target="_blank" rel="noopener">WhatsApp me ↗</a>
+    <a class="btn" href="https://www.linkedin.com/in/ahmed-m-khatab/" target="_blank" rel="noopener">LinkedIn ↗</a>
+  </div>
+  <div class="socials mono">
+    <a href="https://www.behance.net/ahmed-khatab" target="_blank" rel="noopener">Behance</a>
+    <a href="https://vimeo.com/ahmedkhatab" target="_blank" rel="noopener">Vimeo</a>
+    <a href="https://facebook.com/ahmed.khatab.9619" target="_blank" rel="noopener">Facebook</a>
+    <a href="https://linktr.ee/ahmedkhatab" target="_blank" rel="noopener">Linktree</a>
+  </div>
+</section>
+
+<footer class="mono"><span>© <span id="yr"></span> Ahmed Khatab</span><span>Directed, designed & built in Cairo</span></footer>
+
+<script>
+(()=>{
+const CDN='https://mir-s3-cdn-cf.behance.net/projects/';
+/* ---------- DATA: edit here ---------- */
+const work=[
+ {t:'Al-Mouled Al-Nabawy',c:'AI Project',f:'ai',img:CDN+'max_808_webp/0c1a62254853511.Y3JvcCwyNDI3LDE4OTgsOTYsOTY.png',u:'https://www.behance.net/gallery/254853511/Al-Mouled-Al-Nabawy-(AI-Project)',v:796,wide:1},
+ {t:'Mary Anning — ماري أنينج',c:'Visual Story',f:'social',img:CDN+'max_808_webp/669ea3187473771.Y3JvcCwxNDAwLDEwOTUsMCww.png',u:'https://www.behance.net/gallery/187473771/Mary-Anning-_-',v:700},
+ {t:'GODWIT',c:'ITI Graduation · 2D Design',f:'branding',img:CDN+'max_808_webp/b967a7142124365.Y3JvcCwyNTU2LDIwMDAsMTIwLDA.png',u:'https://www.behance.net/gallery/142124365/ITI-Graduation-Project-(2D-Design-Track)-GODWIT',v:928},
+ {t:'Otaku Magazine',c:'Editorial · Pamphlet · Calendar',f:'editorial',img:CDN+'max_808_webp/b6476d142634833.Y3JvcCwyNTU2LDIwMDAsMTIwLDA.png',u:'https://www.behance.net/gallery/142634833/Otaku-magazine-pamphlet-and-calendar',v:623,wide:1},
+ {t:'Wed Edris',c:'Social Media Visuals',f:'social',img:CDN+'max_808_webp/66b274189075909.6ad9d0a12b0a2.png',u:'https://www.behance.net/gallery/189075909/Wed-Edris-Social-Media-Visuals',v:315},
+ {t:'IRTH Competition',c:'Social Media Visuals',f:'social',img:CDN+'max_808_webp/644f26190215621.Y3JvcCwxMDEwLDc5MCwxNTUsMA.png',u:'https://www.behance.net/gallery/190215621/IRTH-Competition-Social-Media-Visuals',v:204},
+ {t:'Grand Egyptian Museum',c:'Rebranding',f:'branding',img:CDN+'max_808_webp/5f57bd134937433.Y3JvcCwyMjAxLDE3MjEsMCww.jpg',u:'https://www.behance.net/gallery/134937433/Grand-egyptien-museum-rebranding',v:150},
+ {t:'Bella',c:'Visual Identity',f:'branding',img:CDN+'max_808_webp/d61f76184342339.Y3JvcCwxMjU5LDk4NCwzNTUsNzE.png',u:'https://www.behance.net/gallery/184342339/Bella-Visual-Identity-Design',v:58},
+ {t:'Hareef',c:'Branding',f:'branding',img:CDN+'404/9601fd190186653.65b7eb69ee6e5.png',u:'https://www.behance.net/gallery/190186653/Hareef-Branding-Design',v:34},
+ {t:'Nova Medical',c:'Web Design & Development',f:'web',img:CDN+'404/3879af183856723.Y3JvcCwyODAwLDIxOTAsMCww.png',u:'https://www.behance.net/gallery/183856723/Nova-Medical-Web-Design-Development',v:50},
+];
+const clients=[
+ ['Egyptian Cure Bank','Films · Motion'],['Cure Bank For Kids','Launch campaign'],['Al-Baqiyat Al-Salihat','Cause films'],
+ ['Together For Better Life','AI films'],['SIPES · SI-TECH','AI ads'],['Arabiata Kuwait','Food · Social'],
+ ['Cooperation Petroleum','Reels'],['TPS Zambia','Energy films'],['Mainfold · Earthfolds','Real estate'],
+ ['SAG · MG Service','Brand'],['EGY Silver','Jewelry'],['Samy Salem','Packaging'],
+];
+const swaps=['AI films','motion','brands','packaging','characters','stories'];
+
+/* ---------- HERO REEL ---------- */
+const reel=document.getElementById('reel');
+for(let c=0;c<4;c++){const col=document.createElement('div');col.className='col';
+  const set=[...work.slice(c*2),...work.slice(0,c*2)];
+  [...set,...set].forEach(w=>{const i=new Image();i.src=w.img;i.alt='';i.loading='eager';col.appendChild(i)});
+  reel.appendChild(col)}
+
+/* ---------- MARQUEE ---------- */
+const mqItems=['Director','Motion Designer','Graphic Designer','AI Films','Branding','Packaging','Characters','Cairo'];
+document.getElementById('mq').innerHTML=[...mqItems,...mqItems].map(x=>`<span>${x}</span>`).join('');
+
+/* ---------- WORK ---------- */
+const sc=document.getElementById('scenes');
+work.forEach((w,i)=>{const a=document.createElement('a');a.className='scene'+(w.wide?' wide':'');a.dataset.f=w.f;a.href=w.u;a.target='_blank';a.rel='noopener';
+  a.innerHTML=`<div class="frame"><span class="sc mono">SC ${String(i+1).padStart(2,'0')}</span><span class="stat mono">${w.v} views</span><img src="${w.img}" alt="${w.t}" loading="lazy"></div>
+  <div class="slate"><span class="n mono">${String(i+1).padStart(2,'0')}</span><h3>${w.t}</h3><span class="cat mono">${w.c}</span></div>`;
+  sc.appendChild(a)});
+document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('.scene').forEach(s=>{const show=b.dataset.f==='all'||s.dataset.f===b.dataset.f;s.classList.toggle('hide',!show);if(show)s.classList.add('in')})});
+
+/* ---------- CLIENTS ---------- */
+document.getElementById('roll').innerHTML=clients.map(([n,s])=>`<div>${n}<small>${s}</small></div>`).join('');
+
+/* ---------- REVEAL + COUNTERS ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
+  const b=e.target.querySelector('b[data-to]');if(b&&!b.done){b.done=1;const to=+b.dataset.to,plain=b.dataset.plain,suf=b.dataset.suf||'';const t0=performance.now();
+    const step=t=>{const k=Math.min(1,(t-t0)/1600),v=Math.round(to*(1-Math.pow(1-k,3)));b.innerHTML=(plain?v:v.toLocaleString('en'))+(suf?`<em>${suf}</em>`:'');if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
+  io.unobserve(e.target)}),{threshold:.15});
+document.querySelectorAll('.rv,.scene').forEach(el=>io.observe(el));
+
+/* ---------- SCRIPT SCRUB ---------- */
+const scrub=document.getElementById('scrub');
+const wrapWords=n=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();c.textContent.split(/(\s+)/).forEach(p=>{if(/^\s+$/.test(p)||!p)f.appendChild(document.createTextNode(p));else{const s=document.createElement('span');s.className='w';s.textContent=p;f.appendChild(s)}});c.replaceWith(f)}else wrapWords(c)})};
+wrapWords(scrub);const words=[...scrub.querySelectorAll('.w')];
+const onScroll=()=>{const r=scrub.getBoundingClientRect(),vh=innerHeight;const p=Math.min(1,Math.max(0,(vh*.85-r.top)/(r.height+vh*.35)));const n=Math.floor(p*words.length);words.forEach((w,i)=>w.classList.toggle('on',i<n))};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* ---------- ROLE SWAP ---------- */
+let si=0;const sw=document.getElementById('swap');setInterval(()=>{si=(si+1)%swaps.length;sw.style.opacity=0;setTimeout(()=>{sw.textContent=swaps[si];sw.style.opacity=1},250)},2200);sw.style.transition='opacity .25s';
+
+/* ---------- CLOCK + TIMECODE ---------- */
+const clock=document.getElementById('clock'),tc=document.getElementById('tc'),t0=performance.now();
+const tick=()=>{const d=new Date();clock.textContent='CAI '+d.toLocaleTimeString('en-GB',{timeZone:'Africa/Cairo',hour:'2-digit',minute:'2-digit'});
+  const s=(performance.now()-t0)/1000,f=Math.floor((s%1)*25),p=x=>String(x).padStart(2,'0');tc.textContent=`${p(Math.floor(s/3600))}:${p(Math.floor(s/60)%60)}:${p(Math.floor(s)%60)}:${p(f)}`;requestAnimationFrame(tick)};tick();
+document.getElementById('yr').textContent=new Date().getFullYear();
+
+/* ---------- CURSOR ---------- */
+const cur=document.getElementById('cursor');let cx=0,cy=0,tx=0,ty=0;
+addEventListener('mousemove',e=>{tx=e.clientX;ty=e.clientY});
+(function loop(){cx+=(tx-cx)*.2;cy+=(ty-cy)*.2;cur.style.left=cx+'px';cur.style.top=cy+'px';requestAnimationFrame(loop)})();
+document.addEventListener('mouseover',e=>cur.classList.toggle('big',!!e.target.closest('.scene')));
+
+/* ---------- FILM LEADER ---------- */
+const leader=document.getElementById('leader'),num=document.getElementById('num'),sweep=document.getElementById('sweep');
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const finish=()=>{leader.classList.add('done');document.body.classList.add('loaded')};
+let seen=false;try{seen=!!sessionStorage.getItem('seen')}catch(e){}
+if(reduce||seen){finish()}else{
+  try{sessionStorage.setItem('seen',1)}catch(e){}
+  let n=3;const start=performance.now();
+  const run=t=>{const el=(t-start)/1000,cur=3-Math.floor(el*1.6);const frac=(el*1.6)%1;sweep.style.setProperty('--a',(frac*360)+'deg');
+    if(cur!==n&&cur>0){n=cur;num.textContent=n}
+    if(el*1.6<3)requestAnimationFrame(run);else finish()};
+  requestAnimationFrame(run)}
+})();
+</script>
 </body>
 </html>
