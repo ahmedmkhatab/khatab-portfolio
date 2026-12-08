@@ -4,6 +4,7 @@
      { "section": "films", "kind": "video", "drive": "<Google Drive file id>",
        "title": "...", "client": "...", "year": 2026, "type": "Commercial" }
    kind: video | image | pdf | link   (link needs "url" and "cover")
+   A video kept in the repo instead of Drive: "file": "assets/videos/x.mp4" + "cover"
    Then run:  python3 scripts/covers.py   → makes assets/covers/<id>.webp
    (a real frame from inside the video, never the black first frame)
    and assets/previews/<id>.mp4 (silent hover preview) for videos.
@@ -412,6 +413,16 @@ window.PROJECTS = {
    "title": "Target Zone",
    "client": "Target Zone",
    "year": 2024,
+   "type": "Logo motion"
+  },
+  {
+   "section": "logo",
+   "kind": "video",
+   "file": "assets/videos/egy-silver-logo.mp4",
+   "cover": "assets/covers/egy-silver-logo.webp",
+   "title": "EGY Silver",
+   "client": "EGY Silver",
+   "year": 2026,
    "type": "Logo motion"
   },
   {
@@ -1043,7 +1054,8 @@ window.PROJECTS = {
    "logo": "assets/logos/t-break.png"
   },
   {
-   "name": "EGY Silver"
+   "name": "EGY Silver",
+   "logo": "assets/logos/egy-silver.png"
   },
   {
    "name": "Mainfold · Earthfolds"

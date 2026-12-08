@@ -580,8 +580,8 @@ const mobile=matchMedia('(max-width:820px)').matches;
 const hover=matchMedia('(hover:hover)').matches;
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const cover=it=>it.cover||(it.drive?`assets/covers/${it.drive}.webp`:'');
-const preview=it=>it.kind==='video'&&it.drive?`assets/previews/${it.drive}.mp4`:'';
-const openUrl=it=>it.url||(it.drive?`https://drive.google.com/file/d/${it.drive}/view`:'#');
+const preview=it=>it.kind==='video'?(it.file||(it.drive?`assets/previews/${it.drive}.mp4`:'')):'';
+const openUrl=it=>it.url||it.file||(it.drive?`https://drive.google.com/file/d/${it.drive}/view`:'#');
 const pad=n=>String(n).padStart(2,'0');
 
 /* STATS */
@@ -641,9 +641,9 @@ const lb=$('#lb'),lbm=$('#lbm');let cur=-1;
 function openLB(i){
   const it=flat[i];if(!it)return;if(it.kind==='link'){window.open(it.url,'_blank');return}cur=i;
   lbm.className='lb-media'+(it.kind==='image'?' img':'');
-  lbm.innerHTML=it.kind==='image'?`<img src="https://drive.google.com/thumbnail?id=${it.drive}&sz=w2000" alt="${it.title}" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${cover(it)}'">`
+  lbm.innerHTML=it.file?`<video src="${it.file}" controls autoplay playsinline style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000"></video>`:it.kind==='image'?`<img src="https://drive.google.com/thumbnail?id=${it.drive}&sz=w2000" alt="${it.title}" referrerpolicy="no-referrer" onerror="this.onerror=null;this.src='${cover(it)}'">`
     :`<iframe src="https://drive.google.com/file/d/${it.drive}/preview" allow="autoplay; fullscreen" allowfullscreen title="${it.title}"></iframe>`;
-  $('#lbt').textContent=it.title;$('#lbmeta').textContent=[it.client,it.type,it.year].filter(Boolean).join(' · ');$('#lbo').href=openUrl(it);
+  $('#lbt').textContent=it.title;$('#lbmeta').textContent=[it.client,it.type,it.year].filter(Boolean).join(' · ');$('#lbo').href=openUrl(it);$('#lbo').style.display=it.file?'none':'';
   lb.classList.add('open');document.body.style.overflow='hidden';
 }
 const step=d=>{let j=cur;do{j=(j+d+flat.length)%flat.length}while(flat[j].kind==='link'&&j!==cur);openLB(j)};
