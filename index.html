@@ -359,8 +359,8 @@ button{font:inherit;color:inherit}
 .about{display:grid;grid-template-columns:minmax(260px,4fr) 7fr;gap:clamp(30px,6vw,90px);align-items:start}
 .portrait{position:sticky;top:110px}
 .portrait .ph{position:relative;aspect-ratio:4/5;border-radius:10px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
-.portrait .ph>img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1);transition:filter .8s}
-.portrait .ph:hover>img{filter:none}
+.portrait .ph>img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transition:transform 1.2s var(--ease)}
+.portrait .ph:hover>img{transform:scale(1.03)}
 .portrait .badge{position:absolute;right:12px;bottom:12px;width:76px;height:76px;border-radius:50%;background:rgba(11,11,12,.85);display:grid;place-items:center;border:1px solid var(--line)}
 .portrait .badge img{width:60px;animation:spin 20s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
@@ -600,7 +600,7 @@ footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;paddin
   <div class="about">
     <div class="portrait rv">
       <div class="ph">
-        <img src="https://pps.services.adobe.com/api/profile/D30AC8C2561C0E087F000101@AdobeID/image/9c439cb2-a7ae-4dc3-a3bd-bd7674b7f631/276" alt="Ahmed Khatab" loading="lazy" referrerpolicy="no-referrer" />
+        <img src="assets/portrait.webp" alt="Ahmed Khatab — creative motion designer, Cairo" width="960" height="1200" loading="lazy" decoding="async" />
         <span class="badge"><img class="logo-img" src="https://ugc.production.linktr.ee/x0IZQycaQ7mUgTQqVLLc_bdjEv76cV5UzQh8M?io=true&size=avatar-v3_0" alt="" /></span>
       </div>
       <div class="cap mono"><span>Cairo, Egypt</span><span>Since 2018</span></div>
