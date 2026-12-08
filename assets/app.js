@@ -74,12 +74,14 @@ const so=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return
 document.querySelectorAll('.rsec').forEach(s=>so.observe(s));
 
 /* CLIENTS */
-$('#logos').innerHTML=P.clients.map(c=>c.logo?`<div class="logo-cell${c.ink?' ink':''}" title="${esc(c.name)}"><img src="${esc(c.logo)}" alt="${esc(c.name)}" loading="lazy" decoding="async"${c.scale?` data-s="${+c.scale}"`:''}></div>`:`<div class="logo-cell word" title="${esc(c.name)}"><span>${esc(c.name)}</span></div>`).join('');
+$('#logos').innerHTML=P.clients.map(c=>c.logo?`<div class="logo-cell${c.ink?' ink':''}" title="${esc(c.name)}"><img class="m" src="${esc(c.logo.replace('assets/logos/','assets/logos/mono/'))}" alt="${esc(c.name)}" loading="lazy" decoding="async"${c.scale?` data-s="${+c.scale}"`:''}><img class="c" data-src="${esc(c.logo)}" alt="" aria-hidden="true" decoding="async"></div>`:`<div class="logo-cell word" title="${esc(c.name)}"><span>${esc(c.name)}</span></div>`).join('');
 /* optical sizing: every logo gets a similar visual weight whatever its shape */
 const ink=img=>{try{const n=48,cv=document.createElement('canvas');cv.width=cv.height=n;const x=cv.getContext('2d',{willReadFrequently:true});x.drawImage(img,0,0,n,n);const d=x.getImageData(0,0,n,n).data;let k=0;for(let i=3;i<d.length;i+=4)k+=d[i]/255;return Math.max(.12,k/(n*n))}catch(e){return .4}};
 const fit=img=>{const r=img.naturalWidth/img.naturalHeight||1,dn=Math.min(1.12,Math.max(.92,Math.sqrt(.42/ink(img)))),A=.15*dn*(+img.dataset.s||1);
   let w=Math.sqrt(A*r),h=w/r;const k=Math.min(1,.7/w,.52/h);w*=k;h*=k;img.style.width=(w*100).toFixed(1)+'%';img.style.height=(h/.6667*100).toFixed(1)+'%';img.classList.add('ok')};
-document.querySelectorAll('.logo-cell img').forEach(img=>img.complete&&img.naturalWidth?fit(img):img.addEventListener('load',()=>fit(img),{once:true}));
+document.querySelectorAll('.logo-cell img.m').forEach(img=>{const go=()=>{fit(img);const c=img.nextElementSibling;if(c){c.style.width=img.style.width;c.style.height=img.style.height}};img.complete&&img.naturalWidth?go():img.addEventListener('load',go,{once:true})});
+/* colour version only on devices that can hover, loaded on first hover */
+if(matchMedia('(hover:hover)').matches)document.querySelectorAll('.logo-cell').forEach(cell=>cell.addEventListener('mouseenter',()=>{const c=cell.querySelector('img.c');if(c&&!c.src)c.src=c.dataset.src},{once:true}));
 
 /* LIGHTBOX */
 const lb=$('#lb'),lbm=$('#lbm');let cur=-1;
@@ -102,7 +104,7 @@ addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key
 /* LOGO MARQUEE */
 const lg=P.clients.filter(c=>c.logo).slice(0,24);const tt=$('#trustTrack');
 const H=mobile?40:54;
-const one=lg.map(c=>{const s=Math.min(1.3,Math.max(.62,Math.pow(1.6/(c.ar||1.6),.45))),h=Math.round(H*s*(+c.scale||1)),w=Math.round(h*(c.ar||1.6));const sm=c.logo.replace('assets/logos/','assets/logos/sm/');
+const one=lg.map(c=>{const s=Math.min(1.3,Math.max(.62,Math.pow(1.6/(c.ar||1.6),.45))),h=Math.round(H*s*(+c.scale||1)),w=Math.round(h*(c.ar||1.6));const sm=c.logo.replace('assets/logos/','assets/logos/sm/mono/');
   return `<img src="${esc(sm)}" alt="${esc(c.name)} logo" width="${w}" height="${h}" decoding="async">`}).join('');
 tt.innerHTML=one+one.replace(/alt="[^"]*"/g,'alt="" aria-hidden="true"');
 Promise.all([...tt.querySelectorAll('img')].map(im=>im.decode?im.decode().catch(()=>{}):0)).then(()=>tt.classList.add('run'));
