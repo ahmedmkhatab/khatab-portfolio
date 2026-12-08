@@ -1058,6 +1058,10 @@ window.PROJECTS = {
    "logo": "assets/logos/egy-silver.png"
   },
   {
+   "name": "IRTH Award",
+   "logo": "assets/logos/irth.png"
+  },
+  {
    "name": "Mainfold · Earthfolds"
   },
   {
@@ -1068,9 +1072,6 @@ window.PROJECTS = {
   },
   {
    "name": "E7sasek"
-  },
-  {
-   "name": "IRTH"
   },
   {
    "name": "Sokoon"
