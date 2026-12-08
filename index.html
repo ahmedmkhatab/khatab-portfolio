@@ -530,11 +530,11 @@ const clients=[
  ['Cooperation Petroleum','Reels'],['TPS Zambia','Energy films'],['Mainfold · Earthfolds','Real estate'],
  ['SAG · MG Service','Brand'],['EGY Silver','Jewelry'],['Samy Salem','Packaging'],
 ];
-const swaps=['AI films','motion','brands','packaging','characters','stories'];
+const swaps=['AI films','motion graphics','logo motion','key visuals','characters','packaging'];
 
 /* ---------- HERO REEL ---------- */
 const reel=document.getElementById('reel');
-const pool=[...reels[0].items.slice(0,8),...reels[4].items.slice(0,8)].map(x=>D(x[0]));
+const pool=[...reels[5].items.slice(0,6).map(x=>D(x[0])),...reels[4].items.slice(0,6).map(x=>D(x[0])),...reels[6].items.slice(0,4).map(x=>x[0])];
 for(let c=0;c<4;c++){const col=document.createElement('div');col.className='col';
   const set=[...pool.slice(c*4),...pool.slice(0,c*4)];
   [...set,...set].forEach(src=>{const i=new Image();i.src=src;i.alt='';col.appendChild(i)});
