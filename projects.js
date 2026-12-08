@@ -456,6 +456,16 @@ window.PROJECTS = {
    "type": "Logo motion"
   },
   {
+   "section": "logo",
+   "kind": "video",
+   "file": "assets/videos/areej-logo.mp4",
+   "cover": "assets/covers/areej-logo.webp",
+   "title": "Areej Furniture",
+   "client": "Areej Furniture",
+   "year": 2026,
+   "type": "Logo motion"
+  },
+  {
    "section": "brand",
    "kind": "video",
    "file": "assets/videos/maqam-branding.mp4",
@@ -1152,6 +1162,10 @@ window.PROJECTS = {
   {
    "name": "Future Commercial Center",
    "logo": "assets/logos/fcc.png"
+  },
+  {
+   "name": "Areej Furniture",
+   "logo": "assets/logos/areej.png"
   },
   {
    "name": "Mainfold · Earthfolds"
