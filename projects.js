@@ -1039,7 +1039,8 @@ window.PROJECTS = {
    "logo": "assets/logos/tfbl.png"
   },
   {
-   "name": "T Break"
+   "name": "T Break",
+   "logo": "assets/logos/t-break.png"
   },
   {
    "name": "EGY Silver"
