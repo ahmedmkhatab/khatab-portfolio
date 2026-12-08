@@ -903,18 +903,15 @@ window.PROJECTS = {
   },
   {
    "name": "Markaship",
-   "logo": "assets/logos/markaship.png",
-   "ink": true
+   "logo": "assets/logos/markaship.png"
   },
   {
    "name": "Cairo Gourmet",
-   "logo": "assets/logos/cairo-gourmet.png",
-   "ink": true
+   "logo": "assets/logos/cairo-gourmet.png"
   },
   {
    "name": "Fitova",
-   "logo": "assets/logos/fitova.png",
-   "ink": true
+   "logo": "assets/logos/fitova.png"
   },
   {
    "name": "Aubusson Design",
@@ -929,7 +926,16 @@ window.PROJECTS = {
    "logo": "assets/logos/target-zone.png"
   },
   {
-   "name": "Cure Bank For Kids"
+   "name": "Cure Bank For Kids",
+   "logo": "assets/logos/cbk.png"
+  },
+  {
+   "name": "TPS Zambia",
+   "logo": "assets/logos/tps-zambia.png"
+  },
+  {
+   "name": "ISL Catering",
+   "logo": "assets/logos/isl.png"
   },
   {
    "name": "Together For Better Life"
@@ -942,12 +948,6 @@ window.PROJECTS = {
   },
   {
    "name": "Cooperation Petroleum"
-  },
-  {
-   "name": "TPS Zambia"
-  },
-  {
-   "name": "ISL Catering"
   },
   {
    "name": "T Break"
