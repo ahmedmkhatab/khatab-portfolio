@@ -1264,7 +1264,7 @@ window.PROJECTS = {
   {
    "name": "Markaship",
    "logo": "assets/logos/markaship.webp",
-   "ar": 2.667
+   "ar": 2.5
   },
   {
    "name": "ISL Catering",
