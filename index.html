@@ -1,7 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" style="color-scheme:dark">
 <head>
 <meta charset="UTF-8" />
+<meta name="color-scheme" content="dark only" />
+<meta name="supported-color-schemes" content="dark" />
+<meta name="darkreader-lock" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Ahmed Khatab — Creative Motion Designer & AI Film Maker | أحمد خطاب موشن ديزاينر</title>
 <meta name="description" content="Ahmed Khatab (أحمد خطاب) is a creative motion designer in Cairo, Egypt — AI films and commercials, AI ads, logo animation, 2D animation, branding and packaging. Senior Graphic / Motion Designer at Target Digital Solutions. Portfolio of 100+ projects." />
@@ -183,12 +186,14 @@
  ]
 }
 </script>
-<link rel="icon" href="https://ugc.production.linktr.ee/x0IZQycaQ7mUgTQqVLLc_bdjEv76cV5UzQh8M?io=true&size=avatar-v3_0" />
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Cairo:wght@400;700;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <style>
-:root{
+:root{color-scheme:dark only;
   --bg:#0b0b0c; --bg2:#111113; --card:#161618; --line:#2a2a2e;
   --ink:#f3f0ea; --soft:#cfcac1; --mute:#a39e95;
   --gold:#d9b46c; --gold2:#f0d79e;
@@ -211,7 +216,7 @@ button{font:inherit;color:inherit}
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   animation:grain 1s steps(6) infinite}
 @keyframes grain{0%,100%{transform:translate(0,0)}25%{transform:translate(-4%,3%)}50%{transform:translate(3%,-5%)}75%{transform:translate(-2%,4%)}}
-.logo-img{filter:invert(1) contrast(1.4);mix-blend-mode:screen}
+.logo-img{object-fit:contain}
 
 /* ---------- INTRO: logo ink-reveal + curtain split ---------- */
 .intro{position:fixed;inset:0;z-index:100;pointer-events:none}
@@ -238,7 +243,7 @@ button{font:inherit;color:inherit}
 .nav{position:fixed;top:0;left:0;right:0;z-index:80;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px var(--pad);transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
 .nav.solid{background:rgba(11,11,12,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
 .brand{display:flex;align-items:center;gap:10px;font:400 1.35rem var(--display);letter-spacing:.04em}
-.brand img{width:42px;height:42px;border-radius:50%;mix-blend-mode:normal;border:1px solid rgba(217,180,108,.55);padding:2px;background:#0b0b0c}
+.brand img{width:42px;height:42px;border-radius:50%;border:1px solid rgba(217,180,108,.55);padding:6px;background:#0b0b0c}
 .brand b{color:var(--gold)}
 .nav ul{display:flex;gap:30px;list-style:none}
 .nav ul a{color:var(--soft);transition:color .3s}
@@ -527,11 +532,11 @@ footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;paddin
 
 <div class="intro" id="intro" aria-hidden="true">
   <div class="half t"></div><div class="half b"></div><div class="bar"></div>
-  <div class="mark"><div class="lg"><img class="logo-img" src="https://ugc.production.linktr.ee/x0IZQycaQ7mUgTQqVLLc_bdjEv76cV5UzQh8M?io=true&size=avatar-v3_0" alt="" /></div><div class="nm">Ahmed Khatab <b>·</b> Motion</div></div>
+  <div class="mark"><div class="lg"><img class="logo-img" src="assets/khatab-mark-light.webp" alt="" /></div><div class="nm">Ahmed Khatab <b>·</b> Motion</div></div>
 </div>
 
 <header class="nav" id="nav">
-  <a href="#top" class="brand" aria-label="Ahmed Khatab — home"><img class="logo-img" src="https://ugc.production.linktr.ee/x0IZQycaQ7mUgTQqVLLc_bdjEv76cV5UzQh8M?io=true&size=avatar-v3_0" alt="" />KHATAB<b>.</b></a>
+  <a href="#top" class="brand" aria-label="Ahmed Khatab — home"><img class="logo-img" src="assets/khatab-mark-light.webp" alt="" />KHATAB<b>.</b></a>
   <ul class="mono">
     <li><a href="#work">Work</a></li>
     <li><a href="#clients">Clients</a></li>
@@ -601,7 +606,7 @@ footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;paddin
     <div class="portrait rv">
       <div class="ph">
         <img src="assets/portrait.webp" alt="Ahmed Khatab — creative motion designer, Cairo" width="960" height="1200" loading="lazy" decoding="async" />
-        <span class="badge"><img class="logo-img" src="https://ugc.production.linktr.ee/x0IZQycaQ7mUgTQqVLLc_bdjEv76cV5UzQh8M?io=true&size=avatar-v3_0" alt="" /></span>
+        <span class="badge"><img class="logo-img" src="assets/khatab-mark-light.webp" alt="" /></span>
       </div>
       <div class="cap mono"><span>Cairo, Egypt</span><span>Since 2018</span></div>
     </div>
@@ -651,7 +656,7 @@ footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;paddin
 </section>
 
 <section class="end" id="contact">
-  <img class="logo-img endlogo" src="https://ugc.production.linktr.ee/x0IZQycaQ7mUgTQqVLLc_bdjEv76cV5UzQh8M?io=true&size=avatar-v3_0" alt="" loading="lazy" />
+  <img class="logo-img endlogo" src="assets/khatab-mark-light.webp" alt="" loading="lazy" />
   <p class="mono" style="color:var(--mute);margin-bottom:16px">Available for freelance & full-time</p>
   <h2>Let's make<br/><span class="outline">the next</span> <em>scene.</em></h2>
   <div class="ctas">
