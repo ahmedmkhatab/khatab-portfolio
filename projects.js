@@ -1035,7 +1035,8 @@ window.PROJECTS = {
    "logo": "assets/logos/cpc.png"
   },
   {
-   "name": "Together For Better Life"
+   "name": "Together For Better Life",
+   "logo": "assets/logos/tfbl.png"
   },
   {
    "name": "T Break"
