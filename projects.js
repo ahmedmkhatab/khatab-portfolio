@@ -1031,10 +1031,11 @@ window.PROJECTS = {
    "logo": "assets/logos/scale.png"
   },
   {
-   "name": "Together For Better Life"
+   "name": "Cooperation Petroleum",
+   "logo": "assets/logos/cpc.png"
   },
   {
-   "name": "Cooperation Petroleum"
+   "name": "Together For Better Life"
   },
   {
    "name": "T Break"
