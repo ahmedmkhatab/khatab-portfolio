@@ -1,4 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://khatab-portfolio.vercel.app/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://khatab-portfolio.vercel.app/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/og.jpg</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/cbk-launch-film.webp</video:thumbnail_loc>
+      <video:title>Cure Bank For Kids — Launch Film by Ahmed Khatab</video:title>
+      <video:description>AI launch film for Cure Bank For Kids (بنك شفاء الأطفال), directed and animated by Ahmed Khatab, creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/cbk-launch-film.mp4</video:content_loc>
+      <video:duration>160</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/tfbl-10-years.webp</video:thumbnail_loc>
+      <video:title>10 Years of Together For Better Life — motion film by Ahmed Khatab</video:title>
+      <video:description>Anniversary motion film for معًا لحياة أفضل (Together For Better Life) by Ahmed Khatab.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/tfbl-10-years.mp4</video:content_loc>
+      <video:duration>274</video:duration>
+    </video:video>
+  </url>
 </urlset>

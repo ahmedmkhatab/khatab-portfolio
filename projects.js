@@ -304,6 +304,15 @@ window.PROJECTS = {
   {
    "section": "animation",
    "kind": "video",
+   "drive": "1IirLahZ3pLg44drZM4zzmi34vRxncRYV",
+   "title": "Mary Anning — ماري أنينج",
+   "client": "ITI",
+   "year": 2025,
+   "type": "2D animation"
+  },
+  {
+   "section": "animation",
+   "kind": "video",
    "file": "assets/videos/cbk-missing-piece.mp4",
    "preview": "assets/previews/cbk-missing-piece.mp4",
    "cover": "assets/covers/cbk-missing-piece.webp",
@@ -322,15 +331,6 @@ window.PROJECTS = {
    "client": "بنك شفاء الأطفال · Cure Bank For Kids",
    "year": 2026,
    "type": "Motion explainer · mascot"
-  },
-  {
-   "section": "animation",
-   "kind": "video",
-   "drive": "1IirLahZ3pLg44drZM4zzmi34vRxncRYV",
-   "title": "Mary Anning — ماري أنينج",
-   "client": "ITI",
-   "year": 2025,
-   "type": "2D animation"
   },
   {
    "section": "animation",
@@ -390,88 +390,6 @@ window.PROJECTS = {
   {
    "section": "logo",
    "kind": "video",
-   "drive": "1sGm_lU6lPYBSBCqdsAsPs6cdnFFUz3rA",
-   "title": "Egyptian Cure Bank",
-   "client": "Egyptian Cure Bank",
-   "year": 2025,
-   "type": "Logo motion"
-  },
-  {
-   "section": "logo",
-   "kind": "video",
-   "drive": "1ReEN953cqn1KV_aMpa0HZR-rCNUbUT5n",
-   "title": "Cairo Gourmet",
-   "client": "Cairo Gourmet",
-   "year": 2025,
-   "type": "Logo motion"
-  },
-  {
-   "section": "logo",
-   "kind": "video",
-   "drive": "1H2_ddKtfYgKybPwK9ucKE-p3o7u2G-AV",
-   "title": "SIPES",
-   "client": "SIPES",
-   "year": 2025,
-   "type": "Outro"
-  },
-  {
-   "section": "logo",
-   "kind": "video",
-   "drive": "1--fzkrRg6fxyx0WToi_qwXZIF6oiF5PH",
-   "title": "Fitova",
-   "client": "Fitova",
-   "year": 2025,
-   "type": "Logo motion"
-  },
-  {
-   "section": "logo",
-   "kind": "video",
-   "drive": "1A6fiU18l4qib-7FjlfG4lJm4proVFQHb",
-   "title": "Markaship",
-   "client": "Markaship",
-   "year": 2025,
-   "type": "Outro"
-  },
-  {
-   "section": "logo",
-   "kind": "video",
-   "drive": "1fzxIkj2pfbazGXIcgnu5Ax0b_5qzi7_Z",
-   "title": "Aubusson Design",
-   "client": "Aubusson Design",
-   "year": 2025,
-   "type": "Outro"
-  },
-  {
-   "section": "logo",
-   "kind": "video",
-   "drive": "1p7pngi_QO7v1BDumUhuRPyZZrg2Fe91r",
-   "title": "Happy Home Academy",
-   "client": "Happy Home Academy",
-   "year": 2025,
-   "type": "Logo motion"
-  },
-  {
-   "section": "logo",
-   "kind": "video",
-   "drive": "1WxKL15uMLU9W_74IuyEddz-i2I5IzLpD",
-   "title": "Target Zone",
-   "client": "Target Zone",
-   "year": 2024,
-   "type": "Logo motion"
-  },
-  {
-   "section": "logo",
-   "kind": "video",
-   "file": "assets/videos/egy-silver-logo.mp4",
-   "cover": "assets/covers/egy-silver-logo.webp",
-   "title": "EGY Silver",
-   "client": "EGY Silver",
-   "year": 2026,
-   "type": "Logo motion"
-  },
-  {
-   "section": "logo",
-   "kind": "video",
    "file": "assets/videos/meras-logo.mp4",
    "cover": "assets/covers/meras-logo.webp",
    "title": "Meras Developments",
@@ -507,6 +425,88 @@ window.PROJECTS = {
    "title": "Areej Furniture",
    "client": "Areej Furniture",
    "year": 2026,
+   "type": "Logo motion"
+  },
+  {
+   "section": "logo",
+   "kind": "video",
+   "file": "assets/videos/egy-silver-logo.mp4",
+   "cover": "assets/covers/egy-silver-logo.webp",
+   "title": "EGY Silver",
+   "client": "EGY Silver",
+   "year": 2026,
+   "type": "Logo motion"
+  },
+  {
+   "section": "logo",
+   "kind": "video",
+   "drive": "1sGm_lU6lPYBSBCqdsAsPs6cdnFFUz3rA",
+   "title": "Egyptian Cure Bank",
+   "client": "Egyptian Cure Bank",
+   "year": 2025,
+   "type": "Logo motion"
+  },
+  {
+   "section": "logo",
+   "kind": "video",
+   "drive": "1H2_ddKtfYgKybPwK9ucKE-p3o7u2G-AV",
+   "title": "SIPES",
+   "client": "SIPES",
+   "year": 2025,
+   "type": "Outro"
+  },
+  {
+   "section": "logo",
+   "kind": "video",
+   "drive": "1A6fiU18l4qib-7FjlfG4lJm4proVFQHb",
+   "title": "Markaship",
+   "client": "Markaship",
+   "year": 2025,
+   "type": "Outro"
+  },
+  {
+   "section": "logo",
+   "kind": "video",
+   "drive": "1ReEN953cqn1KV_aMpa0HZR-rCNUbUT5n",
+   "title": "Cairo Gourmet",
+   "client": "Cairo Gourmet",
+   "year": 2025,
+   "type": "Logo motion"
+  },
+  {
+   "section": "logo",
+   "kind": "video",
+   "drive": "1--fzkrRg6fxyx0WToi_qwXZIF6oiF5PH",
+   "title": "Fitova",
+   "client": "Fitova",
+   "year": 2025,
+   "type": "Logo motion"
+  },
+  {
+   "section": "logo",
+   "kind": "video",
+   "drive": "1fzxIkj2pfbazGXIcgnu5Ax0b_5qzi7_Z",
+   "title": "Aubusson Design",
+   "client": "Aubusson Design",
+   "year": 2025,
+   "type": "Outro"
+  },
+  {
+   "section": "logo",
+   "kind": "video",
+   "drive": "1p7pngi_QO7v1BDumUhuRPyZZrg2Fe91r",
+   "title": "Happy Home Academy",
+   "client": "Happy Home Academy",
+   "year": 2025,
+   "type": "Logo motion"
+  },
+  {
+   "section": "logo",
+   "kind": "video",
+   "drive": "1WxKL15uMLU9W_74IuyEddz-i2I5IzLpD",
+   "title": "Target Zone",
+   "client": "Target Zone",
+   "year": 2024,
    "type": "Logo motion"
   },
   {

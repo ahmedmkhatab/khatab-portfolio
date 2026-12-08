@@ -32,7 +32,7 @@ if(!reduce&&reelItems.length){
 }
 
 /* WORK */
-const LIMIT=mobile?4:9;
+const LIM={wide:mobile?4:10,square:mobile?6:10,doc:mobile?6:8,portrait:mobile?6:8};
 const host=$('#sections'),chap=$('#chapters');
 const flat=[];
 P.sections.forEach((s,si)=>{
@@ -45,7 +45,7 @@ P.sections.forEach((s,si)=>{
   items.forEach((it,i)=>{
     const idx=flat.push(it)-1;
     const a=document.createElement('a');a.className='tile'+(s.layout==='wide'&&i===0?' feat':'');a.href=safeUrl(openUrl(it));a.target='_blank';a.rel='noopener';
-    if(i>=LIMIT)a.hidden=true;
+    if(i>=LIM[s.layout||'wide'])a.hidden=true;
     const pv=preview(it);
     a.innerHTML=`<div class="th"><img src="${esc(cover(it))}" alt="${esc(it.title)}"${it.pos?` style="object-position:${esc(it.pos)}"`:''} loading="lazy" decoding="async" referrerpolicy="no-referrer">${pv&&hover?`<video muted loop playsinline preload="none" data-src="${esc(pv)}"></video>`:''}<span class="no">${pad(i+1)}</span><span class="kind">${it.kind==='video'?'▶':it.kind==='link'?'↗':'⤢'}</span></div>
       <div class="meta"><h4>${esc(it.title)}</h4><p>${[it.client,it.type,it.year].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('')}</p></div>`;
@@ -56,7 +56,7 @@ P.sections.forEach((s,si)=>{
     g.appendChild(a);
   });
   sec.appendChild(g);
-  if(items.length>LIMIT){const m=document.createElement('div');m.className='more';m.innerHTML=`<button class="btn">Show all ${items.length} ↓</button>`;
+  if(items.length>LIM[s.layout||'wide']){const m=document.createElement('div');m.className='more';m.innerHTML=`<button class="btn">Show all ${items.length} ↓</button>`;
     m.firstChild.onclick=()=>{g.querySelectorAll('.tile[hidden]').forEach(t=>{t.hidden=false;io.observe(t)});m.remove()};sec.appendChild(m)}
   host.appendChild(sec);
 });
