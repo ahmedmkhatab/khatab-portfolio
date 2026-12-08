@@ -982,7 +982,7 @@ window.PROJECTS = {
    "logo": "assets/logos/sagmatecs.png"
   },
   {
-   "name": "Abdel Maaboud",
+   "name": "Mohamed Abdel Maaboud",
    "logo": "assets/logos/abdel-maaboud.png"
   },
   {
