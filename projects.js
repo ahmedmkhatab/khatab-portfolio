@@ -238,7 +238,6 @@ window.PROJECTS = {
    "kind": "video",
    "drive": "1IgoeNO8IBNQTagpfBBAfw6yfLaoqmr4D",
    "title": "Mangia Una",
-   "client": "Mangia Una",
    "year": 2025,
    "type": "Food film"
   },
@@ -1172,9 +1171,6 @@ window.PROJECTS = {
   },
   {
    "name": "iMaserati"
-  },
-  {
-   "name": "Mangia Una"
   },
   {
    "name": "E7sasek"
