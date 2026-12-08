@@ -1036,6 +1036,11 @@ window.PROJECTS = {
    "ar": 3.972
   },
   {
+   "name": "Target Digital Solutions",
+   "logo": "assets/logos/target.webp",
+   "ar": 2.186
+  },
+  {
    "name": "TPS Zambia",
    "logo": "assets/logos/tps-zambia.webp",
    "ar": 1.321
@@ -1084,6 +1089,11 @@ window.PROJECTS = {
    "name": "Meras Developments",
    "logo": "assets/logos/meras.webp",
    "ar": 2.295
+  },
+  {
+   "name": "Elaf Developments",
+   "logo": "assets/logos/elaf.webp",
+   "ar": 1.11
   },
   {
    "name": "Arabiata Kuwait",
@@ -1263,42 +1273,6 @@ window.PROJECTS = {
    "name": "POA — Piece of Art",
    "logo": "assets/logos/poa.webp",
    "ar": 0.874
-  },
-  {
-   "name": "Mainfold · Earthfolds"
-  },
-  {
-   "name": "iMaserati"
-  },
-  {
-   "name": "E7sasek"
-  },
-  {
-   "name": "Sokoon"
-  },
-  {
-   "name": "Elaf"
-  },
-  {
-   "name": "El Yusser"
-  },
-  {
-   "name": "Saudi Sports Academies Forum"
-  },
-  {
-   "name": "AW Cooling"
-  },
-  {
-   "name": "Nova Medical"
-  },
-  {
-   "name": "Kady Derm"
-  },
-  {
-   "name": "Best Blend"
-  },
-  {
-   "name": "Vitals"
   }
  ]
 };
