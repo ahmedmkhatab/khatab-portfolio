@@ -9,7 +9,7 @@
    and assets/previews/<id>.mp4 (silent hover preview) for videos.
    Clients: add { "name": "...", "logo": "assets/logos/<file>.png" } to "clients"
    (logo optional — a transparent PNG; make one with python3 scripts/logos.py <image> <name>).
-   Optional per item: "cover": "assets/covers/custom.webp", "featured": true
+   Optional per item: "cover": "assets/covers/custom.webp", "latest": true (shown in the top bar as LATEST WORK)
    ===================================================================== */
 window.PROJECTS = {
  "sections": [
@@ -58,7 +58,8 @@ window.PROJECTS = {
    "title": "15 Years of Egyptian Cure Bank",
    "client": "Egyptian Cure Bank",
    "year": 2025,
-   "type": "Anniversary film"
+   "type": "Anniversary film",
+   "latest": true
   },
   {
    "section": "films",
@@ -938,13 +939,55 @@ window.PROJECTS = {
    "logo": "assets/logos/isl.png"
   },
   {
+   "name": "SAG — Salama Automotive Group",
+   "logo": "assets/logos/sag.png"
+  },
+  {
+   "name": "Arabiata Kuwait",
+   "logo": "assets/logos/arabiata.png"
+  },
+  {
+   "name": "Samy Salem",
+   "logo": "assets/logos/samy-salem.png"
+  },
+  {
+   "name": "Aldora",
+   "logo": "assets/logos/aldora.png"
+  },
+  {
+   "name": "Qaid",
+   "logo": "assets/logos/qaid.png"
+  },
+  {
+   "name": "Abo El Seed",
+   "logo": "assets/logos/abo-el-seed.png"
+  },
+  {
+   "name": "Akady",
+   "logo": "assets/logos/akady.png"
+  },
+  {
+   "name": "SAGmatics",
+   "logo": "assets/logos/sagmatecs.png"
+  },
+  {
+   "name": "Abdel Maaboud",
+   "logo": "assets/logos/abdel-maaboud.png"
+  },
+  {
+   "name": "Palestine Drinks",
+   "logo": "assets/logos/palestine-cola.png"
+  },
+  {
+   "name": "POA — Piece of Art",
+   "logo": "assets/logos/poa.png"
+  },
+  {
+   "name": "Wededris Perfume",
+   "logo": "assets/logos/wed-edris.png"
+  },
+  {
    "name": "Together For Better Life"
-  },
-  {
-   "name": "SAG · MG Service"
-  },
-  {
-   "name": "Arabiata Kuwait"
   },
   {
    "name": "Cooperation Petroleum"
@@ -956,43 +999,13 @@ window.PROJECTS = {
    "name": "EGY Silver"
   },
   {
-   "name": "Samy Salem"
-  },
-  {
    "name": "Mainfold · Earthfolds"
-  },
-  {
-   "name": "Aldora"
-  },
-  {
-   "name": "Qaid"
-  },
-  {
-   "name": "Abo El Seed"
-  },
-  {
-   "name": "Akady"
-  },
-  {
-   "name": "Sagmatecs"
-  },
-  {
-   "name": "Abdel Maaboud"
   },
   {
    "name": "iMaserati"
   },
   {
    "name": "Mangia Una"
-  },
-  {
-   "name": "Palestine Cola"
-  },
-  {
-   "name": "POA"
-  },
-  {
-   "name": "Wed Edris"
   },
   {
    "name": "E7sasek"

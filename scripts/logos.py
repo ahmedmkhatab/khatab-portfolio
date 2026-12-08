@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 """Cut a logo out of a flat background (a logo-motion end frame or any logo image)
 and save it as a transparent PNG in assets/logos/.
-Usage: python3 scripts/logos.py <input-image> <name>        e.g. assets/covers/<id>.webp ecb
+Usage: python3 scripts/logos.py <input-image> <name> [lo hi]   e.g. assets/covers/<id>.webp ecb
+(lo/hi: colour distance from the background where the cut starts/ends; raise both for gradient backgrounds)
 """
 import sys
 from pathlib import Path
 from PIL import Image, ImageFilter
 import numpy as np
 
-def cut(src, out, maxw=640):
+def cut(src, out, maxw=640, lo=22, hi=70):
     im = Image.open(src).convert("RGBA"); a = np.asarray(im).astype(np.float32)
     h, w = a.shape[:2]
     if a[..., 3].min() < 250:            # already transparent
@@ -17,7 +18,7 @@ def cut(src, out, maxw=640):
         border = np.concatenate([a[:6].reshape(-1, 4), a[-6:].reshape(-1, 4), a[:, :6].reshape(-1, 4), a[:, -6:].reshape(-1, 4)])
         bg = np.median(border[:, :3], axis=0)
         d = np.sqrt(((a[..., :3] - bg) ** 2).sum(-1))
-        alpha = np.clip((d - 22) / (70 - 22), 0, 1)
+        alpha = np.clip((d - lo) / (hi - lo), 0, 1)
         rgba = a.copy(); rgba[..., 3] = alpha * 255
         # un-blend the background from soft edges
         al = np.maximum(alpha[..., None], 1e-3)
@@ -31,4 +32,5 @@ def cut(src, out, maxw=640):
 
 if __name__ == "__main__":
     root = Path(__file__).resolve().parent.parent
-    cut(sys.argv[1], root / "assets/logos" / f"{sys.argv[2]}.png")
+    lo, hi = (int(sys.argv[3]), int(sys.argv[4])) if len(sys.argv) > 4 else (22, 70)
+    cut(sys.argv[1], root / "assets/logos" / f"{sys.argv[2]}.png", lo=lo, hi=hi)
