@@ -1041,6 +1041,27 @@ window.PROJECTS = {
    "ar": 2.186
   },
   {
+   "name": "Toyota",
+   "logo": "assets/logos/toyota.webp",
+   "ar": 1.368
+  },
+  {
+   "name": "AMTC",
+   "logo": "assets/logos/amtc.webp",
+   "ar": 2.887
+  },
+  {
+   "name": "General Directorate of Prisons — KSA",
+   "logo": "assets/logos/saudi-prisons.webp",
+   "ar": 0.965,
+   "scale": 1.3
+  },
+  {
+   "name": "Saudi Sport Show",
+   "logo": "assets/logos/saudi-sport-show.webp",
+   "ar": 1.798
+  },
+  {
    "name": "TPS Zambia",
    "logo": "assets/logos/tps-zambia.webp",
    "ar": 1.321
@@ -1054,6 +1075,11 @@ window.PROJECTS = {
    "name": "Together For Better Life",
    "logo": "assets/logos/tfbl.webp",
    "ar": 1.335
+  },
+  {
+   "name": "Forsa Hayah Foundation",
+   "logo": "assets/logos/forsa-hayah.webp",
+   "ar": 0.819
   },
   {
    "name": "IRTH Award",
@@ -1103,7 +1129,19 @@ window.PROJECTS = {
   {
    "name": "Zabehaty · Oasis Livestock",
    "logo": "assets/logos/zabehaty.webp",
-   "ar": 0.998
+   "ar": 0.998,
+   "scale": 1.3
+  },
+  {
+   "name": "Bardalis Resto Cafe",
+   "logo": "assets/logos/bardalis.webp",
+   "ar": 0.981
+  },
+  {
+   "name": "Just Koshari",
+   "logo": "assets/logos/just-koshari.webp",
+   "ar": 1.0,
+   "scale": 1.3
   },
   {
    "name": "Samy Salem",
@@ -1130,6 +1168,16 @@ window.PROJECTS = {
    "name": "RPC Contracting",
    "logo": "assets/logos/rpc.webp",
    "ar": 2.814
+  },
+  {
+   "name": "Three Corners Contracting",
+   "logo": "assets/logos/three-corners.webp",
+   "ar": 1.773
+  },
+  {
+   "name": "Prime L&D",
+   "logo": "assets/logos/prime-ld.webp",
+   "ar": 3.657
   },
   {
    "name": "Target Zone",
@@ -1160,6 +1208,21 @@ window.PROJECTS = {
    "name": "Areej Furniture",
    "logo": "assets/logos/areej.webp",
    "ar": 2.059
+  },
+  {
+   "name": "Shiny Smile Dental Clinic",
+   "logo": "assets/logos/shiny-smile.webp",
+   "ar": 1.019
+  },
+  {
+   "name": "Padel Zero",
+   "logo": "assets/logos/padel-zero.webp",
+   "ar": 1.834
+  },
+  {
+   "name": "Up Towels",
+   "logo": "assets/logos/up-towels.webp",
+   "ar": 1.252
   },
   {
    "name": "Shrubs — Creative Woodenwork",
@@ -1225,7 +1288,7 @@ window.PROJECTS = {
   {
    "name": "Aldora",
    "logo": "assets/logos/aldora.webp",
-   "ar": 4.606
+   "ar": 4.638
   },
   {
    "name": "Qaid",
