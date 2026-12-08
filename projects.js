@@ -8,7 +8,7 @@
    Then run:  python3 scripts/covers.py   → makes assets/covers/<id>.webp
    (a real frame from inside the video, never the black first frame)
    and assets/previews/<id>.mp4 (silent hover preview) for videos.
-   Clients: add { "name": "...", "logo": "assets/logos/<file>.png" } to "clients"
+   Clients: add { "name": "...", "logo": "assets/logos/<file>.webp" } to "clients"
    (logo optional — a transparent PNG; make one with python3 scripts/logos.py <image> <name>).
    Optional per item: "cover": "assets/covers/custom.webp", "latest": true (shown in the top bar as LATEST WORK)
    ===================================================================== */
@@ -276,7 +276,7 @@ window.PROJECTS = {
    "year": 2025,
    "type": "Case study · Behance",
    "url": "https://www.behance.net/gallery/254853511/Al-Mouled-Al-Nabawy-(AI-Project)",
-   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/0c1a62254853511.Y3JvcCwyNDI3LDE4OTgsOTYsOTY.png"
+   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/0c1a62254853511.Y3JvcCwyNDI3LDE4OTgsOTYsOTY.webp"
   },
   {
    "section": "animation",
@@ -340,7 +340,7 @@ window.PROJECTS = {
    "year": 2023,
    "type": "Case study · Behance",
    "url": "https://www.behance.net/gallery/187473771/Mary-Anning-_-",
-   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/669ea3187473771.Y3JvcCwxNDAwLDEwOTUsMCww.png"
+   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/669ea3187473771.Y3JvcCwxNDAwLDEwOTUsMCww.webp"
   },
   {
    "section": "logo",
@@ -656,7 +656,7 @@ window.PROJECTS = {
    "year": 2022,
    "type": "2D design · Behance",
    "url": "https://www.behance.net/gallery/142124365/ITI-Graduation-Project-(2D-Design-Track)-GODWIT",
-   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/b967a7142124365.Y3JvcCwyNTU2LDIwMDAsMTIwLDA.png"
+   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/b967a7142124365.Y3JvcCwyNTU2LDIwMDAsMTIwLDA.webp"
   },
   {
    "section": "brand",
@@ -666,7 +666,7 @@ window.PROJECTS = {
    "year": 2022,
    "type": "Editorial · Behance",
    "url": "https://www.behance.net/gallery/142634833/Otaku-magazine-pamphlet-and-calendar",
-   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/b6476d142634833.Y3JvcCwyNTU2LDIwMDAsMTIwLDA.png"
+   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/b6476d142634833.Y3JvcCwyNTU2LDIwMDAsMTIwLDA.webp"
   },
   {
    "section": "brand",
@@ -686,7 +686,7 @@ window.PROJECTS = {
    "year": 2023,
    "type": "Web design · Behance",
    "url": "https://www.behance.net/gallery/183856723/Nova-Medical-Web-Design-Development",
-   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/3879af183856723.Y3JvcCwyODAwLDIxOTAsMCww.png"
+   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/3879af183856723.Y3JvcCwyODAwLDIxOTAsMCww.webp"
   },
   {
    "section": "social",
@@ -840,7 +840,7 @@ window.PROJECTS = {
    "year": 2024,
    "type": "Social visuals · Behance",
    "url": "https://www.behance.net/gallery/189075909/Wed-Edris-Social-Media-Visuals",
-   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/66b274189075909.6ad9d0a12b0a2.png"
+   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/66b274189075909.6ad9d0a12b0a2.webp"
   },
   {
    "section": "social",
@@ -850,7 +850,7 @@ window.PROJECTS = {
    "year": 2024,
    "type": "Social visuals · Behance",
    "url": "https://www.behance.net/gallery/190215621/IRTH-Competition-Social-Media-Visuals",
-   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/644f26190215621.Y3JvcCwxMDEwLDc5MCwxNTUsMA.png"
+   "cover": "https://mir-s3-cdn-cf.behance.net/projects/max_808_webp/644f26190215621.Y3JvcCwxMDEwLDc5MCwxNTUsMA.webp"
   },
   {
    "section": "illustration",
@@ -964,207 +964,215 @@ window.PROJECTS = {
  "clients": [
   {
    "name": "Egyptian Cure Bank",
-   "logo": "assets/logos/ecb.png"
+   "logo": "assets/logos/ecb.webp",
+   "scale": 1.3
   },
   {
    "name": "Al-Baqiyat Al-Salihat",
-   "logo": "assets/logos/baqiyat.png"
-  },
-  {
-   "name": "SIPES · SI-TECH",
-   "logo": "assets/logos/sipes.png"
-  },
-  {
-   "name": "Markaship",
-   "logo": "assets/logos/markaship.png"
-  },
-  {
-   "name": "Cairo Gourmet",
-   "logo": "assets/logos/cairo-gourmet.png"
-  },
-  {
-   "name": "Fitova",
-   "logo": "assets/logos/fitova.png"
-  },
-  {
-   "name": "Aubusson Design",
-   "logo": "assets/logos/aubusson.png"
-  },
-  {
-   "name": "Happy Home Academy",
-   "logo": "assets/logos/happy-home.png"
-  },
-  {
-   "name": "Target Zone",
-   "logo": "assets/logos/target-zone.png"
+   "logo": "assets/logos/baqiyat.webp",
+   "scale": 1.2
   },
   {
    "name": "Cure Bank For Kids",
-   "logo": "assets/logos/cbk.png"
+   "logo": "assets/logos/cbk.webp",
+   "scale": 1.15
   },
   {
-   "name": "TPS Zambia",
-   "logo": "assets/logos/tps-zambia.png"
-  },
-  {
-   "name": "ISL Catering",
-   "logo": "assets/logos/isl.png"
-  },
-  {
-   "name": "SAG — Salama Automotive Group",
-   "logo": "assets/logos/sag.png"
-  },
-  {
-   "name": "Arabiata Kuwait",
-   "logo": "assets/logos/arabiata.png"
-  },
-  {
-   "name": "Samy Salem",
-   "logo": "assets/logos/samy-salem.png"
-  },
-  {
-   "name": "Aldora",
-   "logo": "assets/logos/aldora.png"
-  },
-  {
-   "name": "Qaid",
-   "logo": "assets/logos/qaid.png"
-  },
-  {
-   "name": "Abo El Seed",
-   "logo": "assets/logos/abo-el-seed.png"
-  },
-  {
-   "name": "Akady",
-   "logo": "assets/logos/akady.png"
-  },
-  {
-   "name": "SAGmatics",
-   "logo": "assets/logos/sagmatecs.png"
-  },
-  {
-   "name": "Mohamed Abdel Maaboud",
-   "logo": "assets/logos/abdel-maaboud.png"
-  },
-  {
-   "name": "Palestine Drinks",
-   "logo": "assets/logos/palestine-cola.png"
-  },
-  {
-   "name": "POA — Piece of Art",
-   "logo": "assets/logos/poa.png"
-  },
-  {
-   "name": "Wededris Perfume",
-   "logo": "assets/logos/wed-edris.png"
-  },
-  {
-   "name": "Valore",
-   "logo": "assets/logos/valore.png"
-  },
-  {
-   "name": "Bella",
-   "logo": "assets/logos/bella.png"
-  },
-  {
-   "name": "7areef",
-   "logo": "assets/logos/7areef.png"
-  },
-  {
-   "name": "Aura",
-   "logo": "assets/logos/aura.png"
-  },
-  {
-   "name": "Coral",
-   "logo": "assets/logos/coral.png"
-  },
-  {
-   "name": "Lem Contracting",
-   "logo": "assets/logos/lem.png"
-  },
-  {
-   "name": "4Sure Events",
-   "logo": "assets/logos/4sure.png"
-  },
-  {
-   "name": "24 Clinic",
-   "logo": "assets/logos/24-clinic.png"
-  },
-  {
-   "name": "Base",
-   "logo": "assets/logos/base.png"
-  },
-  {
-   "name": "Baroon",
-   "logo": "assets/logos/baroon.png"
-  },
-  {
-   "name": "Scale",
-   "logo": "assets/logos/scale.png"
+   "name": "SIPES · SI-TECH",
+   "logo": "assets/logos/sipes.webp",
+   "scale": 1.1
   },
   {
    "name": "Cooperation Petroleum",
-   "logo": "assets/logos/cpc.png"
-  },
-  {
-   "name": "Together For Better Life",
-   "logo": "assets/logos/tfbl.png"
-  },
-  {
-   "name": "T Break",
-   "logo": "assets/logos/t-break.png"
-  },
-  {
-   "name": "EGY Silver",
-   "logo": "assets/logos/egy-silver.png"
-  },
-  {
-   "name": "IRTH Award",
-   "logo": "assets/logos/irth.png"
-  },
-  {
-   "name": "Meras Developments",
-   "logo": "assets/logos/meras.png"
-  },
-  {
-   "name": "Egyptian Society for Industrial Development",
-   "logo": "assets/logos/esid.png"
-  },
-  {
-   "name": "Zabehaty · Oasis Livestock",
-   "logo": "assets/logos/zabehaty.png"
-  },
-  {
-   "name": "Mood — Where Rome Meets the Nile",
-   "logo": "assets/logos/mood.png"
-  },
-  {
-   "name": "Maqam Al Oud",
-   "logo": "assets/logos/maqam.png"
+   "logo": "assets/logos/cpc.webp"
   },
   {
    "name": "Maersk",
-   "logo": "assets/logos/maersk.png"
+   "logo": "assets/logos/maersk.webp"
   },
   {
-   "name": "Rewired to Grow",
-   "logo": "assets/logos/rewired.png"
+   "name": "TPS Zambia",
+   "logo": "assets/logos/tps-zambia.webp"
   },
   {
-   "name": "RPC Contracting",
-   "logo": "assets/logos/rpc.png"
+   "name": "Maqam Al Oud",
+   "logo": "assets/logos/maqam.webp"
   },
   {
-   "name": "Shrubs — Creative Woodenwork",
-   "logo": "assets/logos/shrubs.png"
+   "name": "Together For Better Life",
+   "logo": "assets/logos/tfbl.webp"
+  },
+  {
+   "name": "IRTH Award",
+   "logo": "assets/logos/irth.webp"
+  },
+  {
+   "name": "Egyptian Society for Industrial Development",
+   "logo": "assets/logos/esid.webp"
+  },
+  {
+   "name": "Markaship",
+   "logo": "assets/logos/markaship.webp"
+  },
+  {
+   "name": "ISL Catering",
+   "logo": "assets/logos/isl.webp",
+   "scale": 1.3
+  },
+  {
+   "name": "SAG — Salama Automotive Group",
+   "logo": "assets/logos/sag.webp"
+  },
+  {
+   "name": "EGY Silver",
+   "logo": "assets/logos/egy-silver.webp"
+  },
+  {
+   "name": "Meras Developments",
+   "logo": "assets/logos/meras.webp"
+  },
+  {
+   "name": "Arabiata Kuwait",
+   "logo": "assets/logos/arabiata.webp"
+  },
+  {
+   "name": "Zabehaty · Oasis Livestock",
+   "logo": "assets/logos/zabehaty.webp"
+  },
+  {
+   "name": "Samy Salem",
+   "logo": "assets/logos/samy-salem.webp"
+  },
+  {
+   "name": "Akady",
+   "logo": "assets/logos/akady.webp"
+  },
+  {
+   "name": "T Break",
+   "logo": "assets/logos/t-break.webp"
   },
   {
    "name": "Future Commercial Center",
-   "logo": "assets/logos/fcc.png"
+   "logo": "assets/logos/fcc.webp"
+  },
+  {
+   "name": "RPC Contracting",
+   "logo": "assets/logos/rpc.webp"
+  },
+  {
+   "name": "Target Zone",
+   "logo": "assets/logos/target-zone.webp"
+  },
+  {
+   "name": "Happy Home Academy",
+   "logo": "assets/logos/happy-home.webp"
+  },
+  {
+   "name": "Cairo Gourmet",
+   "logo": "assets/logos/cairo-gourmet.webp"
+  },
+  {
+   "name": "Mood — Where Rome Meets the Nile",
+   "logo": "assets/logos/mood.webp"
+  },
+  {
+   "name": "Rewired to Grow",
+   "logo": "assets/logos/rewired.webp"
   },
   {
    "name": "Areej Furniture",
-   "logo": "assets/logos/areej.png"
+   "logo": "assets/logos/areej.webp"
+  },
+  {
+   "name": "Shrubs — Creative Woodenwork",
+   "logo": "assets/logos/shrubs.webp"
+  },
+  {
+   "name": "Aubusson Design",
+   "logo": "assets/logos/aubusson.webp"
+  },
+  {
+   "name": "Fitova",
+   "logo": "assets/logos/fitova.webp"
+  },
+  {
+   "name": "Palestine Drinks",
+   "logo": "assets/logos/palestine-cola.webp"
+  },
+  {
+   "name": "SAGmatics",
+   "logo": "assets/logos/sagmatecs.webp"
+  },
+  {
+   "name": "Mohamed Abdel Maaboud",
+   "logo": "assets/logos/abdel-maaboud.webp",
+   "scale": 1.15
+  },
+  {
+   "name": "Lem Contracting",
+   "logo": "assets/logos/lem.webp"
+  },
+  {
+   "name": "Scale",
+   "logo": "assets/logos/scale.webp"
+  },
+  {
+   "name": "Base",
+   "logo": "assets/logos/base.webp"
+  },
+  {
+   "name": "Baroon",
+   "logo": "assets/logos/baroon.webp"
+  },
+  {
+   "name": "24 Clinic",
+   "logo": "assets/logos/24-clinic.webp"
+  },
+  {
+   "name": "4Sure Events",
+   "logo": "assets/logos/4sure.webp"
+  },
+  {
+   "name": "Aldora",
+   "logo": "assets/logos/aldora.webp"
+  },
+  {
+   "name": "Qaid",
+   "logo": "assets/logos/qaid.webp"
+  },
+  {
+   "name": "Abo El Seed",
+   "logo": "assets/logos/abo-el-seed.webp"
+  },
+  {
+   "name": "Valore",
+   "logo": "assets/logos/valore.webp"
+  },
+  {
+   "name": "Bella",
+   "logo": "assets/logos/bella.webp"
+  },
+  {
+   "name": "7areef",
+   "logo": "assets/logos/7areef.webp"
+  },
+  {
+   "name": "Aura",
+   "logo": "assets/logos/aura.webp",
+   "scale": 0.85
+  },
+  {
+   "name": "Coral",
+   "logo": "assets/logos/coral.webp",
+   "scale": 0.85
+  },
+  {
+   "name": "Wededris Perfume",
+   "logo": "assets/logos/wed-edris.webp"
+  },
+  {
+   "name": "POA — Piece of Art",
+   "logo": "assets/logos/poa.webp"
   },
   {
    "name": "Mainfold · Earthfolds"

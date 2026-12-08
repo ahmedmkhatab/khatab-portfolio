@@ -28,9 +28,9 @@ def cut(src, out, maxw=640, lo=22, hi=70):
     if bbox:
         pad = int(max(bbox[2] - bbox[0], bbox[3] - bbox[1]) * 0.04)
         img = img.crop((max(0, bbox[0] - pad), max(0, bbox[1] - pad), min(w, bbox[2] + pad), min(h, bbox[3] + pad)))
-    img.thumbnail((maxw, maxw)); img.save(out, optimize=True)
+    img.thumbnail((maxw, maxw)); img.save(out, "WEBP", quality=88, method=6) if str(out).endswith(".webp") else img.save(out, optimize=True)
 
 if __name__ == "__main__":
     root = Path(__file__).resolve().parent.parent
     lo, hi = (int(sys.argv[3]), int(sys.argv[4])) if len(sys.argv) > 4 else (22, 70)
-    cut(sys.argv[1], root / "assets/logos" / f"{sys.argv[2]}.png", lo=lo, hi=hi)
+    cut(sys.argv[1], root / "assets/logos" / f"{sys.argv[2]}.webp", lo=lo, hi=hi)
