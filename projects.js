@@ -436,6 +436,16 @@ window.PROJECTS = {
    "type": "Logo motion"
   },
   {
+   "section": "logo",
+   "kind": "video",
+   "file": "assets/videos/rewired-logo.mp4",
+   "cover": "assets/covers/rewired-logo.webp",
+   "title": "Rewired to Grow",
+   "client": "Rewired to Grow",
+   "year": 2026,
+   "type": "Logo motion"
+  },
+  {
    "section": "brand",
    "kind": "video",
    "file": "assets/videos/maqam-branding.mp4",
@@ -1116,6 +1126,18 @@ window.PROJECTS = {
   {
    "name": "Maersk",
    "logo": "assets/logos/maersk.png"
+  },
+  {
+   "name": "Rewired to Grow",
+   "logo": "assets/logos/rewired.png"
+  },
+  {
+   "name": "RPC Contracting",
+   "logo": "assets/logos/rpc.png"
+  },
+  {
+   "name": "Shrubs — Creative Woodenwork",
+   "logo": "assets/logos/shrubs.png"
   },
   {
    "name": "Mainfold · Earthfolds"
