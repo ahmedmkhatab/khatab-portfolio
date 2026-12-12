@@ -6,6 +6,7 @@ For each item with a "drive" id and no cover yet:
            never the black first frame) + assets/previews/<id>.mp4 (5 s, silent, 640 px)
   image -> assets/covers/<id>.webp
   pdf   -> assets/covers/<id>.webp  (first page)
+  then a 480 px copy of every cover in assets/covers/sm/
 Logo-motion covers use a late frame, where the finished logo sits (also used on the Clients wall).
 
 Usage:  python3 scripts/covers.py            (only missing files)
@@ -95,8 +96,19 @@ def work(it):
     except Exception as e:
         return f"FAIL  {it['title']}: {getattr(e, 'stderr', '') or e}"
 
+def make_thumbs():
+    """480 px copies of every cover in assets/covers/sm/ (the hero wall and small tiles load these)."""
+    sm = COV / "sm"; sm.mkdir(exist_ok=True)
+    for f in COV.glob("*.webp"):
+        out = sm / f.name
+        if not FORCE and out.exists() and out.stat().st_mtime >= f.stat().st_mtime: continue
+        im = Image.open(f); im = im if im.mode in ("RGB", "RGBA") else im.convert("RGB")
+        if im.width > 480: im = im.resize((480, round(im.height * 480 / im.width)), Image.LANCZOS)
+        im.save(out, "WEBP", quality=80, method=6)
+
 if __name__ == "__main__":
     items = [i for i in load()["items"] if i.get("drive") and i["kind"] in ("video", "image", "pdf")]
     if ONLY: items = [i for i in items if i["drive"] in ONLY]
     with ThreadPoolExecutor(max_workers=3) as ex:
         for line in ex.map(work, items): print(line, flush=True)
+    make_thumbs()
