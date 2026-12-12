@@ -403,7 +403,8 @@ window.PROJECTS = {
    "year": 2023,
    "type": "Case study · Behance",
    "url": "https://www.behance.net/gallery/187473771/Mary-Anning-_-",
-   "cover": "assets/covers/1aGchsZm7sXBFdxEIynyEt3FZ73w4QEdy.webp"
+   "cover": "assets/covers/behance-mary-anning.webp",
+   "pos": "50% 40%"
   },
   {
    "section": "logo",
