@@ -808,6 +808,36 @@ window.PROJECTS = {
   {
    "section": "social",
    "kind": "video",
+   "drive": "1Rp0pK61UTCTznzXGOCZi51938vU7nlzE",
+   "preview": false,
+   "title": "SIPES — S70 Launch",
+   "client": "SIPES",
+   "year": 2026,
+   "type": "Product launch ad · 0:30"
+  },
+  {
+   "section": "social",
+   "kind": "video",
+   "drive": "19D30mkKlYUUgMtdhFfWLvXjJGe9p-3Hz",
+   "preview": false,
+   "title": "SIPES — Back to School",
+   "client": "SIPES",
+   "year": 2026,
+   "type": "Campaign video · 0:51"
+  },
+  {
+   "section": "social",
+   "kind": "video",
+   "drive": "1qSizKUpEwXIb5aUvRixfCc22j3cDCJq6",
+   "preview": false,
+   "title": "SIPES — Retro",
+   "client": "SIPES",
+   "year": 2026,
+   "type": "Social ad · 0:41"
+  },
+  {
+   "section": "social",
+   "kind": "video",
    "file": "assets/videos/wededris-gift.mp4",
    "preview": "assets/previews/wededris-gift.mp4",
    "cover": "assets/covers/wededris-gift.webp",

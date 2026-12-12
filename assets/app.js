@@ -8,7 +8,7 @@ const cover=it=>it.cover||(it.drive?`assets/covers/${it.drive}.webp`:'');
 /* small 480px copy of a local cover, for places that show it small */
 const thumb=u=>/^assets\/covers\/[^/]+\.webp$/.test(u||'')?u.replace('assets/covers/','assets/covers/sm/'):u;
 const SIZES={wide:'(max-width:820px) 100vw, 34vw',square:'(max-width:820px) 50vw, 18vw',doc:'(max-width:820px) 50vw, 25vw',portrait:'(max-width:820px) 50vw, 20vw'};
-const preview=it=>it.kind==='video'&&!it.embed?(it.preview||it.file||(it.drive?`assets/previews/${it.drive}.mp4`:'')):'';
+const preview=it=>it.kind==='video'&&!it.embed&&it.preview!==false?(it.preview||it.file||(it.drive?`assets/previews/${it.drive}.mp4`:'')):'';
 const openUrl=it=>it.url||it.file||(it.drive?`https://drive.google.com/file/d/${it.drive}/view`:'#');
 const pad=n=>String(n).padStart(2,'0');
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
