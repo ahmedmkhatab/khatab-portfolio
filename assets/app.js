@@ -5,7 +5,7 @@ const mobile=matchMedia('(max-width:820px)').matches;
 const hover=matchMedia('(hover:hover)').matches;
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const cover=it=>it.cover||(it.drive?`assets/covers/${it.drive}.webp`:'');
-const preview=it=>it.kind==='video'?(it.preview||it.file||(it.drive?`assets/previews/${it.drive}.mp4`:'')):'';
+const preview=it=>it.kind==='video'&&!it.embed?(it.preview||it.file||(it.drive?`assets/previews/${it.drive}.mp4`:'')):'';
 const openUrl=it=>it.url||it.file||(it.drive?`https://drive.google.com/file/d/${it.drive}/view`:'#');
 const pad=n=>String(n).padStart(2,'0');
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -86,7 +86,7 @@ const lb=$('#lb'),lbm=$('#lbm');let cur=-1;
 function openLB(i){
   const it=flat[i];if(!it)return;if(it.kind==='link'){window.open(it.url,'_blank');return}cur=i;
   lbm.className='lb-media'+(it.kind==='image'?' img':'');
-  lbm.innerHTML=it.file?`<video src="${esc(it.file)}" poster="${esc(cover(it))}" preload="auto" controls autoplay playsinline controlslist="nodownload" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000"></video>`:it.kind==='image'?`<img src="https://drive.google.com/thumbnail?id=${it.drive}&sz=w2000" alt="${it.title}" referrerpolicy="no-referrer">`
+  lbm.innerHTML=it.embed?`<iframe src="${esc(it.embed)}" allow="autoplay; fullscreen" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;background:#000"></iframe>`:it.file?`<video src="${esc(it.file)}" poster="${esc(cover(it))}" preload="auto" controls autoplay playsinline controlslist="nodownload" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000"></video>`:it.kind==='image'?`<img src="https://drive.google.com/thumbnail?id=${it.drive}&sz=w2000" alt="${it.title}" referrerpolicy="no-referrer">`
     :`<iframe src="https://drive.google.com/file/d/${it.drive}/preview" allow="autoplay; fullscreen" allowfullscreen title="${it.title}"></iframe>`;
   {const im=lbm.querySelector('img');if(im)im.addEventListener('error',()=>{im.src=cover(it)},{once:true})}
   $('#lbt').textContent=it.title;$('#lbmeta').textContent=[it.client,it.type,it.year].filter(Boolean).join(' · ');$('#lbo').href=safeUrl(openUrl(it));$('#lbo').style.display=(it.file&&!it.url)?'none':'';$('#lbo').textContent=it.url&&/behance/.test(it.url)?'Case study on Behance ↗':'Open original ↗';

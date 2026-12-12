@@ -88,14 +88,14 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
-   "drive": "1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5",
    "url": "https://www.behance.net/gallery/254853511/Al-Mouled-Al-Nabawy-(AI-Project)",
    "cover": "assets/covers/al-mouled-behance.webp",
    "title": "El Leila El Kebira — Al-Mawlid Al-Nabawi",
    "client": "Target Digital Solutions",
    "year": 2026,
    "type": "AI film · AI video generation & type animation",
-   "badge": "Award-winning"
+   "badge": "Award-winning",
+   "embed": "https://www-ccv.adobe.io/v1/player/ccv/6BhQUMAByUM/embed?api_key=behance1&bgcolor=%23000000"
   },
   {
    "section": "films",
