@@ -553,15 +553,6 @@ window.PROJECTS = {
   {
    "section": "brand",
    "kind": "pdf",
-   "drive": "1yB1xXFJANiELG1hvNUY9cHZOOIGwugIh",
-   "title": "Valore",
-   "client": "Valore",
-   "year": 2024,
-   "type": "Branding"
-  },
-  {
-   "section": "brand",
-   "kind": "pdf",
    "drive": "1dz8fG3Vqp8yFsmx8-b2UTPENq0_sIo_K",
    "title": "Bella",
    "client": "Bella",
