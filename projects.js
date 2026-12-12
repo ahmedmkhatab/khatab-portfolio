@@ -1112,7 +1112,7 @@ window.PROJECTS = {
    "section": "illustration",
    "kind": "image",
    "drive": "1FEWQEGo5WWIlzbXRufjXpXA2qwDTuOLC",
-   "title": "Samurai Sloth",
+   "title": "The Slowest Blade in the Jungle",
    "client": "Personal",
    "year": 2023,
    "type": "Illustration · colour & value study"
