@@ -132,6 +132,17 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
+   "file": "assets/videos/sipes-the-painters.mp4",
+   "preview": "assets/previews/sipes-the-painters.mp4",
+   "cover": "assets/covers/sipes-the-painters.webp",
+   "title": "SIPES — The Painters",
+   "client": "SIPES",
+   "year": 2026,
+   "type": "AI commercial · 0:39"
+  },
+  {
+   "section": "films",
+   "kind": "video",
    "drive": "1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5",
    "title": "Al-Mouled Al-Nabawy",
    "client": "Target",
