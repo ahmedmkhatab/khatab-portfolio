@@ -18,3 +18,6 @@ Static site (`index.html` + `projects.js` + `assets/`), deployed on Vercel from 
 
 ## Add a client
 Add `{ "name": "…", "logo": "assets/covers/<file>.webp" }` to `clients` (logo optional).
+
+## SEO
+After adding work run `python3 scripts/seo.py` — it rebuilds sitemap.xml (images + videos) and the VideoObject JSON-LD / noscript index in index.html.

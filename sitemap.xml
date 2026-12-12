@@ -2,23 +2,322 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://khatab-portfolio.vercel.app/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/og.jpg</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/portrait.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/cbk-launch-film.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1eawlH8642Wb2sD2BcZa1m_sFlyCoFxiO.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/tfbl-10-years.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/al-mouled-behance.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/tfbl-sadaqa-doors.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/toyota-amtc-ramadan.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-eid.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1XsBFF00qW43cvGJ9c4iSGC8aSKrz9QcK.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1KVTijNcoLZk-cO7To7wFBEBO0TsY_Ga1.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1eWQ3J3GgTNIpNddQJpe0jZOVdCwR4Evc.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1CeGV_h85l0IXoLp8xTceLTJNKsc-htH1.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1O-76wH4RtpddyvkDT7znAEjyI5CtEe6s.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1vijJveiEuuQZEHYWI_9KleWa6rOvSKTS.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1fCb1sVRhL4-5QZNsIR8wyShPd7QwFbw5.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1zn88HAvw2hEQH68YCnF98Mvmlap8ih5I.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1xMb9SCg2mBJDnWkxOe4dMiDArGQK--O3.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/19fTehb-qFkokftxlwT80ptvRwmrROYRn.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1fCRWnWVB23s3psWpABQb_lkFPua0uVSp.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1p4olJXfWmFReXuDPVdpYqZyiorRaNG4J.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1FLqn4Kn1_wDmflHn1Wv_uX4Gwhtkh7p2.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1SQ9c2B5tjOnGKje0qcIvGgSCuRWt3MRJ.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1Z3JwSPRnBYE7LVMIVyHVpg9FfNWVyggI.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1ae9YrGhi_FG9CyTgw5bEWzqxWnkB9EiS.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1XDhq4xKwCdUfQSCMR_ty5lwf3DtcieNN.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1TuuGW6t1E25suthDlVqfuV5VH9bwYmEg.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1IgoeNO8IBNQTagpfBBAfw6yfLaoqmr4D.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1W95A_rbFrf7PG4EZbSWxvqanrC-wHpZ6.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1ydoatblcigs6GxQ4ce65TEpGo_zzsA01.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1fVn13tamynP0aJTHTk3I07_72pTV5faX.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1IirLahZ3pLg44drZM4zzmi34vRxncRYV.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/cbk-missing-piece.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/cbk-7esba.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/wededris-powder-pukka.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/ksa-prisons-safety.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1_xOtSHuC9xVavjYccRzKiJuoSVVmSxCt.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/behance-mary-anning.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/meras-logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/rewired-logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/fcc-logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/areej-logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/egy-silver-logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1sGm_lU6lPYBSBCqdsAsPs6cdnFFUz3rA.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1H2_ddKtfYgKybPwK9ucKE-p3o7u2G-AV.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1A6fiU18l4qib-7FjlfG4lJm4proVFQHb.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1ReEN953cqn1KV_aMpa0HZR-rCNUbUT5n.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1--fzkrRg6fxyx0WToi_qwXZIF6oiF5PH.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1fzxIkj2pfbazGXIcgnu5Ax0b_5qzi7_Z.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1p7pngi_QO7v1BDumUhuRPyZZrg2Fe91r.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1WxKL15uMLU9W_74IuyEddz-i2I5IzLpD.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/maqam-branding.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/markaship-branding.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1yB1xXFJANiELG1hvNUY9cHZOOIGwugIh.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1dz8fG3Vqp8yFsmx8-b2UTPENq0_sIo_K.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1WZwt0djofVVYV0AfFVS9AcycrVbwXoOA.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1slgHTTnHLgk2k7gJkvNnO9EibgF7Thgo.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1E2uZhBmcRsqZe197t3Uub3qqz-hOW_KA.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1FkLYcWzOP6BdGEktFmwaxIFDhzqtZr3F.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1Pc4KxwkuQ3UT_XUrYMHwZehefP1rcdfx.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1H5Zu_bVQRbNWGochXSmC2Er8reHtH2F1.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1L7aK_UR-ufYuHaj4BObmfPmh6fXkq-64.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/17oemhSMNbioLwDQwpC1bFlT0oJsnBBDi.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/13JAursQ13IA2Eg7NT3OqZtswbdfKhQUL.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1x6_-BQP8N-_fqL4MEgvzZr51qhWTvyM6.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1JpVjit50X6K_r0wRA_rFc_9WuT4EMfT-.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1yTvdHI-AP6pd-46m_jsGJLef_ktf05hc.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1IYCUfsQd93wrZnnhhBezki4vrS-WSFhj.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1J02DhVTi5Pi7L7zP6RxME7E4f8Tv6hAW.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1o8pselLWMKlBuR6F1THOhgBfuaEPHMc5.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1rPlBuG3ytoYvdzY8YymtiTD7yN0jjucS.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/behance-godwit.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/behance-otaku.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/behance-gem.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/behance-nova.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/wededris-aura.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sag-royal-club.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/go-green-ev.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/aldora-salon.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/arabiata-om-ali.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-painters.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/wededris-gift.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sag-maintenance-km.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/aldora-recliner.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/wededris-national-day.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sag-service-center.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/wededris-blend.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1GsqFwSFuKMyF96fKOLFx0w6hPz7cajTu.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1TReQfEyMxRvFY69V9XsosxFZOxHlskxY.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1OyMDAv8BL3wDqjr4EvqZ5CCJo5nYtiv5.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1Uu10uWF7vVvcLXslv3Ynwts7Hu4L89V3.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1q1_FNeNcz__Cq_Em8En4dTdzz97m0UES.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1-SYI5O4KHRaK7FFxAPcaeReOb0tpwSho.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1gJ0pV8J_EAS_D_ZDa1XndMjlz5xU_yen.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1qhDz3pO6dTo8kpD2txBO_gUYWK8OGF_8.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1ZgbLa2WAUw1lC09MLqkH33FKradlzfpj.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1lhak9GE_J9SdzmJA05xTGhyNPISYWMm8.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1aC1QBRpXi8N_kdrOHLg31M62WVUs7sMv.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1A4c0YRzfXXTY9aEkmZIwNwgPT7smuFu3.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1aueZSZBHvlhDYG0NvQLfaJ6HMLvQHDSB.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1KiijRtMy3arXhHaKB6MXriWqSHhiu0o7.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1Y5kiDU7Vkg8uMMmaUOSFsSQm1_5zcu8k.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1FX5SVsCDW_GO9yizqxcUKimfa3JApQbz.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/behance-wededris.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/behance-irth.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1m8YpS4XFMSBTRN_ThtMDsN__hpPV0Z1O.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1cr54jjraWo4y1Qz2Kh-lagWYjrMWuftP.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1cNFSJfcu9Yoa0a5Lqi3ZHgx7qSJFuWwh.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1F9z55Q5QfSjOeuKj9bp7-2Hjnie9ulls.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/14oXEcnKg83aPn_ftJLtfpZX_b8f-oq-b.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1HoriosUg-cx1NrWqMQeaCm5oMXHbgaZF.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1vdHaM0ZA0egV9qDnaUjsvm8Xon6-TPP3.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/18HtJqJHVsoGkzbOyt32dui0e4iN1gP1g.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1G2rLwaXuKuFUI_Iva8iggvOFQgM92EOJ.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1FEWQEGo5WWIlzbXRufjXpXA2qwDTuOLC.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/19qrke3djYr0IsU9IpoECjknmMMWZ5suD.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/11FQxmaUXD26hZ0jzxqsy3JV2geu-ucnW.webp</image:loc></image:image>
     <video:video>
       <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/cbk-launch-film.webp</video:thumbnail_loc>
-      <video:title>Cure Bank For Kids — Launch Film by Ahmed Khatab</video:title>
-      <video:description>AI launch film for Cure Bank For Kids (بنك شفاء الأطفال), directed and animated by Ahmed Khatab, creative motion designer in Cairo.</video:description>
+      <video:title>Cure Bank For Kids — Launch Film — Ahmed Khatab</video:title>
+      <video:description>Cure Bank For Kids — Launch Film — AI launch film · 2:40 · بنك شفاء الأطفال · Cure Bank For Kids. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
       <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/cbk-launch-film.mp4</video:content_loc>
       <video:duration>160</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/tfbl-10-years.webp</video:thumbnail_loc>
-      <video:title>10 Years of Together For Better Life — motion film by Ahmed Khatab</video:title>
-      <video:description>Anniversary motion film for معًا لحياة أفضل (Together For Better Life) by Ahmed Khatab.</video:description>
+      <video:title>10 Years of Together For Better Life — Ahmed Khatab</video:title>
+      <video:description>10 Years of Together For Better Life — Anniversary motion film · 4:34 · معًا لحياة أفضل · TFBL. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
       <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/tfbl-10-years.mp4</video:content_loc>
       <video:duration>274</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/tfbl-sadaqa-doors.webp</video:thumbnail_loc>
+      <video:title>One Sadaqa, Many Doors — صدقة واحدة — Ahmed Khatab</video:title>
+      <video:description>One Sadaqa, Many Doors — صدقة واحدة — AI cause film · 1:12 · معًا لحياة أفضل · TFBL. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/tfbl-sadaqa-doors.mp4</video:content_loc>
+      <video:duration>72</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/toyota-amtc-ramadan.webp</video:thumbnail_loc>
+      <video:title>Toyota × AMTC — Ramadan — Ahmed Khatab</video:title>
+      <video:description>Toyota × AMTC — Ramadan — Motion commercial · Toyota · AMTC. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/toyota-amtc-ramadan.mp4</video:content_loc>
+      <video:duration>14</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-eid.webp</video:thumbnail_loc>
+      <video:title>SIPES — Eid Mubarak — Ahmed Khatab</video:title>
+      <video:description>SIPES — Eid Mubarak — Motion film · SIPES. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sipes-eid.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/cbk-missing-piece.webp</video:thumbnail_loc>
+      <video:title>The Missing Piece — القطعة الناقصة — Ahmed Khatab</video:title>
+      <video:description>The Missing Piece — القطعة الناقصة — 2D animated film · بنك شفاء الأطفال · Cure Bank For Kids. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/cbk-missing-piece.mp4</video:content_loc>
+      <video:duration>58</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/cbk-7esba.webp</video:thumbnail_loc>
+      <video:title>Another Calculation — حسبة تانية — Ahmed Khatab</video:title>
+      <video:description>Another Calculation — حسبة تانية — Motion explainer · mascot · بنك شفاء الأطفال · Cure Bank For Kids. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/cbk-7esba.mp4</video:content_loc>
+      <video:duration>82</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/wededris-powder-pukka.webp</video:thumbnail_loc>
+      <video:title>Wed Edris — Powder &amp; Pukka — Ahmed Khatab</video:title>
+      <video:description>Wed Edris — Powder &amp; Pukka — Collage animation · perfume · Wed Edris Perfume. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/wededris-powder-pukka.mp4</video:content_loc>
+      <video:duration>35</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/ksa-prisons-safety.webp</video:thumbnail_loc>
+      <video:title>General Directorate of Prisons — Safety — Ahmed Khatab</video:title>
+      <video:description>General Directorate of Prisons — Safety — Motion infographic · 1:51 · General Directorate of Prisons · KSA. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/ksa-prisons-safety.mp4</video:content_loc>
+      <video:duration>111</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/meras-logo.webp</video:thumbnail_loc>
+      <video:title>Meras Developments — Ahmed Khatab</video:title>
+      <video:description>Meras Developments — Logo motion · Meras Developments. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/meras-logo.mp4</video:content_loc>
+      <video:duration>5</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/rewired-logo.webp</video:thumbnail_loc>
+      <video:title>Rewired to Grow — Ahmed Khatab</video:title>
+      <video:description>Rewired to Grow — Logo motion · Rewired to Grow. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/rewired-logo.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/fcc-logo.webp</video:thumbnail_loc>
+      <video:title>Future Commercial Center — Ahmed Khatab</video:title>
+      <video:description>Future Commercial Center — Logo motion · FCC. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/fcc-logo.mp4</video:content_loc>
+      <video:duration>5</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/areej-logo.webp</video:thumbnail_loc>
+      <video:title>Areej Furniture — Ahmed Khatab</video:title>
+      <video:description>Areej Furniture — Logo motion · Areej Furniture. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/areej-logo.mp4</video:content_loc>
+      <video:duration>5</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/egy-silver-logo.webp</video:thumbnail_loc>
+      <video:title>EGY Silver — Ahmed Khatab</video:title>
+      <video:description>EGY Silver — Logo motion · EGY Silver. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/egy-silver-logo.mp4</video:content_loc>
+      <video:duration>5</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/maqam-branding.webp</video:thumbnail_loc>
+      <video:title>Maqam Al Oud — Award-winning Branding — Ahmed Khatab</video:title>
+      <video:description>Maqam Al Oud — Award-winning Branding — Branding &amp; packaging · Maqam Al Oud · Target. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/maqam-branding.mp4</video:content_loc>
+      <video:duration>34</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/markaship-branding.webp</video:thumbnail_loc>
+      <video:title>Markaship — Branding Motion — Ahmed Khatab</video:title>
+      <video:description>Markaship — Branding Motion — Branding motion · Markaship · Target. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/markaship-branding.mp4</video:content_loc>
+      <video:duration>29</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/wededris-aura.webp</video:thumbnail_loc>
+      <video:title>Wed Edris — Aura — Ahmed Khatab</video:title>
+      <video:description>Wed Edris — Aura — Social motion ad · Wed Edris Perfume. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/wededris-aura.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/sag-royal-club.webp</video:thumbnail_loc>
+      <video:title>SAG — Royal Club — Ahmed Khatab</video:title>
+      <video:description>SAG — Royal Club — Social motion ad · SAG · Salama Automotive. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sag-royal-club.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/go-green-ev.webp</video:thumbnail_loc>
+      <video:title>Go Green — Go Electric — Ahmed Khatab</video:title>
+      <video:description>Go Green — Go Electric — Social motion ad · Go Green. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/go-green-ev.mp4</video:content_loc>
+      <video:duration>27</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/aldora-salon.webp</video:thumbnail_loc>
+      <video:title>Aldora — The Salon — Ahmed Khatab</video:title>
+      <video:description>Aldora — The Salon — Social motion ad · Aldora. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/aldora-salon.mp4</video:content_loc>
+      <video:duration>22</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/arabiata-om-ali.webp</video:thumbnail_loc>
+      <video:title>Arabiata — Om Ali — Ahmed Khatab</video:title>
+      <video:description>Arabiata — Om Ali — Social motion ad · Arabiata Kuwait. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/arabiata-om-ali.mp4</video:content_loc>
+      <video:duration>12</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-painters.webp</video:thumbnail_loc>
+      <video:title>SIPES — Painters Map — Ahmed Khatab</video:title>
+      <video:description>SIPES — Painters Map — Social motion · SIPES. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sipes-painters.mp4</video:content_loc>
+      <video:duration>53</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/wededris-gift.webp</video:thumbnail_loc>
+      <video:title>Wed Edris — Gift Box — Ahmed Khatab</video:title>
+      <video:description>Wed Edris — Gift Box — Social motion ad · Wed Edris Perfume. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/wededris-gift.mp4</video:content_loc>
+      <video:duration>20</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/sag-maintenance-km.webp</video:thumbnail_loc>
+      <video:title>SAG — Every 10,000 km — Ahmed Khatab</video:title>
+      <video:description>SAG — Every 10,000 km — Social motion ad · SAG · Salama Automotive. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sag-maintenance-km.mp4</video:content_loc>
+      <video:duration>18</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/aldora-recliner.webp</video:thumbnail_loc>
+      <video:title>Aldora — Lazy Boy — Ahmed Khatab</video:title>
+      <video:description>Aldora — Lazy Boy — Social motion ad · Aldora. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/aldora-recliner.mp4</video:content_loc>
+      <video:duration>16</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/wededris-national-day.webp</video:thumbnail_loc>
+      <video:title>Wed Edris — Saudi National Day — Ahmed Khatab</video:title>
+      <video:description>Wed Edris — Saudi National Day — Social motion ad · Wed Edris Perfume. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/wededris-national-day.mp4</video:content_loc>
+      <video:duration>25</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/sag-service-center.webp</video:thumbnail_loc>
+      <video:title>SAG — Biggest Service Center — Ahmed Khatab</video:title>
+      <video:description>SAG — Biggest Service Center — Social motion ad · SAG · Salama Automotive. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sag-service-center.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/wededris-blend.webp</video:thumbnail_loc>
+      <video:title>Wed Edris — Enchanting Blend — Ahmed Khatab</video:title>
+      <video:description>Wed Edris — Enchanting Blend — Social motion ad · Wed Edris Perfume. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/wededris-blend.mp4</video:content_loc>
+      <video:duration>16</video:duration>
     </video:video>
   </url>
 </urlset>
