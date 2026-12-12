@@ -584,7 +584,8 @@ window.PROJECTS = {
    "title": "Aura",
    "client": "Aura",
    "year": 2024,
-   "type": "Packaging"
+   "type": "Packaging",
+   "cover": "assets/covers/pack-aura.webp"
   },
   {
    "section": "brand",
@@ -593,7 +594,8 @@ window.PROJECTS = {
    "title": "Coral",
    "client": "Coral",
    "year": 2024,
-   "type": "Packaging"
+   "type": "Packaging",
+   "cover": "assets/covers/pack-coral.webp"
   },
   {
    "section": "brand",
