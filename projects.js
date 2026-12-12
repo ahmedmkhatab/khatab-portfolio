@@ -581,8 +581,8 @@ window.PROJECTS = {
    "section": "brand",
    "kind": "pdf",
    "drive": "1E2uZhBmcRsqZe197t3Uub3qqz-hOW_KA",
-   "title": "Aura",
-   "client": "Aura",
+   "title": "Wed Edris — Aura",
+   "client": "Wed Edris Perfume",
    "year": 2024,
    "type": "Packaging",
    "cover": "assets/covers/pack-aura.webp"
@@ -591,8 +591,8 @@ window.PROJECTS = {
    "section": "brand",
    "kind": "pdf",
    "drive": "1FkLYcWzOP6BdGEktFmwaxIFDhzqtZr3F",
-   "title": "Coral",
-   "client": "Coral",
+   "title": "Wed Edris — Coral",
+   "client": "Wed Edris Perfume",
    "year": 2024,
    "type": "Packaging",
    "cover": "assets/covers/pack-coral.webp"
@@ -1484,7 +1484,7 @@ window.PROJECTS = {
    "ar": 2.902
   },
   {
-   "name": "Wededris Perfume",
+   "name": "Wed Edris Perfume",
    "logo": "assets/logos/wed-edris.webp",
    "ar": 1.011
   },
