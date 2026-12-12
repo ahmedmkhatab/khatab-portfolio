@@ -86,7 +86,7 @@ for key, title in sections.items():
     li = "".join(f"<li>{html.escape(it['title'])} — {html.escape(' · '.join(p for p in [it.get('client'), it.get('type')] if p))}</li>" for it in its)
     rows.append(f"<h3>{html.escape(title)}</h3><ul>{li}</ul>")
 clients = ", ".join(html.escape(c["name"]) for c in P["clients"])
-nos = ("<noscript><section class=\"wrap\"><h2>Work by Ahmed Khatab — أحمد خطاب</h2>" + "".join(rows)
+nos = ("<noscript><section class=\"wrap\"><h2>Work by Ahmed Khatab — <span lang=\"ar\">أحمد خطاب</span></h2>" + "".join(rows)
        + f"<h3>Clients</h3><p>{clients}</p></section></noscript>")
 
 h = (ROOT / "index.html").read_text()
@@ -97,5 +97,6 @@ for tag, body in (("VIDEOS", ld), ("INDEX", nos)):
         h = re.sub(re.escape(a) + r".*?" + re.escape(b), lambda m: block, h, flags=re.S)
     else:
         h = h.replace("</head>", block + "\n</head>", 1) if tag == "VIDEOS" else h.replace("</body>", block + "\n</body>", 1)
+h = re.sub(r'"dateModified": "[0-9-]+"', f'"dateModified": "{today}"', h, count=1)
 (ROOT / "index.html").write_text(h)
 print(f"sitemap: {len(seen)} images, {len(vids)} videos · json-ld {len(graph)} videos")
