@@ -143,6 +143,55 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return
   io.unobserve(e.target)}),{threshold:.12});
 document.querySelectorAll('.rv,.tile:not([hidden])').forEach(el=>io.observe(el));
 
+/* PORTRAIT SIGNATURE MOTION: gold scan reveal, light sweep, depth tilt (pointer / scroll / phone tilt), badge ring */
+const pr=$('.about .portrait');
+if(pr&&!reduce)try{
+  const ph=pr.querySelector('.ph'),img=ph.querySelector('img'),badge=ph.querySelector('.badge'),cap=pr.querySelector('.cap');
+  pr.classList.add('sig-ready');
+  ph.insertAdjacentHTML('beforeend','<span class="glare" aria-hidden="true"></span><span class="sweep" aria-hidden="true"></span><span class="curtain" aria-hidden="true"></span>');
+  badge.insertAdjacentHTML('beforeend','<svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" pathLength="1"/></svg><span class="orbit" aria-hidden="true"></span>');
+  const glare=ph.querySelector('.glare');
+  let n=0;const parts=[...cap.children];
+  parts.forEach(sp=>{const t=sp.textContent;sp.textContent='';[...t].forEach(c=>{const s=document.createElement('span');s.className='ch';s.setAttribute('aria-hidden','true');s.style.setProperty('--i',n++);s.textContent=c;sp.appendChild(s)});
+    const sr=document.createElement('span');sr.textContent=t;sr.style.cssText='position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap';sp.appendChild(sr)});
+  if(parts[1]){const ln=document.createElement('span');ln.className='ln';ln.setAttribute('aria-hidden','true');cap.insertBefore(ln,parts[1])}
+  /* start once the card is in view and the photo is ready */
+  const ready=()=>img.complete&&img.naturalWidth?Promise.resolve():new Promise(r=>{img.addEventListener('load',r,{once:true});img.addEventListener('error',r,{once:true});setTimeout(r,2500)});
+  new IntersectionObserver((es,o)=>{if(!es[0].isIntersecting)return;o.disconnect();img.loading='eager';
+    const loaded=()=>new Promise(r=>{const it=document.getElementById('intro'),c=()=>!it||it.classList.contains('gone')?r():setTimeout(c,120);c()});
+    ready().then(()=>img.decode?img.decode().catch(()=>{}):0).then(loaded).then(()=>requestAnimationFrame(()=>pr.classList.add('sig')))},{threshold:.25}).observe(ph);
+  /* depth: tx,ty are targets in -1..1, cx,cy follow them smoothly */
+  const fine=matchMedia('(pointer:fine)').matches,cl=(v,a)=>Math.max(-a,Math.min(a,v));
+  let tx=0,ty=0,cx=0,cy=0,gx=0,gy=0,g0=null,b0=null,vis=false,raf=0;
+  const loop=()=>{raf=0;let X=tx,Y=ty;
+    if(!fine){const r=pr.getBoundingClientRect(),h=r.width*1.25;X=gx;Y=cl((r.top+h/2-innerHeight/2)/(innerHeight/2+h/2),1)*.8+gy}
+    cx+=(X-cx)*.09;cy+=(Y-cy)*.09;
+    ph.style.transform=`perspective(1100px) rotateX(${(-cy*5).toFixed(2)}deg) rotateY(${(cx*6).toFixed(2)}deg)`;
+    img.style.translate=`${(-cx*9).toFixed(1)}px ${(-cy*11).toFixed(1)}px`;
+    badge.style.translate=`${(cx*5).toFixed(1)}px ${(cy*5).toFixed(1)}px`;
+    glare.style.transform=`translate3d(${(cx*28).toFixed(1)}%,${(cy*28).toFixed(1)}%,0)`;
+    glare.style.opacity=Math.min(1,Math.hypot(cx,cy)*1.5).toFixed(3);
+    if(vis&&(Math.abs(X-cx)>.002||Math.abs(Y-cy)>.002))raf=requestAnimationFrame(loop)};
+  const kick=()=>{if(vis&&!raf)raf=requestAnimationFrame(loop)};
+  new IntersectionObserver(es=>{vis=es[0].isIntersecting;ph.classList.toggle('off',!vis);if(vis)kick();else g0=null}).observe(ph);
+  if(fine){
+    ph.addEventListener('pointermove',e=>{const r=pr.getBoundingClientRect();tx=cl((e.clientX-r.left)/r.width*2-1,1);ty=cl((e.clientY-r.top)/(r.width*1.25)*2-1,1);kick()});
+    ph.addEventListener('pointerleave',()=>{tx=ty=0;kick()});
+  }else{
+    addEventListener('scroll',kick,{passive:true});
+    /* phone tilt where the browser gives it without a permission prompt (Android); iPhone uses scroll only */
+    if('DeviceOrientationEvent' in window&&typeof DeviceOrientationEvent.requestPermission!=='function'){
+      /* map the phone's tilt to the screen's left/right and up/down, also in landscape */
+      const ang=()=>((screen.orientation&&screen.orientation.angle)||window.orientation||0);
+      addEventListener('orientationchange',()=>{g0=null;gx=gy=0;kick()});
+      addEventListener('deviceorientation',e=>{if(e.gamma==null||e.beta==null||!vis)return;const a=ang();
+        const x=a==90?e.beta:(a==-90||a==270)?-e.beta:e.gamma,y=a==90?-e.gamma:(a==-90||a==270)?e.gamma:e.beta;
+        if(g0==null){g0=x;b0=y}
+        g0+=(x-g0)*.015;b0+=(y-b0)*.015;gx=cl((x-g0)/18,1);gy=cl((y-b0)/18,1)*.6;kick()},{passive:true});
+    }
+  }
+}catch(e){pr.classList.remove('sig-ready')}
+
 /* NAV */
 const nav=$('#nav');const onS=()=>nav.classList.toggle('solid',scrollY>30);onS();
 let tick=0;addEventListener('scroll',()=>{if(tick)return;tick=requestAnimationFrame(()=>{tick=0;onT();onS()})},{passive:true});
