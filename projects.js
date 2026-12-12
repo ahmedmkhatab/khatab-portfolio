@@ -1072,7 +1072,17 @@ window.PROJECTS = {
    "title": "Where the Sword Rests",
    "client": "ITI",
    "year": 2023,
-   "type": "Environment · colour & value study"
+   "type": "Environment · colour & value study",
+   "views": [
+    {
+     "drive": "1HoriosUg-cx1NrWqMQeaCm5oMXHbgaZF",
+     "label": "Colour"
+    },
+    {
+     "drive": "1vdHaM0ZA0egV9qDnaUjsvm8Xon6-TPP3",
+     "label": "Greyscale"
+    }
+   ]
   },
   {
    "section": "illustration",
@@ -1099,7 +1109,17 @@ window.PROJECTS = {
    "title": "The Slowest Blade in the Jungle",
    "client": "Personal",
    "year": 2023,
-   "type": "Illustration · colour & value study"
+   "type": "Illustration · colour & value study",
+   "views": [
+    {
+     "drive": "1FEWQEGo5WWIlzbXRufjXpXA2qwDTuOLC",
+     "label": "Colour"
+    },
+    {
+     "drive": "19qrke3djYr0IsU9IpoECjknmMMWZ5suD",
+     "label": "Greyscale"
+    }
+   ]
   },
   {
    "section": "illustration",
