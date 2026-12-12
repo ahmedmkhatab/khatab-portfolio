@@ -1039,15 +1039,6 @@ window.PROJECTS = {
   {
    "section": "illustration",
    "kind": "image",
-   "drive": "1m8YpS4XFMSBTRN_ThtMDsN__hpPV0Z1O",
-   "title": "Character Line-up",
-   "client": "ITI",
-   "year": 2023,
-   "type": "Characters"
-  },
-  {
-   "section": "illustration",
-   "kind": "image",
    "drive": "1cr54jjraWo4y1Qz2Kh-lagWYjrMWuftP",
    "title": "Character 01",
    "client": "ITI",
