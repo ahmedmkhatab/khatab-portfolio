@@ -389,15 +389,6 @@ window.PROJECTS = {
   {
    "section": "animation",
    "kind": "video",
-   "drive": "1aGchsZm7sXBFdxEIynyEt3FZ73w4QEdy",
-   "title": "Mary Anning — Animatic",
-   "client": "ITI",
-   "year": 2025,
-   "type": "Animatic"
-  },
-  {
-   "section": "animation",
-   "kind": "video",
    "drive": "1_xOtSHuC9xVavjYccRzKiJuoSVVmSxCt",
    "title": "Akady — Reel 2",
    "client": "Akady",
