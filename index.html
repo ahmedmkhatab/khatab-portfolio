@@ -116,7 +116,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon.png" />
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
-<link rel="preload" as="image" href="assets/khatab-icon-light.webp" />
+<link rel="preload" as="image" href="assets/khatab-icon-light.webp" fetchpriority="high" />
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/Anton-latin-02.woff2" crossorigin />
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/Inter-latin-12.woff2" crossorigin />
 <style>
@@ -148,24 +148,27 @@ button{font:inherit;color:inherit}
 .logo-img{object-fit:contain}
 
 /* ---------- INTRO: logo ink-reveal + curtain split ---------- */
-.intro{position:fixed;inset:0;z-index:100;pointer-events:none}
-.intro .half{position:absolute;left:0;right:0;height:50.5%;background:#0b0b0c;transition:transform 1s var(--ease)}
+.intro{position:fixed;inset:0;z-index:100;pointer-events:none;contain:layout paint style;animation:introSafe 0s 12s forwards}
+@keyframes introSafe{to{visibility:hidden}}
+.intro .half{position:absolute;left:0;right:0;height:50.5%;background:#0b0b0c;transform:translate3d(0,0,0);will-change:transform;backface-visibility:hidden;transition:transform 1s var(--ease)}
 .intro .half.t{top:0}.intro .half.b{bottom:0}
 .intro .mark{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .45s ease}
-.intro .lg{position:relative;width:min(34vmin,220px);aspect-ratio:1;clip-path:inset(0 100% 0 0);animation:ink 1.1s var(--ease) .15s forwards}
-.intro .lg img{width:100%;height:100%}
-.intro .lg::after{content:"";position:absolute;top:8%;bottom:8%;width:2px;left:0;background:var(--gold);box-shadow:0 0 18px var(--gold);will-change:transform,opacity;animation:scan 1.1s var(--ease) .15s forwards}
+/* left-to-right ink reveal made of two opposite moves (box slides in, logo slides back) so it runs on the GPU; the gold scan line rides the reveal edge */
+.intro .lg{position:relative;width:min(34vmin,220px);aspect-ratio:1}
+.intro .wipe{position:absolute;inset:0;overflow:hidden;transform:translate3d(-100%,0,0);will-change:transform;animation:ink 1.1s var(--ease) .15s forwards}
+.intro .wipe img{width:100%;height:100%;transform:translate3d(100%,0,0);will-change:transform;animation:ink 1.1s var(--ease) .15s forwards}
+.intro .wipe::after{content:"";position:absolute;top:8%;bottom:8%;width:2px;left:100%;background:var(--gold);box-shadow:0 0 18px var(--gold);will-change:opacity;animation:scan 1.1s var(--ease) .15s forwards}
 .intro .nm{font:500 .8rem var(--mono);letter-spacing:.5em;text-transform:uppercase;color:var(--soft);opacity:0;transform:translateY(8px);animation:up .7s var(--ease) .75s forwards}
 .intro .nm b{color:var(--gold);font-weight:500}
-.intro .bar{position:absolute;left:0;top:50%;width:100%;height:1px;background:var(--gold);transform:scaleX(0);opacity:0}
-@keyframes ink{to{clip-path:inset(0 0 0 0)}}
-@keyframes scan{0%{transform:translateX(0);opacity:1}90%{opacity:1}100%{transform:translateX(min(34vmin,220px));opacity:0}}
+.intro .bar{position:absolute;left:0;top:50%;width:100%;height:1px;background:var(--gold);transform:scaleX(0);opacity:0;will-change:transform,opacity}
+@keyframes ink{to{transform:translate3d(0,0,0)}}
+@keyframes scan{0%,90%{opacity:1}100%{opacity:0}}
 @keyframes up{to{opacity:1;transform:none}}
 .intro.open .mark{opacity:0}
 .intro.open .bar{animation:line .5s var(--ease) forwards}
 @keyframes line{0%{opacity:1;transform:scaleX(0)}100%{opacity:0;transform:scaleX(1)}}
-.intro.open .half.t{transform:translateY(-101%);transition-delay:.25s}
-.intro.open .half.b{transform:translateY(101%);transition-delay:.25s}
+.intro.open .half.t{transform:translate3d(0,-101%,0);transition-delay:.25s}
+.intro.open .half.b{transform:translate3d(0,101%,0);transition-delay:.25s}
 .intro.gone{display:none}
 
 /* ---------- NAV ---------- */
@@ -844,7 +847,7 @@ footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;paddin
 
 <div class="intro" id="intro" aria-hidden="true">
   <div class="half t"></div><div class="half b"></div><div class="bar"></div>
-  <div class="mark"><div class="lg"><img class="logo-img" src="assets/khatab-icon-light.webp" alt="" /></div></div>
+  <div class="mark"><div class="lg"><div class="wipe"><img class="logo-img" src="assets/khatab-icon-light.webp" alt="" fetchpriority="high" decoding="sync" /></div></div></div>
 </div>
 
 <header class="nav" id="nav">
@@ -995,7 +998,7 @@ footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;paddin
 </div>
 
 <script src="projects.js" defer></script>
-<script src="assets/app.js?v=5346f75b" defer></script>
+<script src="assets/app.js?v=e8a50296" defer></script>
 <!--SEO:INDEX-->
 <noscript><section class="wrap"><h2>Work by Ahmed Khatab — أحمد خطاب</h2><h3>Films &amp; Commercials</h3><ul><li>Cure Bank For Kids — Launch Film — بنك شفاء الأطفال · Cure Bank For Kids · AI launch film · 2:40</li><li>15 Years of Egyptian Cure Bank — Egyptian Cure Bank · Anniversary film</li><li>10 Years of Together For Better Life — معًا لحياة أفضل · TFBL · Anniversary motion film · 4:34</li><li>El Leila El Kebira — Al-Mawlid Al-Nabawi — Target Digital Solutions · AI film · AI video generation &amp; type animation</li><li>One Sadaqa, Many Doors — صدقة واحدة — معًا لحياة أفضل · TFBL · AI cause film · 1:12</li><li>Toyota × AMTC — Ramadan — Toyota · AMTC · Motion commercial</li><li>SIPES — Eid Mubarak — SIPES · Motion film</li><li>Al-Mouled Al-Nabawy — Target · AI film</li><li>Egyptian Cure Bank — Film 2 — Egyptian Cure Bank · Cause film</li><li>Egyptian Cure Bank — Film 3 — Egyptian Cure Bank · Cause film</li><li>Together For Better Life — Film 2 — Together For Better Life · Cause film</li><li>Together For Better Life — Film 1 — Together For Better Life · Cause film</li><li>Al-Baqiyat Al-Salihat — Film 2 — Al-Baqiyat Al-Salihat · Cause film</li><li>Al-Baqiyat Al-Salihat — Film 1 — Al-Baqiyat Al-Salihat · Cause film</li><li>SIPES Retail Activation — SIPES · Activation film</li><li>SIPES — Brand Film — SIPES · Commercial</li><li>SIPES — Winner Announcement — SIPES · Campaign video</li><li>SAG — MG Service — SAG · Commercial</li><li>Egyptian Cure Bank — Video 1 — Egyptian Cure Bank · Motion video</li><li>Egyptian Cure Bank — Video 3 — Egyptian Cure Bank · Motion video</li><li>Markaship — Reel — Markaship · Reel</li><li>Markaship — Step by Step — Markaship · Explainer</li><li>Arabiata Kuwait — Reel — Arabiata Kuwait · Food reel</li><li>Qaid — Film 2 — Qaid · Commercial</li><li>Abo El Seed — Reel — Abo El Seed · Reel</li><li>Aldora — Video 4 — Aldora · Motion video</li><li>Mangia Una — Food film</li><li>FTTH — Telecom · Explainer</li><li>Palestine Cola — Reel — Palestine Cola · Product reel</li><li>POA Showreel — POA · Showreel</li></ul><h3>2D Animation &amp; Storytelling</h3><ul><li>Mary Anning — ماري أنينج — ITI · 2D animation</li><li>The Missing Piece — القطعة الناقصة — بنك شفاء الأطفال · Cure Bank For Kids · 2D animated film</li><li>Another Calculation — حسبة تانية — بنك شفاء الأطفال · Cure Bank For Kids · Motion explainer · mascot</li><li>Wed Edris — Powder &amp; Pukka — Wed Edris Perfume · Collage animation · perfume</li><li>General Directorate of Prisons — Safety — General Directorate of Prisons · KSA · Motion infographic · 1:51</li><li>Akady — Reel 2 — Akady · Reel</li><li>Mary Anning — Case Study — ITI · Case study · Behance</li></ul><h3>Logo Motion</h3><ul><li>Meras Developments — Meras Developments · Logo motion</li><li>Rewired to Grow — Rewired to Grow · Logo motion</li><li>Future Commercial Center — FCC · Logo motion</li><li>Areej Furniture — Areej Furniture · Logo motion</li><li>EGY Silver — EGY Silver · Logo motion</li><li>Egyptian Cure Bank — Egyptian Cure Bank · Logo motion</li><li>SIPES — SIPES · Outro</li><li>Markaship — Markaship · Outro</li><li>Cairo Gourmet — Cairo Gourmet · Logo motion</li><li>Fitova — Fitova · Logo motion</li><li>Aubusson Design — Aubusson Design · Outro</li><li>Happy Home Academy — Happy Home Academy · Logo motion</li><li>Target Zone — Target Zone · Logo motion</li></ul><h3>Branding, Packaging &amp; Print</h3><ul><li>Maqam Al Oud — Award-winning Branding — Maqam Al Oud · Target · Branding &amp; packaging</li><li>Markaship — Branding Motion — Markaship · Target · Branding motion</li><li>Bella — Bella · Branding</li><li>7areef — 7areef · Logo &amp; branding</li><li>Base — Base · Logo &amp; branding</li><li>Wed Edris — Aura — Wed Edris Perfume · Packaging</li><li>Wed Edris — Coral — Wed Edris Perfume · Packaging</li><li>Baroon — Baroon · Packaging</li><li>Baroon — Menu — Baroon · Menu</li><li>Sokoon — Sokoon · Company profile</li><li>Sokoon Al-Hamra 119 — Sokoon · Brochure</li><li>Lem Contracting — Lem · Company profile</li><li>Elaf — Elaf · Company profile</li><li>El Yusser — El Yusser · Company profile</li><li>Aldora — Aldora · Brochure</li><li>Saudi Sports Academies Forum — Saudi Sports Academies Forum · Event identity</li><li>4Sure Events — 4Sure · Presentation</li><li>AW Cooling — AW Cooling · Presentation</li><li>Roll-up — Print · Print</li><li>GODWIT — ITI Graduation — ITI · 2D design · Behance</li><li>Otaku Magazine — Personal · Editorial · Behance</li><li>Grand Egyptian Museum — Concept · Rebranding · Behance</li><li>Nova Medical — Nova Medical · Web design · Behance</li></ul><h3>Social &amp; Key Visuals</h3><ul><li>Wed Edris — Aura — Wed Edris Perfume · Social motion ad</li><li>SAG — Royal Club — SAG · Salama Automotive · Social motion ad</li><li>Go Green — Go Electric — Go Green · Social motion ad</li><li>Aldora — The Salon — Aldora · Social motion ad</li><li>Arabiata — Om Ali — Arabiata Kuwait · Social motion ad</li><li>SIPES — Painters Map — SIPES · Social motion</li><li>Wed Edris — Gift Box — Wed Edris Perfume · Social motion ad</li><li>SAG — Every 10,000 km — SAG · Salama Automotive · Social motion ad</li><li>Aldora — Lazy Boy — Aldora · Social motion ad</li><li>Wed Edris — Saudi National Day — Wed Edris Perfume · Social motion ad</li><li>SAG — Biggest Service Center — SAG · Salama Automotive · Social motion ad</li><li>Wed Edris — Enchanting Blend — Wed Edris Perfume · Social motion ad</li><li>Happy New Year — Key visual · Key visual</li><li>Aldora — Aldora · Social</li><li>SAG — 01 — SAG · Social</li><li>SAG — 02 — SAG · Social</li><li>SAG — 03 — SAG · Social</li><li>Target — 6 October — Target · Occasion</li><li>Brown Sofa Chair — Furniture · Product</li><li>Eid — 01 — Occasion · Occasion</li><li>Eid — 02 — Occasion · Occasion</li><li>Aldora — Visual One — Aldora · Key visual</li><li>Visual Two — Aldora · Key visual</li><li>Visual Three — Aldora · Key visual</li><li>Visual Four — Aldora · Key visual</li><li>Sham El Nessim — Occasion · Occasion</li><li>10% Offer — Campaign · Campaign</li><li>Ramadan — Occasion · Occasion</li><li>Wed Edris — Wed Edris · Social visuals · Behance</li><li>IRTH Competition — IRTH · Social visuals · Behance</li></ul><h3>Illustration &amp; Characters</h3><ul><li>Character 01 — ITI · Characters</li><li>Character 02 — ITI · Characters</li><li>Style Frame — CT — ITI · Style frame</li><li>Style Frame — ITI · Style frame</li><li>Where the Sword Rests — ITI · Environment · colour &amp; value study</li><li>Environment Thumbnails — ITI · Environment</li><li>Storyboard — ITI · Storyboard</li><li>The Slowest Blade in the Jungle — Personal · Illustration · colour &amp; value study</li><li>Illustration 12 — Personal · Illustration</li></ul><h3>Clients</h3><p>Egyptian Cure Bank, Al-Baqiyat Al-Salihat, Cure Bank For Kids, SIPES · SI-TECH, Cooperation Petroleum, Maersk, Target Digital Solutions, Toyota, AMTC, Go Green — Go Electric, Alienz — EV Hub, General Directorate of Prisons — KSA, Saudi Sport Show, TPS Zambia, Maqam Al Oud, Together For Better Life, Forsa Hayah Foundation, IRTH Award, Egyptian Society for Industrial Development, Markaship, ISL Catering, SAG — Salama Automotive Group, EGY Silver, Meras Developments, Elaf Developments, Arabiata Kuwait, Zabehaty · Oasis Livestock, Bardalis Resto Cafe, Just Koshari, Açaí Vibes, Samy Salem, Akady, T Break, Future Commercial Center, RPC Contracting, Three Corners Contracting, Prime L&amp;D, Target Zone, Happy Home Academy, Cairo Gourmet, Mood — Where Rome Meets the Nile, Rewired to Grow, Areej Furniture, Shiny Smile Dental Clinic, Padel Zero, Up Towels, OneCon, PAT, Shrubs — Creative Woodenwork, Aubusson Design, Fitova, Palestine Drinks, SAGmatics, Mohamed Abdel Maaboud, Lem Contracting, Scale, Base, Baroon, 24 Clinic, 4Sure Events, Aldora, Qaid, Abo El Seed, Valore, Bella, 7areef, Aura, Coral, Wed Edris Perfume, POA — Piece of Art</p></section></noscript>
 <!--/SEO:INDEX-->

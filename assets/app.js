@@ -205,7 +205,10 @@ $('#yr').textContent=new Date().getFullYear();
 
 /* INTRO */
 const intro=$('#intro');
-const finish=()=>{document.body.classList.add('loaded');intro.classList.add('open');setTimeout(()=>intro.classList.add('gone'),1400)};
+/* open on a fresh frame, restyle the page one frame later so the split starts clean; hide the intro when the halves finish */
+const finish=()=>requestAnimationFrame(()=>{intro.classList.add('open');requestAnimationFrame(()=>document.body.classList.add('loaded'));
+  let done=0;const gone=()=>{if(done)return;done=1;intro.classList.add('gone')};
+  intro.querySelector('.half.t').addEventListener('transitionend',e=>{if(e.propertyName==='transform')gone()});setTimeout(gone,1600)});
 let seen=false;try{seen=!!sessionStorage.getItem('seen');sessionStorage.setItem('seen','1')}catch(e){}
 if(reduce)intro.classList.add('gone'),document.body.classList.add('loaded');
 else setTimeout(finish,seen?150:1650);
