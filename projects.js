@@ -1076,19 +1076,10 @@ window.PROJECTS = {
    "section": "illustration",
    "kind": "image",
    "drive": "1HoriosUg-cx1NrWqMQeaCm5oMXHbgaZF",
-   "title": "Environment — Color",
+   "title": "Where the Sword Rests",
    "client": "ITI",
    "year": 2023,
-   "type": "Environment"
-  },
-  {
-   "section": "illustration",
-   "kind": "image",
-   "drive": "1vdHaM0ZA0egV9qDnaUjsvm8Xon6-TPP3",
-   "title": "Environment — Greyscale",
-   "client": "ITI",
-   "year": 2023,
-   "type": "Environment"
+   "type": "Environment · colour & value study"
   },
   {
    "section": "illustration",
