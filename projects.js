@@ -1112,19 +1112,10 @@ window.PROJECTS = {
    "section": "illustration",
    "kind": "image",
    "drive": "1FEWQEGo5WWIlzbXRufjXpXA2qwDTuOLC",
-   "title": "Illustration 05",
+   "title": "Samurai Sloth",
    "client": "Personal",
    "year": 2023,
-   "type": "Illustration"
-  },
-  {
-   "section": "illustration",
-   "kind": "image",
-   "drive": "19qrke3djYr0IsU9IpoECjknmMMWZ5suD",
-   "title": "Illustration 06",
-   "client": "Personal",
-   "year": 2023,
-   "type": "Illustration"
+   "type": "Illustration · colour & value study"
   },
   {
    "section": "illustration",
