@@ -56,7 +56,7 @@ P.sections.forEach((s,si)=>{
     const a=document.createElement('a');a.className='tile'+(s.layout==='wide'&&i===0?' feat':'');a.href=safeUrl(openUrl(it));a.target='_blank';a.rel='noopener';
     if(i>=LIM[s.layout||'wide'])a.hidden=true;
     const pv=preview(it);
-    a.innerHTML=`<div class="th"><img src="${esc(cover(it))}" alt="${esc(it.title)}"${it.pos?` style="object-position:${esc(it.pos)}"`:''} loading="lazy" decoding="async" referrerpolicy="no-referrer">${pv&&hover?`<video muted loop playsinline preload="none" data-src="${esc(pv)}"></video>`:''}<span class="no">${pad(i+1)}</span><span class="kind">${it.kind==='video'?'▶':it.kind==='link'?'↗':'⤢'}</span></div>
+    a.innerHTML=`<div class="th"><img src="${esc(cover(it))}" alt="${esc(it.title)}"${it.pos?` style="object-position:${esc(it.pos)}"`:''} loading="lazy" decoding="async" referrerpolicy="no-referrer">${pv&&hover?`<video muted loop playsinline preload="none" data-src="${esc(pv)}"></video>`:''}<span class="no">${pad(i+1)}</span>${it.badge?`<span class="badge">★ ${esc(it.badge)}</span>`:''}<span class="kind">${it.kind==='video'?'▶':it.kind==='link'?'↗':'⤢'}</span></div>
       <div class="meta"><h4>${esc(it.title)}</h4><p>${[it.client,it.type,it.year].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('')}</p></div>`;
     if(it.kind!=='link')a.addEventListener('click',e=>{e.preventDefault();openLB(idx)});
     if(pv&&hover){const v=a.querySelector('video');
@@ -89,7 +89,7 @@ function openLB(i){
   lbm.innerHTML=it.file?`<video src="${esc(it.file)}" poster="${esc(cover(it))}" preload="auto" controls autoplay playsinline controlslist="nodownload" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000"></video>`:it.kind==='image'?`<img src="https://drive.google.com/thumbnail?id=${it.drive}&sz=w2000" alt="${it.title}" referrerpolicy="no-referrer">`
     :`<iframe src="https://drive.google.com/file/d/${it.drive}/preview" allow="autoplay; fullscreen" allowfullscreen title="${it.title}"></iframe>`;
   {const im=lbm.querySelector('img');if(im)im.addEventListener('error',()=>{im.src=cover(it)},{once:true})}
-  $('#lbt').textContent=it.title;$('#lbmeta').textContent=[it.client,it.type,it.year].filter(Boolean).join(' · ');$('#lbo').href=safeUrl(openUrl(it));$('#lbo').style.display=it.file?'none':'';
+  $('#lbt').textContent=it.title;$('#lbmeta').textContent=[it.client,it.type,it.year].filter(Boolean).join(' · ');$('#lbo').href=safeUrl(openUrl(it));$('#lbo').style.display=(it.file&&!it.url)?'none':'';$('#lbo').textContent=it.url&&/behance/.test(it.url)?'Case study on Behance ↗':'Open original ↗';
   lb.classList.add('open');document.body.style.overflow='hidden';
 }
 const step=d=>{let j=cur;do{j=(j+d+flat.length)%flat.length}while(flat[j].kind==='link'&&j!==cur);openLB(j)};

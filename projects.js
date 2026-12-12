@@ -88,6 +88,18 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
+   "drive": "1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5",
+   "url": "https://www.behance.net/gallery/254853511/Al-Mouled-Al-Nabawy-(AI-Project)",
+   "cover": "assets/covers/al-mouled-behance.webp",
+   "title": "El Leila El Kebira — Al-Mawlid Al-Nabawi",
+   "client": "Target Digital Solutions",
+   "year": 2026,
+   "type": "AI film · AI video generation & type animation",
+   "badge": "Award-winning"
+  },
+  {
+   "section": "films",
+   "kind": "video",
    "file": "assets/videos/tfbl-sadaqa-doors.mp4",
    "preview": "assets/previews/tfbl-sadaqa-doors.mp4",
    "cover": "assets/covers/tfbl-sadaqa-doors.webp",
@@ -322,16 +334,6 @@ window.PROJECTS = {
    "client": "POA",
    "year": 2024,
    "type": "Showreel"
-  },
-  {
-   "section": "films",
-   "kind": "link",
-   "title": "Al-Mouled Al-Nabawy — Case Study",
-   "client": "Target",
-   "year": 2025,
-   "type": "Case study · Behance",
-   "url": "https://www.behance.net/gallery/254853511/Al-Mouled-Al-Nabawy-(AI-Project)",
-   "cover": "assets/covers/1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5.webp"
   },
   {
    "section": "animation",
