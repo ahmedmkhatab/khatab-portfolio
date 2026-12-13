@@ -16,6 +16,8 @@
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-eid.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-the-painters.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/zabehaty-rutab-season.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/samy-salem-sweet-story.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/samy-salem-basbosa.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1XsBFF00qW43cvGJ9c4iSGC8aSKrz9QcK.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1KVTijNcoLZk-cO7To7wFBEBO0TsY_Ga1.webp</image:loc></image:image>
@@ -64,6 +66,7 @@
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sevecen-logo.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/ashtar-logo.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/eighty-four-logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/samy-salem-mawlid.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/maqam-branding.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/markaship-branding.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/rewired-branding-motion.webp</image:loc></image:image>
@@ -184,6 +187,19 @@
       <video:description>Zabehaty — Rutab Season · موسم الرطب يجمعنا — AI commercial · Zabehaty · Oasis Livestock. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
       <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/zabehaty-rutab-season.mp4</video:content_loc>
       <video:duration>59</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/samy-salem-sweet-story.webp</video:thumbnail_loc>
+      <video:title>Samy Salem — A Sweet Story from Port Said · حكاية حلوة من بورسعيد — Ahmed Khatab</video:title>
+      <video:description>Samy Salem — A Sweet Story from Port Said · حكاية حلوة من بورسعيد — AI brand film · Samy Salem. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/samy-salem-sweet-story.mp4</video:content_loc>
+      <video:duration>117</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/samy-salem-basbosa.webp</video:thumbnail_loc>
+      <video:title>Samy Salem — The Basbosa Story · أحلى بسبوسة — Ahmed Khatab</video:title>
+      <video:description>Samy Salem — The Basbosa Story · أحلى بسبوسة — AI origin-story film · Samy Salem. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/samy-salem-basbosa.mp4</video:content_loc>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/zabehaty-eid-al-adha.webp</video:thumbnail_loc>

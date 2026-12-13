@@ -157,6 +157,26 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
+   "file": "assets/videos/samy-salem-sweet-story.mp4",
+   "preview": "assets/previews/samy-salem-sweet-story.mp4",
+   "cover": "assets/covers/samy-salem-sweet-story.webp",
+   "title": "Samy Salem — A Sweet Story from Port Said · حكاية حلوة من بورسعيد",
+   "client": "Samy Salem",
+   "type": "AI brand film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/samy-salem-basbosa.mp4",
+   "preview": "assets/previews/samy-salem-basbosa.mp4",
+   "cover": "assets/covers/samy-salem-basbosa.webp",
+   "title": "Samy Salem — The Basbosa Story · أحلى بسبوسة",
+   "client": "Samy Salem",
+   "type": "AI origin-story film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
    "drive": "1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5",
    "title": "Al-Mouled Al-Nabawy",
    "client": "Target",
@@ -648,6 +668,169 @@ window.PROJECTS = {
    "title": "Eighty Four Kitchen",
    "client": "Eighty Four Kitchen",
    "type": "Logo motion"
+  },
+  {
+   "section": "brand",
+   "kind": "image",
+   "cover": "assets/covers/samy-salem-mawlid.webp",
+   "title": "Samy Salem — The Original Mawlid Sweets · أصل حلاوة المولد",
+   "client": "Samy Salem",
+   "year": 2026,
+   "type": "Mawlid campaign · packaging, stickers, social & AI photoshoot",
+   "gallery": [
+    {
+     "group": "Key visual & social",
+     "src": "assets/work/samy-salem-mawlid/01.webp"
+    },
+    {
+     "group": "Key visual & social",
+     "src": "assets/work/samy-salem-mawlid/02.webp"
+    },
+    {
+     "group": "Key visual & social",
+     "src": "assets/work/samy-salem-mawlid/03.webp"
+    },
+    {
+     "group": "Key visual & social",
+     "src": "assets/work/samy-salem-mawlid/04.webp"
+    },
+    {
+     "group": "Key visual & social",
+     "src": "assets/work/samy-salem-mawlid/05.webp"
+    },
+    {
+     "group": "Packaging",
+     "src": "assets/work/samy-salem-mawlid/06.webp"
+    },
+    {
+     "group": "Packaging",
+     "src": "assets/work/samy-salem-mawlid/07.webp"
+    },
+    {
+     "group": "Packaging",
+     "src": "assets/work/samy-salem-mawlid/08.webp"
+    },
+    {
+     "group": "Packaging",
+     "src": "assets/work/samy-salem-mawlid/09.webp"
+    },
+    {
+     "group": "Packaging",
+     "src": "assets/work/samy-salem-mawlid/10.webp"
+    },
+    {
+     "group": "Packaging",
+     "src": "assets/work/samy-salem-mawlid/11.webp"
+    },
+    {
+     "group": "Packaging",
+     "src": "assets/work/samy-salem-mawlid/12.webp"
+    },
+    {
+     "group": "Packaging",
+     "src": "assets/work/samy-salem-mawlid/13.webp"
+    },
+    {
+     "group": "Packaging",
+     "src": "assets/work/samy-salem-mawlid/14.webp"
+    },
+    {
+     "group": "Packaging",
+     "src": "assets/work/samy-salem-mawlid/15.webp"
+    },
+    {
+     "group": "Packaging",
+     "src": "assets/work/samy-salem-mawlid/16.webp"
+    },
+    {
+     "group": "Packaging",
+     "src": "assets/work/samy-salem-mawlid/17.webp"
+    },
+    {
+     "group": "Stickers",
+     "src": "assets/work/samy-salem-mawlid/18.webp"
+    },
+    {
+     "group": "Stickers",
+     "src": "assets/work/samy-salem-mawlid/19.webp"
+    },
+    {
+     "group": "Stickers",
+     "src": "assets/work/samy-salem-mawlid/20.webp"
+    },
+    {
+     "group": "AI photoshoot",
+     "src": "assets/work/samy-salem-mawlid/21.webp"
+    },
+    {
+     "group": "AI photoshoot",
+     "src": "assets/work/samy-salem-mawlid/22.webp"
+    },
+    {
+     "group": "AI photoshoot",
+     "src": "assets/work/samy-salem-mawlid/23.webp"
+    },
+    {
+     "group": "AI photoshoot",
+     "src": "assets/work/samy-salem-mawlid/24.webp"
+    },
+    {
+     "group": "AI photoshoot",
+     "src": "assets/work/samy-salem-mawlid/25.webp"
+    },
+    {
+     "group": "AI photoshoot",
+     "src": "assets/work/samy-salem-mawlid/26.webp"
+    },
+    {
+     "group": "AI photoshoot",
+     "src": "assets/work/samy-salem-mawlid/27.webp"
+    },
+    {
+     "group": "AI photoshoot",
+     "src": "assets/work/samy-salem-mawlid/28.webp"
+    },
+    {
+     "group": "AI photoshoot",
+     "src": "assets/work/samy-salem-mawlid/29.webp"
+    },
+    {
+     "group": "AI photoshoot",
+     "src": "assets/work/samy-salem-mawlid/30.webp"
+    },
+    {
+     "group": "AI photoshoot",
+     "src": "assets/work/samy-salem-mawlid/31.webp"
+    },
+    {
+     "group": "AI photoshoot",
+     "src": "assets/work/samy-salem-mawlid/32.webp"
+    },
+    {
+     "group": "AI photoshoot",
+     "src": "assets/work/samy-salem-mawlid/33.webp"
+    },
+    {
+     "group": "AI photoshoot",
+     "src": "assets/work/samy-salem-mawlid/34.webp"
+    },
+    {
+     "group": "AI photoshoot",
+     "src": "assets/work/samy-salem-mawlid/35.webp"
+    },
+    {
+     "group": "AI photoshoot",
+     "src": "assets/work/samy-salem-mawlid/36.webp"
+    },
+    {
+     "group": "AI photoshoot",
+     "src": "assets/work/samy-salem-mawlid/37.webp"
+    },
+    {
+     "group": "AI photoshoot",
+     "src": "assets/work/samy-salem-mawlid/38.webp"
+    }
+   ]
   },
   {
    "section": "brand",
@@ -1975,6 +2158,9 @@ window.PROJECTS = {
   },
   {
    "name": "Abstract",
+   "ind": [
+    "Real estate"
+   ],
    "logo": "assets/logos/abstract.webp",
    "ar": 1.633
   },

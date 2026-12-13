@@ -69,7 +69,7 @@ P.sections.forEach((s,si)=>{
     if(i>=LIM[s.layout||'wide'])a.hidden=true;
     const pv=preview(it);
     const cv=cover(it),tb=thumb(cv),feat=s.layout==='wide'&&i===0;
-    a.innerHTML=`<div class="th"><img src="${esc(cv)}"${tb!==cv&&!feat?` srcset="${esc(tb)} 480w, ${esc(cv)} 1000w" sizes="${SIZES[s.layout||'wide']}"`:''} alt="${esc([it.title,it.type,it.client&&('for '+it.client)].filter(Boolean).join(' — ')+' — by Ahmed Khatab')}"${it.pos?` style="object-position:${esc(it.pos)}"`:''} loading="lazy" decoding="async" referrerpolicy="no-referrer">${it.episodes?`<span class="views">${it.episodes.length} ${esc(it.epsWord||'episodes')}</span>`:''}${it.views&&it.views[1]?`<img class="alt" src="assets/covers/${esc(it.views[1].drive)}.webp" alt="" loading="lazy" decoding="async"><span class="views">${it.views.map(v=>esc(v.label)).join(' · ')}</span>`:''}${pv&&hover?`<video muted loop playsinline preload="none" data-src="${esc(pv)}"></video>`:''}<span class="no">${pad(i+1)}</span>${it.badge?`<span class="badge">★ ${esc(it.badge)}</span>`:''}<span class="kind">${it.kind==='video'?'▶':it.kind==='link'?'↗':'⤢'}</span></div>
+    a.innerHTML=`<div class="th"><img src="${esc(cv)}"${tb!==cv&&!feat?` srcset="${esc(tb)} 480w, ${esc(cv)} 1000w" sizes="${SIZES[s.layout||'wide']}"`:''} alt="${esc([it.title,it.type,it.client&&('for '+it.client)].filter(Boolean).join(' — ')+' — by Ahmed Khatab')}"${it.pos?` style="object-position:${esc(it.pos)}"`:''} loading="lazy" decoding="async" referrerpolicy="no-referrer">${it.gallery?`<span class="views">${it.gallery.length} images</span>`:''}${it.episodes?`<span class="views">${it.episodes.length} ${esc(it.epsWord||'episodes')}</span>`:''}${it.views&&it.views[1]?`<img class="alt" src="assets/covers/${esc(it.views[1].drive)}.webp" alt="" loading="lazy" decoding="async"><span class="views">${it.views.map(v=>esc(v.label)).join(' · ')}</span>`:''}${pv&&hover?`<video muted loop playsinline preload="none" data-src="${esc(pv)}"></video>`:''}<span class="no">${pad(i+1)}</span>${it.badge?`<span class="badge">★ ${esc(it.badge)}</span>`:''}<span class="kind">${it.kind==='video'?'▶':it.kind==='link'?'↗':'⤢'}</span></div>
       <div class="meta"><h4>${esc(it.title)}</h4><p>${[it.client,it.type,it.year].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('')}</p></div>`;
     if(it.kind!=='link')a.addEventListener('click',e=>{e.preventDefault();openLB(idx)});
     if(pv&&hover){const v=a.querySelector('video');
@@ -125,10 +125,26 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&cur&&!$('#lb').clas
 
 /* LIGHTBOX */
 const lb=$('#lb'),lbm=$('#lbm');let cur=-1;
+let galIt=null,galK=0;
+function galShow(k){const g=galIt.gallery;galK=(k+g.length)%g.length;const x=g[galK];const im=lbm.querySelector('.gal-main');
+  im.src=x.src;im.alt=`${galIt.title} — ${x.group}`;lbm.querySelector('.gal-n').textContent=`${galK+1} / ${g.length}`;
+  lbm.querySelectorAll('.gal-tabs button').forEach(b=>b.classList.toggle('on',b.dataset.g===x.group));
+  lbm.querySelectorAll('.gal-strip button').forEach((b,j)=>{const on=j===galK;b.classList.toggle('on',on);if(on)b.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'})});
+  const nx=g[(galK+1)%g.length];if(nx){const p=new Image();p.src=nx.src}}
+function galOpen(it){galIt=it;const g=it.gallery,groups=[...new Set(g.map(x=>x.group))];
+  lbm.innerHTML=`<div class="gal-tabs">${groups.map(n=>`<button type="button" data-g="${esc(n)}">${esc(n)} <i>${g.filter(x=>x.group===n).length}</i></button>`).join('')}</div>
+  <div class="gal-stage"><img class="gal-main" alt="" decoding="async"><button type="button" class="gal-prev" aria-label="Previous image">‹</button><button type="button" class="gal-next" aria-label="Next image">›</button><span class="gal-n mono"></span></div>
+  <div class="gal-strip">${g.map((x,j)=>`<button type="button" data-k="${j}" aria-label="Image ${j+1}"><img src="${esc(x.src.replace(/\/([^/]+)$/,'/t/$1'))}" alt="" loading="lazy" decoding="async"></button>`).join('')}</div>`;
+  lbm.querySelector('.gal-prev').onclick=()=>galShow(galK-1);lbm.querySelector('.gal-next').onclick=()=>galShow(galK+1);
+  lbm.querySelector('.gal-tabs').onclick=e=>{const b=e.target.closest('button');if(b)galShow(g.findIndex(x=>x.group===b.dataset.g))};
+  lbm.querySelector('.gal-strip').onclick=e=>{const b=e.target.closest('button');if(b)galShow(+b.dataset.k)};
+  let sx=null;const st=lbm.querySelector('.gal-stage');st.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+  st.addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)galShow(galK+(dx<0?1:-1));sx=null});
+  galShow(0)}
 function openLB(i){
   const it=flat[i];if(!it)return;if(it.kind==='link'){window.open(it.url,'_blank');return}cur=i;lb.classList.remove('cert');
   lbm.className='lb-media'+(it.kind==='image'?' img':'');
-  lbm.innerHTML=it.embed?`<iframe src="${esc(it.embed)}" allow="autoplay; fullscreen" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;background:#000"></iframe>`:it.vimeo?`<iframe src="${esc(vimeoSrc(it))}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${esc(it.title)}"></iframe>`:it.file?`<video src="${esc(it.file)}" poster="${esc(cover(it))}" preload="auto" controls autoplay playsinline controlslist="nodownload" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000"></video>`:it.kind==='image'?`<img src="https://drive.google.com/thumbnail?id=${it.drive}&sz=w2000" alt="${it.title}" referrerpolicy="no-referrer">`
+  if(it.gallery&&it.gallery.length){lbm.className='lb-media gal';galOpen(it);}else lbm.innerHTML=it.embed?`<iframe src="${esc(it.embed)}" allow="autoplay; fullscreen" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;background:#000"></iframe>`:it.vimeo?`<iframe src="${esc(vimeoSrc(it))}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${esc(it.title)}"></iframe>`:it.file?`<video src="${esc(it.file)}" poster="${esc(cover(it))}" preload="auto" controls autoplay playsinline controlslist="nodownload" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000"></video>`:it.kind==='image'?`<img src="https://drive.google.com/thumbnail?id=${it.drive}&sz=w2000" alt="${it.title}" referrerpolicy="no-referrer">`
     :webkitBlocksDrive?`<a class="lb-ext" href="${esc(openUrl(it))}" target="_blank" rel="noopener"><img src="${esc(cover(it))}" alt="${esc(it.title)}"><span class="lb-play"><b>▶</b><span class="mono">Watch on Google Drive ↗</span></span></a>`
     :`<iframe src="https://drive.google.com/file/d/${it.drive}/preview" allow="autoplay; fullscreen" allowfullscreen title="${esc(it.title)}"></iframe>`;
   {const im=lbm.querySelector('img');if(im)im.addEventListener('error',()=>{im.src=cover(it)},{once:true})}
@@ -141,7 +157,7 @@ function openLB(i){
     bar.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=it.views[+b.dataset.k],im=lbm.querySelector('img');
       im.src=`https://drive.google.com/thumbnail?id=${v.drive}&sz=w2000`;im.onerror=()=>{im.onerror=null;im.src=`assets/covers/${v.drive}.webp`};
       bar.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b))});lbm.appendChild(bar)}
-  $('#lbt').textContent=it.title;$('#lbmeta').textContent=[it.client,it.type,it.year].filter(Boolean).join(' · ');$('#lbo').href=safeUrl(openUrl(it));$('#lbo').style.display=(it.file&&!it.url)?'none':'';$('#lbo').textContent=it.url&&/behance/.test(it.url)?'Case study on Behance ↗':'Open original ↗';
+  $('#lbt').textContent=it.title;$('#lbmeta').textContent=[it.client,it.type,it.year].filter(Boolean).join(' · ');$('#lbo').href=safeUrl(openUrl(it));$('#lbo').style.display=((it.file||it.gallery)&&!it.url)?'none':'';$('#lbo').textContent=it.url&&/behance/.test(it.url)?'Case study on Behance ↗':'Open original ↗';
   const sh=$('#lbs');if(sh){sh.style.display='';sh.textContent='Share ↗'}
   lb.classList.add('open');document.body.style.overflow='hidden';
 }
@@ -150,7 +166,7 @@ const step=d=>{if(cur<0)return;const ring=flat.map((it,i)=>i).filter(i=>flat[i].
 const closeLB=()=>{lb.classList.remove('open','cert');lbm.innerHTML='';document.body.style.overflow=''};
 $('#lbx').onclick=closeLB;$('#lbp').onclick=()=>step(-1);$('#lbn').onclick=()=>step(1);
 lb.addEventListener('click',e=>{if(e.target===lb)closeLB()});
-addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeLB();if(lb.classList.contains('cert'))return;if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeLB();if(lb.classList.contains('cert'))return;if(galIt&&lbm.classList.contains('gal')){if(e.key==='ArrowRight')galShow(galK+1);if(e.key==='ArrowLeft')galShow(galK-1);return}if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
 
 /* CERTIFICATES */
 document.querySelectorAll('a.cert').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();cur=-1;
