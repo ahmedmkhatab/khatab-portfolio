@@ -1016,6 +1016,73 @@ window.PROJECTS = {
   },
   {
    "section": "brand",
+   "kind": "image",
+   "cover": "assets/covers/samy-salem-new-year.webp",
+   "title": "Samy Salem — New Year Packaging · كل سنة أحلى بيكم",
+   "client": "Samy Salem",
+   "year": 2026,
+   "type": "Packaging, typography & key visual",
+   "gallery": [
+    {
+     "group": "Key visual & typography",
+     "src": "assets/work/samy-salem-new-year/01.webp"
+    },
+    {
+     "group": "Key visual & typography",
+     "src": "assets/work/samy-salem-new-year/02.webp"
+    },
+    {
+     "group": "Mockups",
+     "src": "assets/work/samy-salem-new-year/03.webp"
+    },
+    {
+     "group": "Mockups",
+     "src": "assets/work/samy-salem-new-year/04.webp"
+    },
+    {
+     "group": "Mockups",
+     "src": "assets/work/samy-salem-new-year/05.webp"
+    },
+    {
+     "group": "Mockups",
+     "src": "assets/work/samy-salem-new-year/06.webp"
+    },
+    {
+     "group": "Mockups",
+     "src": "assets/work/samy-salem-new-year/07.webp"
+    },
+    {
+     "group": "Mockups",
+     "src": "assets/work/samy-salem-new-year/08.webp"
+    },
+    {
+     "group": "Print files",
+     "src": "assets/work/samy-salem-new-year/09.webp"
+    },
+    {
+     "group": "Print files",
+     "src": "assets/work/samy-salem-new-year/10.webp"
+    },
+    {
+     "group": "Print files",
+     "src": "assets/work/samy-salem-new-year/11.webp"
+    },
+    {
+     "group": "Print files",
+     "src": "assets/work/samy-salem-new-year/12.webp"
+    },
+    {
+     "group": "Print files",
+     "src": "assets/work/samy-salem-new-year/13.webp"
+    },
+    {
+     "group": "Print files",
+     "src": "assets/work/samy-salem-new-year/14.webp"
+    }
+   ]
+  },
+  {
+   "section": "brand",
    "kind": "pdf",
    "drive": "1slgHTTnHLgk2k7gJkvNnO9EibgF7Thgo",
    "title": "Base",
@@ -1035,6 +1102,15 @@ window.PROJECTS = {
   },
   {
    "section": "brand",
+   "kind": "image",
+   "img": "assets/work/samy-salem-rollup/rollup.webp",
+   "cover": "assets/covers/samy-salem-rollup.webp",
+   "title": "Samy Salem — Event Roll-up · رول أب",
+   "client": "Samy Salem",
+   "type": "Print · roll-up banner"
+  },
+  {
+   "section": "brand",
    "kind": "pdf",
    "drive": "1FkLYcWzOP6BdGEktFmwaxIFDhzqtZr3F",
    "title": "Wed Edris — Coral Packaging",
@@ -1042,15 +1118,6 @@ window.PROJECTS = {
    "year": 2024,
    "type": "Packaging",
    "cover": "assets/covers/pack-coral.webp"
-  },
-  {
-   "section": "brand",
-   "kind": "image",
-   "img": "assets/work/samy-salem-rollup/rollup.webp",
-   "cover": "assets/covers/samy-salem-rollup.webp",
-   "title": "Samy Salem — Event Roll-up · رول أب",
-   "client": "Samy Salem",
-   "type": "Print · roll-up banner"
   },
   {
    "section": "brand",
