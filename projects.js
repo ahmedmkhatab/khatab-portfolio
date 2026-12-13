@@ -261,6 +261,39 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
+   "file": "assets/videos/tfbl-water-journey.mp4",
+   "preview": "assets/previews/tfbl-water-journey.mp4",
+   "cover": "assets/covers/tfbl-water-journey.webp",
+   "pos": "50% 40%",
+   "title": "Together For Better Life — Clean Water at Home",
+   "client": "Together For Better Life",
+   "type": "AI cause film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/tfbl-rebuilding-homes.mp4",
+   "preview": "assets/previews/tfbl-rebuilding-homes.mp4",
+   "cover": "assets/covers/tfbl-rebuilding-homes.webp",
+   "pos": "50% 45%",
+   "title": "Together For Better Life — Rebuilding Homes",
+   "client": "Together For Better Life",
+   "type": "AI cause film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "embed": "https://www.youtube-nocookie.com/embed/-x4BwF3DLEA?autoplay=1&rel=0",
+   "url": "https://www.youtube.com/watch?v=-x4BwF3DLEA",
+   "cover": "assets/covers/damascus-ohaybab-qalbi.webp",
+   "title": "Ohaybab Qalbi — أحيباب قلبي (feat. Sheikh Hassan Haffar)",
+   "client": "Damascus Records",
+   "year": 2026,
+   "type": "AI music video"
+  },
+  {
+   "section": "films",
+   "kind": "video",
    "file": "assets/videos/made-in-egypt-gate-platform.mp4",
    "preview": "assets/previews/made-in-egypt-gate-platform.mp4",
    "cover": "assets/covers/made-in-egypt-gate-platform.webp",
@@ -1951,6 +1984,12 @@ window.PROJECTS = {
    ],
    "logo": "assets/logos/irth.webp",
    "ar": 0.82
+  },
+  {
+   "name": "Damascus Records",
+   "logo": "assets/logos/damascus-records.webp",
+   "ar": 1.0,
+   "scale": 1.3
   },
   {
    "name": "Egyptian Society for Industrial Development",

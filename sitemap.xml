@@ -25,6 +25,9 @@
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/ecb-treatment-closer.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/tfbl-ramadan-ad.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/tfbl-omnia.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/tfbl-water-journey.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/tfbl-rebuilding-homes.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/damascus-ohaybab-qalbi.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/made-in-egypt-gate-platform.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/esid-industry.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/mainfold-location-tracking.webp</image:loc></image:image>
@@ -258,6 +261,20 @@
       <video:description>Together For Better Life — Omnia’s Story · حكاية أمنية — AI cause film · Together For Better Life. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
       <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/tfbl-omnia.mp4</video:content_loc>
       <video:duration>58</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/tfbl-water-journey.webp</video:thumbnail_loc>
+      <video:title>Together For Better Life — Clean Water at Home — Ahmed Khatab</video:title>
+      <video:description>Together For Better Life — Clean Water at Home — AI cause film · Together For Better Life. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/tfbl-water-journey.mp4</video:content_loc>
+      <video:duration>59</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/tfbl-rebuilding-homes.webp</video:thumbnail_loc>
+      <video:title>Together For Better Life — Rebuilding Homes — Ahmed Khatab</video:title>
+      <video:description>Together For Better Life — Rebuilding Homes — AI cause film · Together For Better Life. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/tfbl-rebuilding-homes.mp4</video:content_loc>
+      <video:duration>83</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/made-in-egypt-gate-platform.webp</video:thumbnail_loc>
