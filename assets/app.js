@@ -297,3 +297,10 @@ document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG')re
   if(im.srcset&&!im.dataset.fs){im.dataset.fs=1;im.removeAttribute('srcset');im.removeAttribute('sizes');return}
   if(/assets\/covers\/sm\//.test(im.getAttribute('src')||'')){im.src=im.getAttribute('src').replace('assets/covers/sm/','assets/covers/');return}
   if(im.closest('.tile')&&!im.dataset.fb){im.dataset.fb=1;im.src='assets/og.jpg'}},true);
+
+/* 3D logo at the end: follows the pointer a little (desktop, motion allowed) */
+(()=>{const w=document.getElementById('logo3d');if(!w||matchMedia('(prefers-reduced-motion: reduce)').matches||!matchMedia('(hover:hover)').matches)return;
+const img=w.querySelector('img');let raf=0;
+addEventListener('pointermove',e=>{const r=w.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{
+const x=(e.clientX-(r.left+r.width/2))/innerWidth,y=(e.clientY-(r.top+r.height/2))/innerHeight;
+img.style.setProperty('--ry',(x*28).toFixed(2)+'deg');img.style.setProperty('--rx',(-y*22).toFixed(2)+'deg')})},{passive:true})})();
