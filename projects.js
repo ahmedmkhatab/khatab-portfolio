@@ -966,15 +966,6 @@ window.PROJECTS = {
   },
   {
    "section": "brand",
-   "kind": "image",
-   "img": "assets/work/samy-salem-rollup/rollup.webp",
-   "cover": "assets/covers/samy-salem-rollup.webp",
-   "title": "Samy Salem — Event Roll-up · رول أب",
-   "client": "Samy Salem",
-   "type": "Print · roll-up banner"
-  },
-  {
-   "section": "brand",
    "kind": "video",
    "file": "assets/videos/maqam-branding.mp4",
    "preview": "assets/previews/maqam-branding.mp4",
@@ -1051,6 +1042,15 @@ window.PROJECTS = {
    "year": 2024,
    "type": "Packaging",
    "cover": "assets/covers/pack-coral.webp"
+  },
+  {
+   "section": "brand",
+   "kind": "image",
+   "img": "assets/work/samy-salem-rollup/rollup.webp",
+   "cover": "assets/covers/samy-salem-rollup.webp",
+   "title": "Samy Salem — Event Roll-up · رول أب",
+   "client": "Samy Salem",
+   "type": "Print · roll-up banner"
   },
   {
    "section": "brand",
