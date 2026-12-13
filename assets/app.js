@@ -254,6 +254,10 @@ dr.querySelectorAll('a').forEach(a=>a.onclick=()=>dr.classList.remove('open'));
 const sw=$('#swap'),words=['AI films','motion graphics','logo motion','2D animation','branding','packaging'];let wi=0;
 if(!reduce)setInterval(()=>{wi=(wi+1)%words.length;sw.style.opacity=0;setTimeout(()=>{sw.textContent=words[wi];sw.style.opacity=1},250)},2300);
 $('#yr').textContent=new Date().getFullYear();
+/* CONTACT FORM (preview: not connected to email yet) */
+const cf=$('#cform');if(cf)cf.addEventListener('submit',e=>{e.preventDefault();
+  const n=$('#cfNote');if(!cf.checkValidity()){n.textContent='Please add your name, a valid email and a message.';return}
+  n.textContent='Preview only — this form is not connected to email yet.'});
 
 /* INTRO */
 const intro=$('#intro');
