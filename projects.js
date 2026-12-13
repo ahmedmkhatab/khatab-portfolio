@@ -1928,12 +1928,12 @@ window.PROJECTS = {
    "ar": 2.887
   },
   {
-   "name": "Go Green — Go Electric",
+   "name": "Together For Better Life",
    "ind": [
-    "Automotive & EV"
+    "Healthcare & charity"
    ],
-   "logo": "assets/logos/go-green.webp",
-   "ar": 1.362
+   "logo": "assets/logos/tfbl.webp",
+   "ar": 1.335
   },
   {
    "name": "Alienz — EV Hub",
@@ -2004,12 +2004,12 @@ window.PROJECTS = {
    "ar": 0.455
   },
   {
-   "name": "Together For Better Life",
+   "name": "Go Green — Go Electric",
    "ind": [
-    "Healthcare & charity"
+    "Automotive & EV"
    ],
-   "logo": "assets/logos/tfbl.webp",
-   "ar": 1.335
+   "logo": "assets/logos/go-green.webp",
+   "ar": 1.362
   },
   {
    "name": "Forsa Hayah Foundation",
