@@ -10,6 +10,8 @@
    and assets/previews/<id>.mp4 (silent hover preview) for videos.
    Clients: add { "name": "...", "logo": "assets/logos/<file>.webp" } to "clients"
    (logo optional — a transparent PNG; make one with python3 scripts/logos.py <image> <name>).
+   Industry filter: an item goes in the first "industries" group whose "match" word is in its client or title;
+   set "ind": "<key>" on an item to choose its group yourself.
    Optional per item: "cover": "assets/covers/custom.webp", "latest": true (shown in the top bar as LATEST WORK)
    ===================================================================== */
 window.PROJECTS = {
@@ -50,6 +52,17 @@ window.PROJECTS = {
    "sub": "Characters, environments, style frames and storyboards.",
    "layout": "doc"
   }
+ ],
+ "industries": [
+  {"key": "health", "label": "Health & charity", "match": ["Cure Bank", "TFBL", "Together For Better Life", "Baqiyat", "Nova Medical"]},
+  {"key": "auto", "label": "Automotive", "match": ["Toyota", "SAG", "Go Green"]},
+  {"key": "build", "label": "Paint & building", "match": ["SIPES", "Lem", "AW Cooling", "Daikin"]},
+  {"key": "home", "label": "Real estate & home", "match": ["Meras", "FCC", "Future Commercial", "Areej", "Aubusson", "Aldora", "Sokoon", "Elaf", "El Yusser", "Sofa"]},
+  {"key": "food", "label": "Food & drinks", "match": ["Arabiata", "Abo El Seed", "Mangia", "Palestine Cola", "Cairo Gourmet", "Baroon", "Samy Salem", "Shawarma"]},
+  {"key": "beauty", "label": "Beauty & fashion", "match": ["Wed Edris", "EGY Silver", "Akady", "Maqam Al Oud", "Bella"]},
+  {"key": "retail", "label": "Retail & tech", "match": ["Markaship", "Qaid", "Telecom", "FTTH", "Roll-up"]},
+  {"key": "gov", "label": "Gov, education & events", "match": ["Prisons", "Saudi Sports", "4Sure", "IRTH", "7areef", "Fitova", "Base", "Happy Home", "Rewired"]},
+  {"key": "self", "label": "Agency & personal", "match": ["Target", "POA", "ITI", "Personal", "Concept"]}
  ],
  "items": [
   {

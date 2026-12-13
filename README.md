@@ -19,5 +19,13 @@ Static site (`index.html` + `projects.js` + `assets/`), deployed on Vercel from 
 ## Add a client
 Add `{ "name": "…", "logo": "assets/covers/<file>.webp" }` to `clients` (logo optional).
 
+## Industry filter
+Each work is tagged by its client's industry from `industries` in `projects.js`
+(first group whose `match` word is in the client or title). To choose by hand, add `"ind": "<key>"` to the item.
+
+## Share links
+After adding work run `python3 scripts/share.py` — it makes `w/<slug>.html` (a link that shows the
+work's own picture and name in WhatsApp) and `assets/og/<slug>.jpg`. The Share button in the viewer copies that link.
+
 ## SEO
 After adding work run `python3 scripts/seo.py` — it rebuilds sitemap.xml (images + videos) and the VideoObject JSON-LD / noscript index in index.html.
