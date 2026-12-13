@@ -29,6 +29,7 @@
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/made-in-egypt-gate-platform.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/esid-industry.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/abstract-real-estate.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/mainfold-location-tracking.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sag-black-friday.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/cpc-one-extra.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/target-new-year.webp</image:loc></image:image>
@@ -292,6 +293,13 @@
       <video:description>Abstract — Revealing the Essence — AI real-estate film · Abstract. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
       <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/abstract-real-estate.mp4</video:content_loc>
       <video:duration>61</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/mainfold-location-tracking.webp</video:thumbnail_loc>
+      <video:title>Mainfold — Financial District 2, New Capital — Ahmed Khatab</video:title>
+      <video:description>Mainfold — Financial District 2, New Capital — Editing &amp; 3D tracking · Earthfolds · Mainfold. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/mainfold-location-tracking.mp4</video:content_loc>
+      <video:duration>49</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/sag-black-friday.webp</video:thumbnail_loc>

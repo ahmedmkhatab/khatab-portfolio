@@ -302,6 +302,16 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
+   "file": "assets/videos/mainfold-location-tracking.mp4",
+   "preview": "assets/previews/mainfold-location-tracking.mp4",
+   "cover": "assets/covers/mainfold-location-tracking.webp",
+   "title": "Mainfold — Financial District 2, New Capital",
+   "client": "Earthfolds · Mainfold",
+   "type": "Editing & 3D tracking"
+  },
+  {
+   "section": "films",
+   "kind": "video",
    "file": "assets/videos/sag-black-friday.mp4",
    "preview": "assets/previews/sag-black-friday.mp4",
    "cover": "assets/covers/sag-black-friday.webp",
