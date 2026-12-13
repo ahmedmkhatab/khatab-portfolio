@@ -166,46 +166,6 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
-   "file": "assets/videos/samy-salem-sweet-story.mp4",
-   "preview": "assets/previews/samy-salem-sweet-story.mp4",
-   "cover": "assets/covers/samy-salem-sweet-story.webp",
-   "title": "Samy Salem — A Sweet Story from Port Said · حكاية حلوة من بورسعيد",
-   "client": "Samy Salem",
-   "type": "AI brand film"
-  },
-  {
-   "section": "films",
-   "kind": "video",
-   "file": "assets/videos/abstract-real-estate.mp4",
-   "preview": "assets/previews/abstract-real-estate.mp4",
-   "cover": "assets/covers/abstract-real-estate.webp",
-   "title": "Abstract — Revealing the Essence",
-   "client": "Abstract",
-   "type": "AI real-estate film"
-  },
-  {
-   "section": "films",
-   "kind": "video",
-   "file": "assets/videos/samy-salem-basbosa.mp4",
-   "preview": "assets/previews/samy-salem-basbosa.mp4",
-   "cover": "assets/covers/samy-salem-basbosa.webp",
-   "title": "Samy Salem — The Basbosa Story · أحلى بسبوسة",
-   "client": "Samy Salem",
-   "type": "AI origin-story film"
-  },
-  {
-   "section": "films",
-   "kind": "video",
-   "file": "assets/videos/samy-salem-cassata.mp4",
-   "preview": "assets/previews/samy-salem-cassata.mp4",
-   "cover": "assets/covers/samy-salem-cassata.webp",
-   "title": "Samy Salem — Cassata · كاساتا",
-   "client": "Samy Salem",
-   "type": "AI origin-story film"
-  },
-  {
-   "section": "films",
-   "kind": "video",
    "file": "assets/videos/samy-salem-mangia-una.mp4",
    "preview": "assets/previews/samy-salem-mangia-una.mp4",
    "cover": "assets/covers/samy-salem-mangia-una.webp",
@@ -224,6 +184,16 @@ window.PROJECTS = {
    ],
    "epsWord": "films",
    "pos": "50% 45%"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/abstract-real-estate.mp4",
+   "preview": "assets/previews/abstract-real-estate.mp4",
+   "cover": "assets/covers/abstract-real-estate.webp",
+   "title": "Abstract — Revealing the Essence",
+   "client": "Abstract",
+   "type": "AI real-estate film"
   },
   {
    "section": "films",
@@ -317,6 +287,36 @@ window.PROJECTS = {
    "title": "Mainfold — Financial District 2, New Capital",
    "client": "Earthfolds · Mainfold",
    "type": "Editing & 3D tracking"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/samy-salem-sweet-story.mp4",
+   "preview": "assets/previews/samy-salem-sweet-story.mp4",
+   "cover": "assets/covers/samy-salem-sweet-story.webp",
+   "title": "Samy Salem — A Sweet Story from Port Said · حكاية حلوة من بورسعيد",
+   "client": "Samy Salem",
+   "type": "AI brand film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/samy-salem-basbosa.mp4",
+   "preview": "assets/previews/samy-salem-basbosa.mp4",
+   "cover": "assets/covers/samy-salem-basbosa.webp",
+   "title": "Samy Salem — The Basbosa Story · أحلى بسبوسة",
+   "client": "Samy Salem",
+   "type": "AI origin-story film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/samy-salem-cassata.mp4",
+   "preview": "assets/previews/samy-salem-cassata.mp4",
+   "cover": "assets/covers/samy-salem-cassata.webp",
+   "title": "Samy Salem — Cassata · كاساتا",
+   "client": "Samy Salem",
+   "type": "AI origin-story film"
   },
   {
    "section": "films",
