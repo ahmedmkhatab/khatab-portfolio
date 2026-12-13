@@ -300,7 +300,7 @@ document.addEventListener('error',e=>{const im=e.target;if(im.tagName!=='IMG')re
 
 /* 3D logo at the end: follows the pointer a little (desktop, motion allowed) */
 (()=>{const w=document.getElementById('logo3d');if(!w||matchMedia('(prefers-reduced-motion: reduce)').matches||!matchMedia('(hover:hover)').matches)return;
-const img=w.querySelector('img');let raf=0;
+const img=w.querySelector('.l3-obj')||w.querySelector('img');let raf=0;
 addEventListener('pointermove',e=>{const r=w.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{
 const x=(e.clientX-(r.left+r.width/2))/innerWidth,y=(e.clientY-(r.top+r.height/2))/innerHeight;
-img.style.setProperty('--ry',(x*28).toFixed(2)+'deg');img.style.setProperty('--rx',(-y*22).toFixed(2)+'deg')})},{passive:true})})();
+img.style.setProperty('--ry',(x*28).toFixed(2)+'deg');img.style.setProperty('--rx',(-y*22).toFixed(2)+'deg');img.style.setProperty('--lx',(50+x*90).toFixed(1)+'%');img.style.setProperty('--ly',(40+y*80).toFixed(1)+'%')})},{passive:true})})();
