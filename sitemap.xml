@@ -52,7 +52,6 @@
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1ae9YrGhi_FG9CyTgw5bEWzqxWnkB9EiS.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1XDhq4xKwCdUfQSCMR_ty5lwf3DtcieNN.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1TuuGW6t1E25suthDlVqfuV5VH9bwYmEg.webp</image:loc></image:image>
-    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1IgoeNO8IBNQTagpfBBAfw6yfLaoqmr4D.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1W95A_rbFrf7PG4EZbSWxvqanrC-wHpZ6.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1ydoatblcigs6GxQ4ce65TEpGo_zzsA01.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1fVn13tamynP0aJTHTk3I07_72pTV5faX.webp</image:loc></image:image>
@@ -305,7 +304,7 @@
     <video:video>
       <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/sag-black-friday.webp</video:thumbnail_loc>
       <video:title>SAG × MG — Black Friday Race — Ahmed Khatab</video:title>
-      <video:description>SAG × MG — Black Friday Race — AI commercial · SAG. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:description>SAG × MG — Black Friday Race — AI commercial · SAG · Salama Automotive. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
       <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sag-black-friday.mp4</video:content_loc>
       <video:duration>26</video:duration>
     </video:video>
@@ -382,7 +381,7 @@
     <video:video>
       <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/fcc-logo.webp</video:thumbnail_loc>
       <video:title>Future Commercial Center — Ahmed Khatab</video:title>
-      <video:description>Future Commercial Center — Logo motion · FCC. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:description>Future Commercial Center — Logo motion · Future Commercial Center. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
       <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/fcc-logo.mp4</video:content_loc>
       <video:duration>5</video:duration>
     </video:video>

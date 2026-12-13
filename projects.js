@@ -159,7 +159,7 @@ window.PROJECTS = {
    "kind": "video",
    "drive": "1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5",
    "title": "Al-Mouled Al-Nabawy",
-   "client": "Target",
+   "client": "Target Digital Solutions",
    "year": 2025,
    "type": "AI film"
   },
@@ -325,7 +325,7 @@ window.PROJECTS = {
    "preview": "assets/previews/sag-black-friday.mp4",
    "cover": "assets/covers/sag-black-friday.webp",
    "title": "SAG × MG — Black Friday Race",
-   "client": "SAG",
+   "client": "SAG · Salama Automotive",
    "type": "AI commercial"
   },
   {
@@ -436,7 +436,7 @@ window.PROJECTS = {
    "kind": "video",
    "drive": "19fTehb-qFkokftxlwT80ptvRwmrROYRn",
    "title": "SAG — MG Service",
-   "client": "SAG",
+   "client": "SAG · Salama Automotive",
    "year": 2025,
    "type": "Commercial"
   },
@@ -515,14 +515,6 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
-   "drive": "1IgoeNO8IBNQTagpfBBAfw6yfLaoqmr4D",
-   "title": "Mangia Una",
-   "year": 2025,
-   "type": "Food film"
-  },
-  {
-   "section": "films",
-   "kind": "video",
    "drive": "1W95A_rbFrf7PG4EZbSWxvqanrC-wHpZ6",
    "title": "FTTH",
    "client": "Telecom",
@@ -543,7 +535,7 @@ window.PROJECTS = {
    "kind": "video",
    "drive": "1fVn13tamynP0aJTHTk3I07_72pTV5faX",
    "title": "POA Showreel",
-   "client": "POA",
+   "client": "POA — Piece of Art",
    "year": 2024,
    "type": "Showreel"
   },
@@ -680,7 +672,7 @@ window.PROJECTS = {
    "file": "assets/videos/fcc-logo.mp4",
    "cover": "assets/covers/fcc-logo.webp",
    "title": "Future Commercial Center",
-   "client": "FCC",
+   "client": "Future Commercial Center",
    "year": 2026,
    "type": "Logo motion"
   },
@@ -1062,7 +1054,7 @@ window.PROJECTS = {
    "section": "brand",
    "kind": "pdf",
    "drive": "1E2uZhBmcRsqZe197t3Uub3qqz-hOW_KA",
-   "title": "Wed Edris — Aura",
+   "title": "Wed Edris — Aura Packaging",
    "client": "Wed Edris Perfume",
    "year": 2024,
    "type": "Packaging",
@@ -1072,7 +1064,7 @@ window.PROJECTS = {
    "section": "brand",
    "kind": "pdf",
    "drive": "1FkLYcWzOP6BdGEktFmwaxIFDhzqtZr3F",
-   "title": "Wed Edris — Coral",
+   "title": "Wed Edris — Coral Packaging",
    "client": "Wed Edris Perfume",
    "year": 2024,
    "type": "Packaging",
@@ -1100,17 +1092,17 @@ window.PROJECTS = {
    "section": "brand",
    "kind": "pdf",
    "drive": "1L7aK_UR-ufYuHaj4BObmfPmh6fXkq-64",
-   "title": "Sokoon",
-   "client": "Sokoon",
+   "title": "Sukoon Al Mabani — Sokoon 118",
+   "client": "Sukoon Al Mabani",
    "year": 2025,
-   "type": "Company profile"
+   "type": "Real-estate campaign"
   },
   {
    "section": "brand",
    "kind": "pdf",
    "drive": "17oemhSMNbioLwDQwpC1bFlT0oJsnBBDi",
-   "title": "Sokoon Al-Hamra 119",
-   "client": "Sokoon",
+   "title": "Sukoon Al Mabani — Sokoon Al-Hamra 119",
+   "client": "Sukoon Al Mabani",
    "year": 2025,
    "type": "Brochure"
   },
@@ -1119,7 +1111,7 @@ window.PROJECTS = {
    "kind": "pdf",
    "drive": "13JAursQ13IA2Eg7NT3OqZtswbdfKhQUL",
    "title": "Lem Contracting",
-   "client": "Lem",
+   "client": "Lem Contracting",
    "year": 2025,
    "type": "Company profile"
   },
@@ -1127,8 +1119,8 @@ window.PROJECTS = {
    "section": "brand",
    "kind": "pdf",
    "drive": "1x6_-BQP8N-_fqL4MEgvzZr51qhWTvyM6",
-   "title": "Elaf",
-   "client": "Elaf",
+   "title": "Elaf Developments",
+   "client": "Elaf Developments",
    "year": 2024,
    "type": "Company profile"
   },
@@ -1181,10 +1173,10 @@ window.PROJECTS = {
    "section": "brand",
    "kind": "pdf",
    "drive": "1rPlBuG3ytoYvdzY8YymtiTD7yN0jjucS",
-   "title": "Roll-up",
-   "client": "Print",
+   "title": "Aldora — 30% Off Roll-ups",
+   "client": "Aldora",
    "year": 2024,
-   "type": "Print"
+   "type": "Print · roll-up banners"
   },
   {
    "section": "brand",
@@ -1210,7 +1202,7 @@ window.PROJECTS = {
    "section": "brand",
    "kind": "link",
    "title": "Grand Egyptian Museum",
-   "client": "Concept",
+   "client": "Self-initiated",
    "year": 2022,
    "type": "Rebranding · Behance",
    "url": "https://www.behance.net/gallery/134937433/Grand-egyptien-museum-rebranding",
@@ -1466,7 +1458,7 @@ window.PROJECTS = {
    "kind": "image",
    "drive": "1GsqFwSFuKMyF96fKOLFx0w6hPz7cajTu",
    "title": "Samy Salem — New Year Sweets",
-   "client": "Key visual",
+   "client": "Samy Salem",
    "year": 2025,
    "type": "Key visual"
   },
@@ -1484,7 +1476,7 @@ window.PROJECTS = {
    "kind": "image",
    "drive": "1OyMDAv8BL3wDqjr4EvqZ5CCJo5nYtiv5",
    "title": "SAG — Play Time, Service Time",
-   "client": "SAG",
+   "client": "SAG · Salama Automotive",
    "year": 2024,
    "type": "Social"
   },
@@ -1493,7 +1485,7 @@ window.PROJECTS = {
    "kind": "image",
    "drive": "1Uu10uWF7vVvcLXslv3Ynwts7Hu4L89V3",
    "title": "SAG — Open 12 Hours a Day",
-   "client": "SAG",
+   "client": "SAG · Salama Automotive",
    "year": 2024,
    "type": "Social"
   },
@@ -1502,7 +1494,7 @@ window.PROJECTS = {
    "kind": "image",
    "drive": "1q1_FNeNcz__Cq_Em8En4dTdzz97m0UES",
    "title": "SAG — Drive Safe Checklist",
-   "client": "SAG",
+   "client": "SAG · Salama Automotive",
    "year": 2024,
    "type": "Social"
   },
@@ -1511,7 +1503,7 @@ window.PROJECTS = {
    "kind": "image",
    "drive": "1-SYI5O4KHRaK7FFxAPcaeReOb0tpwSho",
    "title": "Target — 6 October",
-   "client": "Target",
+   "client": "Target Digital Solutions",
    "year": 2024,
    "type": "Occasion"
   },
@@ -1529,7 +1521,7 @@ window.PROJECTS = {
    "kind": "image",
    "drive": "1qhDz3pO6dTo8kpD2txBO_gUYWK8OGF_8",
    "title": "Arabiata — The Taste of Eid",
-   "client": "Occasion",
+   "client": "Arabiata Kuwait",
    "year": 2024,
    "type": "Occasion"
   },
@@ -1538,7 +1530,7 @@ window.PROJECTS = {
    "kind": "image",
    "drive": "1ZgbLa2WAUw1lC09MLqkH33FKradlzfpj",
    "title": "Arabiata — Eid With Friends",
-   "client": "Occasion",
+   "client": "Arabiata Kuwait",
    "year": 2024,
    "type": "Occasion"
   },
@@ -1583,7 +1575,7 @@ window.PROJECTS = {
    "kind": "image",
    "drive": "1KiijRtMy3arXhHaKB6MXriWqSHhiu0o7",
    "title": "SAG — Sham El Nessim",
-   "client": "Occasion",
+   "client": "SAG · Salama Automotive",
    "year": 2024,
    "type": "Occasion"
   },
@@ -1592,7 +1584,7 @@ window.PROJECTS = {
    "kind": "image",
    "drive": "1Y5kiDU7Vkg8uMMmaUOSFsSQm1_5zcu8k",
    "title": "Shawarma Loves Company — 10% Off",
-   "client": "Campaign",
+   "client": "Shawarma Loves Company",
    "year": 2024,
    "type": "Campaign"
   },
@@ -1601,7 +1593,7 @@ window.PROJECTS = {
    "kind": "image",
    "drive": "1FX5SVsCDW_GO9yizqxcUKimfa3JApQbz",
    "title": "Daikin — Ramadan at Home",
-   "client": "Occasion",
+   "client": "Daikin",
    "year": 2024,
    "type": "Occasion"
   },
@@ -1609,7 +1601,7 @@ window.PROJECTS = {
    "section": "social",
    "kind": "link",
    "title": "Wed Edris",
-   "client": "Wed Edris",
+   "client": "Wed Edris Perfume",
    "year": 2024,
    "type": "Social visuals · Behance",
    "url": "https://www.behance.net/gallery/189075909/Wed-Edris-Social-Media-Visuals",
@@ -1832,7 +1824,8 @@ window.PROJECTS = {
     "Government"
    ],
    "logo": "assets/logos/momah.webp",
-   "ar": 1.485
+   "ar": 1.485,
+   "scale": 1.35
   },
   {
    "name": "Qassim Region Municipality",
@@ -1840,7 +1833,8 @@ window.PROJECTS = {
     "Government"
    ],
    "logo": "assets/logos/qassim-amana.webp",
-   "ar": 1.21
+   "ar": 1.21,
+   "scale": 1.1
   },
   {
    "name": "Saudi Sport Show",
@@ -1883,6 +1877,15 @@ window.PROJECTS = {
    "ar": 0.819
   },
   {
+   "name": "Tiryadh Charitable Association",
+   "ind": [
+    "Healthcare & charity"
+   ],
+   "logo": "assets/logos/tiryadh.webp",
+   "ar": 3.123,
+   "scale": 1.3
+  },
+  {
    "name": "IRTH Award",
    "ind": [
     "Events"
@@ -1897,6 +1900,14 @@ window.PROJECTS = {
    ],
    "logo": "assets/logos/esid.webp",
    "ar": 0.809
+  },
+  {
+   "name": "Made in Egypt Gate",
+   "ind": [
+    "Retail & FMCG"
+   ],
+   "logo": "assets/logos/made-in-egypt-gate.webp",
+   "ar": 1.0
   },
   {
    "name": "Markaship",
@@ -1946,6 +1957,14 @@ window.PROJECTS = {
    ],
    "logo": "assets/logos/elaf.webp",
    "ar": 1.11
+  },
+  {
+   "name": "Abstract",
+   "ind": [
+    "Real estate"
+   ],
+   "logo": "assets/logos/abstract.webp",
+   "ar": 1.633
   },
   {
    "name": "Arabiata Kuwait",
@@ -2039,6 +2058,30 @@ window.PROJECTS = {
    "ar": 1.773
   },
   {
+   "name": "KICE Construction Equipment",
+   "ind": [
+    "Real estate"
+   ],
+   "logo": "assets/logos/kice.webp",
+   "ar": 0.975
+  },
+  {
+   "name": "Sukoon Al Mabani Real Estate",
+   "ind": [
+    "Real estate"
+   ],
+   "logo": "assets/logos/sukoon.webp",
+   "ar": 1.049
+  },
+  {
+   "name": "Lem Contracting",
+   "ind": [
+    "Real estate"
+   ],
+   "logo": "assets/logos/lem.webp",
+   "ar": 1.058
+  },
+  {
    "name": "Prime L&D",
    "ind": [
     "Education"
@@ -2074,6 +2117,22 @@ window.PROJECTS = {
    ],
    "logo": "assets/logos/mood.webp",
    "ar": 2.642
+  },
+  {
+   "name": "Eighty Four Kitchen",
+   "ind": [
+    "Food & hospitality"
+   ],
+   "logo": "assets/logos/eighty-four.webp",
+   "ar": 1.702
+  },
+  {
+   "name": "Ashtar Resto Cafe",
+   "ind": [
+    "Food & hospitality"
+   ],
+   "logo": "assets/logos/ashtar.webp",
+   "ar": 1.538
   },
   {
    "name": "Rewired to Grow",
@@ -2114,6 +2173,14 @@ window.PROJECTS = {
    ],
    "logo": "assets/logos/up-towels.webp",
    "ar": 1.252
+  },
+  {
+   "name": "Sevecen Toys",
+   "ind": [
+    "Retail & FMCG"
+   ],
+   "logo": "assets/logos/sevecen.webp",
+   "ar": 1.067
   },
   {
    "name": "OneCon",
@@ -2176,14 +2243,6 @@ window.PROJECTS = {
    "logo": "assets/logos/abdel-maaboud.webp",
    "scale": 1.15,
    "ar": 1.499
-  },
-  {
-   "name": "Lem Contracting",
-   "ind": [
-    "Real estate"
-   ],
-   "logo": "assets/logos/lem.webp",
-   "ar": 1.058
   },
   {
    "name": "Scale",
@@ -2296,73 +2355,10 @@ window.PROJECTS = {
    "ar": 0.874
   },
   {
-   "name": "Tiryadh Charitable Association",
-   "ind": [
-    "Healthcare & charity"
-   ],
-   "logo": "assets/logos/tiryadh.webp",
-   "ar": 3.123
-  },
-  {
-   "name": "Made in Egypt Gate",
-   "ind": [
-    "Retail & FMCG"
-   ],
-   "logo": "assets/logos/made-in-egypt-gate.webp",
-   "ar": 1.0
-  },
-  {
-   "name": "KICE Construction Equipment",
-   "ind": [
-    "Real estate"
-   ],
-   "logo": "assets/logos/kice.webp",
-   "ar": 0.975
-  },
-  {
-   "name": "Sukoon Al Mabani Real Estate",
-   "ind": [
-    "Real estate"
-   ],
-   "logo": "assets/logos/sukoon.webp",
-   "ar": 1.049
-  },
-  {
    "name": "Nexus Alliance Solutions",
    "logo": "assets/logos/nexus.webp",
-   "ar": 3.153
-  },
-  {
-   "name": "Abstract",
-   "ind": [
-    "Real estate"
-   ],
-   "logo": "assets/logos/abstract.webp",
-   "ar": 1.633
-  },
-  {
-   "name": "Sevecen Toys",
-   "ind": [
-    "Retail & FMCG"
-   ],
-   "logo": "assets/logos/sevecen.webp",
-   "ar": 1.067
-  },
-  {
-   "name": "Ashtar Resto Cafe",
-   "ind": [
-    "Food & hospitality"
-   ],
-   "logo": "assets/logos/ashtar.webp",
-   "ar": 1.538
-  },
-  {
-   "name": "Eighty Four Kitchen",
-   "ind": [
-    "Food & hospitality"
-   ],
-   "logo": "assets/logos/eighty-four.webp",
-   "ar": 1.702
+   "ar": 3.153,
+   "scale": 1.15
   }
  ]
 };
