@@ -545,7 +545,7 @@ footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;paddin
 .hwall.off .strip{animation-play-state:paused}
 @keyframes hw{from{transform:translate3d(0,0,0)}to{transform:translate3d(0,-50%,0)}}
 @media (max-width:1180px){.hwall{display:none}}
-@media (min-width:1181px){.hero-foot{grid-template-columns:minmax(0,700px)}.hero-actions{justify-content:flex-start}.hero-in{max-width:calc(100% - min(36vw,660px) - 40px)}.hero{padding-bottom:clamp(28px,5vh,56px)}}
+@media (min-width:1181px){.hero-foot{grid-template-columns:minmax(0,700px)}.hero-actions{justify-content:flex-start}.hero-in{max-width:calc(100% - min(36vw,660px) - 40px)}.hero{padding-bottom:calc(clamp(14px,3vw,30px) + 70px)}}
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
   .title .row>span,.tile,.rv{transform:none!important;opacity:1!important}
