@@ -1207,9 +1207,10 @@ window.PROJECTS = {
   "Real estate": ["Meras Developments", "Elaf Developments", "Future Commercial Center", "RPC Contracting", "Three Corners Contracting", "Aubusson Design", "Lem Contracting"],
   "Food & hospitality": ["ISL Catering", "Arabiata Kuwait", "Zabehaty · Oasis Livestock", "Bardalis Resto Cafe", "Just Koshari", "Açaí Vibes", "Samy Salem", "T Break", "Cairo Gourmet", "Mood — Where Rome Meets the Nile", "Palestine Drinks", "Baroon", "Abo El Seed"],
   "Retail & FMCG": ["SIPES · SI-TECH", "Markaship", "Areej Furniture", "Up Towels", "Shrubs — Creative Woodenwork", "Aldora", "Qaid"],
-  "Beauty & fashion": ["Maqam Al Oud", "EGY Silver", "Akady", "Bella", "Aura", "Coral", "Wed Edris Perfume"],
+  "Beauty & fashion": ["Maqam Al Oud", "EGY Silver", "Akady", "PAT", "Valore", "Bella", "Aura", "Coral", "Wed Edris Perfume"],
   "Education": ["Happy Home Academy", "Prime L&D", "Rewired to Grow"],
-  "Events": ["Saudi Sport Show", "IRTH Award", "4Sure Events"]
+  "Events": ["Saudi Sport Show", "IRTH Award", "4Sure Events"],
+  "Sports": ["Padel Zero"]
  },
  "clients": [
   {
