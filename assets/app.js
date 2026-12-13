@@ -176,6 +176,13 @@ document.querySelectorAll('a.cert').forEach(a=>a.addEventListener('click',e=>{e.
   const sh=$('#lbs');if(sh)sh.style.display='none';
   lb.classList.add('open','cert');document.body.style.overflow='hidden'}));
 
+/* SHOWREEL: hero button plays the reel in the viewer */
+{const r=document.getElementById('playReel');if(r)r.addEventListener('click',e=>{e.preventDefault();cur=-1;
+  lbm.className='lb-media';lbm.innerHTML=`<video src="${esc(r.getAttribute('href'))}" poster="assets/covers/showreel-2026.webp" preload="auto" controls autoplay playsinline controlslist="nodownload" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000"></video>`;
+  $('#lbt').textContent='Showreel 2026';$('#lbmeta').textContent='Ahmed Khatab · Director · Motion Designer · AI Filmmaker · 1:26';
+  $('#lbo').style.display='none';const sh=$('#lbs');if(sh)sh.style.display='none';
+  lb.classList.add('open','cert');document.body.style.overflow='hidden'})}
+
 /* SHARE: each work has its own link that shows its own picture and name in WhatsApp */
 const shareUrl=it=>`${location.origin}/w/${SLUG.get(it)}`;
 const sb=$('#lbs');
