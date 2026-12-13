@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://khatab-portfolio.vercel.app/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/og.jpg</image:loc></image:image>
@@ -227,6 +227,62 @@
       <video:description>EGY Silver — Logo motion · EGY Silver. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
       <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/egy-silver-logo.mp4</video:content_loc>
       <video:duration>5</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1sGm_lU6lPYBSBCqdsAsPs6cdnFFUz3rA.webp</video:thumbnail_loc>
+      <video:title>Egyptian Cure Bank — Ahmed Khatab</video:title>
+      <video:description>Egyptian Cure Bank — Logo motion · Egyptian Cure Bank. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/ecb-logo.mp4</video:content_loc>
+      <video:duration>7</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1H2_ddKtfYgKybPwK9ucKE-p3o7u2G-AV.webp</video:thumbnail_loc>
+      <video:title>SIPES — Ahmed Khatab</video:title>
+      <video:description>SIPES — Outro · SIPES. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sipes-logo-outro.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1A6fiU18l4qib-7FjlfG4lJm4proVFQHb.webp</video:thumbnail_loc>
+      <video:title>Markaship — Ahmed Khatab</video:title>
+      <video:description>Markaship — Outro · Markaship. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/markaship-logo-outro.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1ReEN953cqn1KV_aMpa0HZR-rCNUbUT5n.webp</video:thumbnail_loc>
+      <video:title>Cairo Gourmet — Ahmed Khatab</video:title>
+      <video:description>Cairo Gourmet — Logo motion · Cairo Gourmet. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/cairo-gourmet-logo.mp4</video:content_loc>
+      <video:duration>4</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1--fzkrRg6fxyx0WToi_qwXZIF6oiF5PH.webp</video:thumbnail_loc>
+      <video:title>Fitova — Ahmed Khatab</video:title>
+      <video:description>Fitova — Logo motion · Fitova. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/fitova-logo.mp4</video:content_loc>
+      <video:duration>8</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1fzxIkj2pfbazGXIcgnu5Ax0b_5qzi7_Z.webp</video:thumbnail_loc>
+      <video:title>Aubusson Design — Ahmed Khatab</video:title>
+      <video:description>Aubusson Design — Outro · Aubusson Design. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/aubusson-logo-outro.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1p7pngi_QO7v1BDumUhuRPyZZrg2Fe91r.webp</video:thumbnail_loc>
+      <video:title>Happy Home Academy — Ahmed Khatab</video:title>
+      <video:description>Happy Home Academy — Logo motion · Happy Home Academy. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/happy-home-logo.mp4</video:content_loc>
+      <video:duration>5</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1WxKL15uMLU9W_74IuyEddz-i2I5IzLpD.webp</video:thumbnail_loc>
+      <video:title>Target Zone — Ahmed Khatab</video:title>
+      <video:description>Target Zone — Logo motion · Target Zone. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/target-zone-logo.mp4</video:content_loc>
+      <video:duration>6</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/maqam-branding.webp</video:thumbnail_loc>

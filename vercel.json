@@ -7,7 +7,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://ugc.production.linktr.ee https://mir-s3-cdn-cf.behance.net https://pps.services.adobe.com https://drive.google.com https://*.googleusercontent.com; media-src 'self'; frame-src https://drive.google.com https://www-ccv.adobe.io https://*.adobe.io; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+          "value": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://ugc.production.linktr.ee https://mir-s3-cdn-cf.behance.net https://pps.services.adobe.com https://drive.google.com https://*.googleusercontent.com; media-src 'self'; frame-src https://drive.google.com https://player.vimeo.com https://www-ccv.adobe.io https://*.adobe.io; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
         },
         {
           "key": "Strict-Transport-Security",

@@ -9,7 +9,13 @@ const cover=it=>it.cover||(it.drive?`assets/covers/${it.drive}.webp`:'');
 const thumb=u=>/^assets\/covers\/[^/]+\.webp$/.test(u||'')?u.replace('assets/covers/','assets/covers/sm/'):u;
 const SIZES={wide:'(max-width:820px) 100vw, 34vw',square:'(max-width:820px) 50vw, 18vw',doc:'(max-width:820px) 50vw, 25vw',portrait:'(max-width:820px) 50vw, 20vw'};
 const preview=it=>it.kind==='video'&&!it.embed&&it.preview!==false?(it.preview||it.file||(it.drive?`assets/previews/${it.drive}.mp4`:'')):'';
-const openUrl=it=>it.url||it.file||(it.drive?`https://drive.google.com/file/d/${it.drive}/view`:'#');
+/* Vimeo: "vimeo": "<id>" or "<id>/<hash>" (unlisted). Plays inline on every phone. */
+const vimeoId=it=>String(it.vimeo||'').split('/');
+const vimeoSrc=it=>{const [id,h]=vimeoId(it);return `https://player.vimeo.com/video/${encodeURIComponent(id)}?${h?'h='+encodeURIComponent(h)+'&':''}autoplay=1&playsinline=1&title=0&byline=0&portrait=0&dnt=1&color=c9a45c`};
+/* Safari (all iPhone/iPad browsers, and Safari on Mac) blocks the cookies Google Drive's embedded player needs,
+   so Drive videos there open in Drive itself instead of showing a broken player. */
+const webkitBlocksDrive=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)||/^((?!chrome|chromium|android|crios|fxios|edg).)*safari/i.test(navigator.userAgent);
+const openUrl=it=>it.url||(it.vimeo?`https://vimeo.com/${encodeURIComponent(vimeoId(it)[0])}${vimeoId(it)[1]?'/'+encodeURIComponent(vimeoId(it)[1]):''}`:'')||it.file||(it.drive?`https://drive.google.com/file/d/${it.drive}/view`:'#');
 const pad=n=>String(n).padStart(2,'0');
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^(https:\/\/|assets\/|#)/.test(u||'')?u:'#';
@@ -90,8 +96,9 @@ const lb=$('#lb'),lbm=$('#lbm');let cur=-1;
 function openLB(i){
   const it=flat[i];if(!it)return;if(it.kind==='link'){window.open(it.url,'_blank');return}cur=i;lb.classList.remove('cert');
   lbm.className='lb-media'+(it.kind==='image'?' img':'');
-  lbm.innerHTML=it.embed?`<iframe src="${esc(it.embed)}" allow="autoplay; fullscreen" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;background:#000"></iframe>`:it.file?`<video src="${esc(it.file)}" poster="${esc(cover(it))}" preload="auto" controls autoplay playsinline controlslist="nodownload" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000"></video>`:it.kind==='image'?`<img src="https://drive.google.com/thumbnail?id=${it.drive}&sz=w2000" alt="${it.title}" referrerpolicy="no-referrer">`
-    :`<iframe src="https://drive.google.com/file/d/${it.drive}/preview" allow="autoplay; fullscreen" allowfullscreen title="${it.title}"></iframe>`;
+  lbm.innerHTML=it.embed?`<iframe src="${esc(it.embed)}" allow="autoplay; fullscreen" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;background:#000"></iframe>`:it.vimeo?`<iframe src="${esc(vimeoSrc(it))}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${esc(it.title)}"></iframe>`:it.file?`<video src="${esc(it.file)}" poster="${esc(cover(it))}" preload="auto" controls autoplay playsinline controlslist="nodownload" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000"></video>`:it.kind==='image'?`<img src="https://drive.google.com/thumbnail?id=${it.drive}&sz=w2000" alt="${it.title}" referrerpolicy="no-referrer">`
+    :webkitBlocksDrive?`<a class="lb-ext" href="${esc(openUrl(it))}" target="_blank" rel="noopener"><img src="${esc(cover(it))}" alt="${esc(it.title)}"><span class="lb-play"><b>▶</b><span class="mono">Watch on Google Drive ↗</span></span></a>`
+    :`<iframe src="https://drive.google.com/file/d/${it.drive}/preview" allow="autoplay; fullscreen" allowfullscreen title="${esc(it.title)}"></iframe>`;
   {const im=lbm.querySelector('img');if(im)im.addEventListener('error',()=>{im.src=cover(it)},{once:true})}
   if(it.views&&it.views.length>1){const bar=document.createElement('div');bar.className='lb-views';
     bar.innerHTML=it.views.map((v,k)=>`<button type="button" data-k="${k}"${k?'':' class="on"'}>${esc(v.label)}</button>`).join('');
