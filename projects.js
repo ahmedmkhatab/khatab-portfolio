@@ -153,7 +153,7 @@ window.PROJECTS = {
    "section": "films",
    "kind": "video",
    "drive": "1XsBFF00qW43cvGJ9c4iSGC8aSKrz9QcK",
-   "title": "Egyptian Cure Bank — Film 2",
+   "title": "A Dialysis Machine, One Tap Away — جهاز غسيل كلوي",
    "client": "Egyptian Cure Bank",
    "year": 2025,
    "type": "Cause film"
@@ -162,7 +162,7 @@ window.PROJECTS = {
    "section": "films",
    "kind": "video",
    "drive": "1KVTijNcoLZk-cO7To7wFBEBO0TsY_Ga1",
-   "title": "Egyptian Cure Bank — Film 3",
+   "title": "Because of the Heart — بسبب القلب",
    "client": "Egyptian Cure Bank",
    "year": 2025,
    "type": "Cause film"
@@ -171,7 +171,7 @@ window.PROJECTS = {
    "section": "films",
    "kind": "video",
    "drive": "1eWQ3J3GgTNIpNddQJpe0jZOVdCwR4Evc",
-   "title": "Together For Better Life — Film 2",
+   "title": "A Forgotten Voice — صوت منسي",
    "client": "Together For Better Life",
    "year": 2025,
    "type": "Cause film"
@@ -180,7 +180,7 @@ window.PROJECTS = {
    "section": "films",
    "kind": "video",
    "drive": "1CeGV_h85l0IXoLp8xTceLTJNKsc-htH1",
-   "title": "Together For Better Life — Film 1",
+   "title": "One Call, Water for Years — مكالمة واحدة",
    "client": "Together For Better Life",
    "year": 2025,
    "type": "Cause film"
@@ -189,7 +189,7 @@ window.PROJECTS = {
    "section": "films",
    "kind": "video",
    "drive": "1O-76wH4RtpddyvkDT7znAEjyI5CtEe6s",
-   "title": "Al-Baqiyat Al-Salihat — Film 2",
+   "title": "Your Smile, Like Before — رجع ابتسامتك",
    "client": "Al-Baqiyat Al-Salihat",
    "year": 2025,
    "type": "Cause film"
@@ -198,7 +198,7 @@ window.PROJECTS = {
    "section": "films",
    "kind": "video",
    "drive": "1vijJveiEuuQZEHYWI_9KleWa6rOvSKTS",
-   "title": "Al-Baqiyat Al-Salihat — Film 1",
+   "title": "Giving, Made Easy — الخير دلوقتي",
    "client": "Al-Baqiyat Al-Salihat",
    "year": 2024,
    "type": "Cause film"
@@ -216,7 +216,7 @@ window.PROJECTS = {
    "section": "films",
    "kind": "video",
    "drive": "1zn88HAvw2hEQH68YCnF98Mvmlap8ih5I",
-   "title": "SIPES — Brand Film",
+   "title": "SIPES — Ramadan Rewards",
    "client": "SIPES",
    "year": 2025,
    "type": "Commercial"
@@ -243,7 +243,7 @@ window.PROJECTS = {
    "section": "films",
    "kind": "video",
    "drive": "1fCRWnWVB23s3psWpABQb_lkFPua0uVSp",
-   "title": "Egyptian Cure Bank — Video 1",
+   "title": "A Moment Never Forgotten — لحظة متتنسيش",
    "client": "Egyptian Cure Bank",
    "year": 2025,
    "type": "Motion video"
@@ -252,7 +252,7 @@ window.PROJECTS = {
    "section": "films",
    "kind": "video",
    "drive": "1p4olJXfWmFReXuDPVdpYqZyiorRaNG4J",
-   "title": "Egyptian Cure Bank — Video 3",
+   "title": "A Moment That Matters — لحظة بتفرق",
    "client": "Egyptian Cure Bank",
    "year": 2025,
    "type": "Motion video"
@@ -261,7 +261,7 @@ window.PROJECTS = {
    "section": "films",
    "kind": "video",
    "drive": "1FLqn4Kn1_wDmflHn1Wv_uX4Gwhtkh7p2",
-   "title": "Markaship — Reel",
+   "title": "Markaship — Shop from Turkey & Europe",
    "client": "Markaship",
    "year": 2025,
    "type": "Reel"
@@ -279,7 +279,7 @@ window.PROJECTS = {
    "section": "films",
    "kind": "video",
    "drive": "1Z3JwSPRnBYE7LVMIVyHVpg9FfNWVyggI",
-   "title": "Arabiata Kuwait — Reel",
+   "title": "Arabiata — Don't Overthink It",
    "client": "Arabiata Kuwait",
    "year": 2025,
    "type": "Food reel"
@@ -288,7 +288,7 @@ window.PROJECTS = {
    "section": "films",
    "kind": "video",
    "drive": "1ae9YrGhi_FG9CyTgw5bEWzqxWnkB9EiS",
-   "title": "Qaid — Film 2",
+   "title": "Qaid — The 1,900 EGP Graphics Card",
    "client": "Qaid",
    "year": 2025,
    "type": "Commercial"
@@ -297,7 +297,7 @@ window.PROJECTS = {
    "section": "films",
    "kind": "video",
    "drive": "1XDhq4xKwCdUfQSCMR_ty5lwf3DtcieNN",
-   "title": "Abo El Seed — Reel",
+   "title": "Abo El Seed — Smoked to Gold",
    "client": "Abo El Seed",
    "year": 2025,
    "type": "Reel"
@@ -306,7 +306,7 @@ window.PROJECTS = {
    "section": "films",
    "kind": "video",
    "drive": "1TuuGW6t1E25suthDlVqfuV5VH9bwYmEg",
-   "title": "Aldora — Video 4",
+   "title": "Aldora — Furnish the Whole Chalet",
    "client": "Aldora",
    "year": 2025,
    "type": "Motion video"
@@ -332,7 +332,7 @@ window.PROJECTS = {
    "section": "films",
    "kind": "video",
    "drive": "1ydoatblcigs6GxQ4ce65TEpGo_zzsA01",
-   "title": "Palestine Cola — Reel",
+   "title": "Palestine Cola — Watching from Afar",
    "client": "Palestine Cola",
    "year": 2025,
    "type": "Product reel"
@@ -401,7 +401,7 @@ window.PROJECTS = {
    "section": "animation",
    "kind": "video",
    "drive": "1_xOtSHuC9xVavjYccRzKiJuoSVVmSxCt",
-   "title": "Akady — Reel 2",
+   "title": "Akady — Sunrela Sun Routine",
    "client": "Akady",
    "year": 2025,
    "type": "Reel"
@@ -934,7 +934,7 @@ window.PROJECTS = {
    "section": "social",
    "kind": "image",
    "drive": "1GsqFwSFuKMyF96fKOLFx0w6hPz7cajTu",
-   "title": "Happy New Year",
+   "title": "Samy Salem — New Year Sweets",
    "client": "Key visual",
    "year": 2025,
    "type": "Key visual"
@@ -943,7 +943,7 @@ window.PROJECTS = {
    "section": "social",
    "kind": "image",
    "drive": "1TReQfEyMxRvFY69V9XsosxFZOxHlskxY",
-   "title": "Aldora",
+   "title": "Aldora — White Friday Dreams",
    "client": "Aldora",
    "year": 2024,
    "type": "Social"
@@ -952,7 +952,7 @@ window.PROJECTS = {
    "section": "social",
    "kind": "image",
    "drive": "1OyMDAv8BL3wDqjr4EvqZ5CCJo5nYtiv5",
-   "title": "SAG — 01",
+   "title": "SAG — Play Time, Service Time",
    "client": "SAG",
    "year": 2024,
    "type": "Social"
@@ -961,7 +961,7 @@ window.PROJECTS = {
    "section": "social",
    "kind": "image",
    "drive": "1Uu10uWF7vVvcLXslv3Ynwts7Hu4L89V3",
-   "title": "SAG — 02",
+   "title": "SAG — Open 12 Hours a Day",
    "client": "SAG",
    "year": 2024,
    "type": "Social"
@@ -970,7 +970,7 @@ window.PROJECTS = {
    "section": "social",
    "kind": "image",
    "drive": "1q1_FNeNcz__Cq_Em8En4dTdzz97m0UES",
-   "title": "SAG — 03",
+   "title": "SAG — Drive Safe Checklist",
    "client": "SAG",
    "year": 2024,
    "type": "Social"
@@ -997,7 +997,7 @@ window.PROJECTS = {
    "section": "social",
    "kind": "image",
    "drive": "1qhDz3pO6dTo8kpD2txBO_gUYWK8OGF_8",
-   "title": "Eid — 01",
+   "title": "Arabiata — The Taste of Eid",
    "client": "Occasion",
    "year": 2024,
    "type": "Occasion"
@@ -1006,7 +1006,7 @@ window.PROJECTS = {
    "section": "social",
    "kind": "image",
    "drive": "1ZgbLa2WAUw1lC09MLqkH33FKradlzfpj",
-   "title": "Eid — 02",
+   "title": "Arabiata — Eid With Friends",
    "client": "Occasion",
    "year": 2024,
    "type": "Occasion"
@@ -1015,7 +1015,7 @@ window.PROJECTS = {
    "section": "social",
    "kind": "image",
    "drive": "1lhak9GE_J9SdzmJA05xTGhyNPISYWMm8",
-   "title": "Aldora — Visual One",
+   "title": "Aldora — Last Year's Prices",
    "client": "Aldora",
    "year": 2024,
    "type": "Key visual"
@@ -1024,7 +1024,7 @@ window.PROJECTS = {
    "section": "social",
    "kind": "image",
    "drive": "1aC1QBRpXi8N_kdrOHLg31M62WVUs7sMv",
-   "title": "Visual Two",
+   "title": "Aldora — What Voids Your Warranty?",
    "client": "Aldora",
    "year": 2024,
    "type": "Key visual"
@@ -1033,7 +1033,7 @@ window.PROJECTS = {
    "section": "social",
    "kind": "image",
    "drive": "1A4c0YRzfXXTY9aEkmZIwNwgPT7smuFu3",
-   "title": "Visual Three",
+   "title": "Aldora — Eid Al-Adha",
    "client": "Aldora",
    "year": 2024,
    "type": "Key visual"
@@ -1042,7 +1042,7 @@ window.PROJECTS = {
    "section": "social",
    "kind": "image",
    "drive": "1aueZSZBHvlhDYG0NvQLfaJ6HMLvQHDSB",
-   "title": "Visual Four",
+   "title": "Aldora — Hijri New Year 1446",
    "client": "Aldora",
    "year": 2024,
    "type": "Key visual"
@@ -1051,7 +1051,7 @@ window.PROJECTS = {
    "section": "social",
    "kind": "image",
    "drive": "1KiijRtMy3arXhHaKB6MXriWqSHhiu0o7",
-   "title": "Sham El Nessim",
+   "title": "SAG — Sham El Nessim",
    "client": "Occasion",
    "year": 2024,
    "type": "Occasion"
@@ -1060,7 +1060,7 @@ window.PROJECTS = {
    "section": "social",
    "kind": "image",
    "drive": "1Y5kiDU7Vkg8uMMmaUOSFsSQm1_5zcu8k",
-   "title": "10% Offer",
+   "title": "Shawarma Loves Company — 10% Off",
    "client": "Campaign",
    "year": 2024,
    "type": "Campaign"
@@ -1069,7 +1069,7 @@ window.PROJECTS = {
    "section": "social",
    "kind": "image",
    "drive": "1FX5SVsCDW_GO9yizqxcUKimfa3JApQbz",
-   "title": "Ramadan",
+   "title": "Daikin — Ramadan at Home",
    "client": "Occasion",
    "year": 2024,
    "type": "Occasion"
@@ -1098,7 +1098,7 @@ window.PROJECTS = {
    "section": "illustration",
    "kind": "image",
    "drive": "1cr54jjraWo4y1Qz2Kh-lagWYjrMWuftP",
-   "title": "Character 01",
+   "title": "The Owl Keeper — Character Design",
    "client": "ITI",
    "year": 2023,
    "type": "Characters"
@@ -1107,7 +1107,7 @@ window.PROJECTS = {
    "section": "illustration",
    "kind": "image",
    "drive": "1cNFSJfcu9Yoa0a5Lqi3ZHgx7qSJFuWwh",
-   "title": "Character 02",
+   "title": "The Owl Keeper — Alternate Design",
    "client": "ITI",
    "year": 2023,
    "type": "Characters"
@@ -1116,7 +1116,7 @@ window.PROJECTS = {
    "section": "illustration",
    "kind": "image",
    "drive": "1F9z55Q5QfSjOeuKj9bp7-2Hjnie9ulls",
-   "title": "Style Frame — CT",
+   "title": "Storm Over the Cliffs — Style Frame",
    "client": "ITI",
    "year": 2023,
    "type": "Style frame"
@@ -1125,7 +1125,7 @@ window.PROJECTS = {
    "section": "illustration",
    "kind": "image",
    "drive": "14oXEcnKg83aPn_ftJLtfpZX_b8f-oq-b",
-   "title": "Style Frame",
+   "title": "Storm Over the Cliffs — Line Sketch",
    "client": "ITI",
    "year": 2023,
    "type": "Style frame"
@@ -1153,7 +1153,7 @@ window.PROJECTS = {
    "section": "illustration",
    "kind": "image",
    "drive": "18HtJqJHVsoGkzbOyt32dui0e4iN1gP1g",
-   "title": "Environment Thumbnails",
+   "title": "Where the Sword Rests — Thumbnails",
    "client": "ITI",
    "year": 2023,
    "type": "Environment"
@@ -1162,7 +1162,7 @@ window.PROJECTS = {
    "section": "illustration",
    "kind": "image",
    "drive": "1G2rLwaXuKuFUI_Iva8iggvOFQgM92EOJ",
-   "title": "Storyboard",
+   "title": "Mary Anning — Storyboard",
    "client": "ITI",
    "year": 2023,
    "type": "Storyboard"
@@ -1190,7 +1190,7 @@ window.PROJECTS = {
    "section": "illustration",
    "kind": "image",
    "drive": "11FQxmaUXD26hZ0jzxqsy3JV2geu-ucnW",
-   "title": "Illustration 12",
+   "title": "The Ful Cart — عربية الفول",
    "client": "Personal",
    "year": 2023,
    "type": "Illustration"
