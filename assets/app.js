@@ -19,9 +19,6 @@ const openUrl=it=>it.url||(it.vimeo?`https://vimeo.com/${encodeURIComponent(vime
 const pad=n=>String(n).padStart(2,'0');
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^(https:\/\/|assets\/|#)/.test(u||'')?u:'#';
-/* industry of a work: its own "ind", else the first group whose "match" word is in its client or title */
-const IND=(P.industries||[]).map(g=>({key:g.key,label:g.label,re:new RegExp('\\b('+g.match.map(m=>m.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')\\b','i')}));
-const indOf=it=>it.ind||(IND.find(g=>g.re.test((it.client||'')+' '+it.title))||{}).key||'';
 /* share link per work: /w/<slug> (pages made by scripts/share.py — keep the two slug rules the same) */
 const slugify=t=>String(t||'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,60).replace(/-+$/,'');
 const SLUG=new Map();{const used=new Set();P.items.forEach((it,i)=>{let s=slugify(it.title)||'work-'+(i+1);if(used.has(s))s=s+'-'+it.section;let n=2;const b=s;while(used.has(s))s=b+'-'+n++;used.add(s);SLUG.set(it,s)})}
@@ -58,7 +55,7 @@ if(hw&&matchMedia('(min-width:1181px)').matches){
 /* WORK */
 const LIM={wide:mobile?4:10,square:mobile?6:10,doc:mobile?6:8,portrait:mobile?6:10};
 const host=$('#sections'),chap=$('#chapters');
-const flat=[],secs=[];
+const flat=[];
 P.sections.forEach((s,si)=>{
   const items=P.items.filter(i=>i.section===s.key);if(!items.length)return;
   const n=pad(si+1);
@@ -69,7 +66,6 @@ P.sections.forEach((s,si)=>{
   items.forEach((it,i)=>{
     const idx=flat.push(it)-1;
     const a=document.createElement('a');a.className='tile'+(s.layout==='wide'&&i===0?' feat':'');a.href=safeUrl(openUrl(it));a.target='_blank';a.rel='noopener';
-    a.dataset.ind=indOf(it);a.dataset.lim=i>=LIM[s.layout||'wide']?1:'';
     if(i>=LIM[s.layout||'wide'])a.hidden=true;
     const pv=preview(it);
     const cv=cover(it),tb=thumb(cv),feat=s.layout==='wide'&&i===0;
@@ -82,33 +78,14 @@ P.sections.forEach((s,si)=>{
     g.appendChild(a);
   });
   sec.appendChild(g);
-  let m=null;
-  if(items.length>LIM[s.layout||'wide']){m=document.createElement('div');m.className='more';m.innerHTML=`<button class="btn">Show all ${items.length} ↓</button>`;
-    m.firstChild.onclick=()=>{g.querySelectorAll('.tile[hidden]').forEach(t=>{t.hidden=false;io.observe(t)});sec.dataset.open=1;m.remove()};sec.appendChild(m)}
+  if(items.length>LIM[s.layout||'wide']){const m=document.createElement('div');m.className='more';m.innerHTML=`<button class="btn">Show all ${items.length} ↓</button>`;
+    m.firstChild.onclick=()=>{g.querySelectorAll('.tile[hidden]').forEach(t=>{t.hidden=false;io.observe(t)});m.remove()};sec.appendChild(m)}
   host.appendChild(sec);
-  secs.push({sec,g,m,n:items.length,cnt:sec.querySelector('.rhead p b'),link:chap.querySelector(`a[data-k="${s.key}"]`)});
 });
 const so=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const k=e.target.id.slice(2);
   chap.querySelectorAll('a').forEach(a=>{const on=a.dataset.k===k;a.classList.toggle('on',on);if(on&&mobile)chap.scrollTo({left:a.offsetLeft-chap.clientWidth/2+a.clientWidth/2,behavior:'smooth'})})}),{rootMargin:'-40% 0px -55% 0px'});
 document.querySelectorAll('.rsec').forEach(s=>so.observe(s));
 
-/* INDUSTRY FILTER: chips inside the work area; "All" brings back the normal view */
-let curInd='';
-const inds=$('#inds');
-if(inds&&IND.length){
-  const n={};P.items.forEach(it=>{const k=indOf(it);if(k)n[k]=(n[k]||0)+1});
-  const groups=IND.filter(g=>n[g.key]);
-  inds.innerHTML=`<button type="button" class="on" data-k="" aria-pressed="true">All <i>${P.items.length}</i></button>`+groups.map(g=>`<button type="button" data-k="${esc(g.key)}" aria-pressed="false">${esc(g.label)} <i>${n[g.key]}</i></button>`).join('');
-  inds.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dataset.k===curInd)return;curInd=b.dataset.k;
-    inds.querySelectorAll('button').forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});
-    if(mobile)inds.scrollTo({left:b.offsetLeft-inds.clientWidth/2+b.clientWidth/2,behavior:'smooth'});
-    secs.forEach(S=>{let c=0;
-      S.g.querySelectorAll('.tile').forEach(t=>{const show=curInd?t.dataset.ind===curInd:!(t.dataset.lim&&!S.sec.dataset.open);t.hidden=!show;if(show){c++;if(!t.classList.contains('in'))io.observe(t)}});
-      S.sec.hidden=!c;if(S.link)S.link.hidden=!c;if(S.m)S.m.hidden=!!curInd;
-      if(S.cnt){const k=curInd?c:S.n;S.cnt.textContent=`${k} work${k===1?'':'s'}`}});
-    const top=$('#work').getBoundingClientRect().top;if(top<-innerHeight)inds.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
-  });
-}
 
 /* CLIENTS */
 $('#logos').innerHTML=P.clients.map(c=>c.logo?`<div class="logo-cell${c.ink?' ink':''}" title="${esc(c.name)}"><img src="${esc(c.logo)}" alt="${esc(c.name)}" loading="lazy" decoding="async"${c.scale?` data-s="${+c.scale}"`:''}></div>`:`<div class="logo-cell word" title="${esc(c.name)}"><span>${esc(c.name)}</span></div>`).join('');
@@ -137,7 +114,7 @@ function openLB(i){
   lb.classList.add('open');document.body.style.overflow='hidden';
 }
 /* arrows stay inside the section of the open work */
-const step=d=>{if(cur<0)return;const ring=flat.map((it,i)=>i).filter(i=>flat[i].section===flat[cur].section&&flat[i].kind!=='link'&&(!curInd||indOf(flat[i])===curInd));const at=ring.indexOf(cur);if(at<0||ring.length<2)return;openLB(ring[(at+d+ring.length)%ring.length])};
+const step=d=>{if(cur<0)return;const ring=flat.map((it,i)=>i).filter(i=>flat[i].section===flat[cur].section&&flat[i].kind!=='link');const at=ring.indexOf(cur);if(at<0||ring.length<2)return;openLB(ring[(at+d+ring.length)%ring.length])};
 const closeLB=()=>{lb.classList.remove('open','cert');lbm.innerHTML='';document.body.style.overflow=''};
 $('#lbx').onclick=closeLB;$('#lbp').onclick=()=>step(-1);$('#lbn').onclick=()=>step(1);
 lb.addEventListener('click',e=>{if(e.target===lb)closeLB()});
