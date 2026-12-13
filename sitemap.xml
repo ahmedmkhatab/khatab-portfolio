@@ -60,6 +60,7 @@
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/wededris-powder-pukka.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/ksa-prisons-safety.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/behance-mary-anning.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/target-showreel.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1SQ9c2B5tjOnGKje0qcIvGgSCuRWt3MRJ.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/meras-logo.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/rewired-logo.webp</image:loc></image:image>
@@ -362,6 +363,13 @@
       <video:description>General Directorate of Prisons — Safety — Motion infographic · 1:51 · General Directorate of Prisons · KSA. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
       <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/ksa-prisons-safety.mp4</video:content_loc>
       <video:duration>111</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/target-showreel.webp</video:thumbnail_loc>
+      <video:title>Target — Agency Showreel — Ahmed Khatab</video:title>
+      <video:description>Target — Agency Showreel — Motion showreel · Target Digital Solutions. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/target-showreel.mp4</video:content_loc>
+      <video:duration>49</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/meras-logo.webp</video:thumbnail_loc>

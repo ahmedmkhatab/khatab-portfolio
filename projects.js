@@ -622,6 +622,16 @@ window.PROJECTS = {
   {
    "section": "animation",
    "kind": "video",
+   "file": "assets/videos/target-showreel.mp4",
+   "preview": "assets/previews/target-showreel.mp4",
+   "cover": "assets/covers/target-showreel.webp",
+   "title": "Target — Agency Showreel",
+   "client": "Target Digital Solutions",
+   "type": "Motion showreel"
+  },
+  {
+   "section": "animation",
+   "kind": "video",
    "drive": "1SQ9c2B5tjOnGKje0qcIvGgSCuRWt3MRJ",
    "title": "Markaship — Step by Step",
    "client": "Markaship",
