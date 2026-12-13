@@ -645,15 +645,6 @@ window.PROJECTS = {
   },
   {
    "section": "animation",
-   "kind": "video",
-   "drive": "1_xOtSHuC9xVavjYccRzKiJuoSVVmSxCt",
-   "title": "Akady — Sunrela Sun Routine",
-   "client": "Akady",
-   "year": 2025,
-   "type": "Reel"
-  },
-  {
-   "section": "animation",
    "kind": "link",
    "title": "Mary Anning — Case Study",
    "client": "ITI",
@@ -1299,6 +1290,15 @@ window.PROJECTS = {
    "cover": "assets/covers/aldora-salon.webp",
    "title": "Aldora — The Salon",
    "client": "Aldora",
+   "type": "Social motion ad"
+  },
+  {
+   "section": "social",
+   "kind": "video",
+   "drive": "1_xOtSHuC9xVavjYccRzKiJuoSVVmSxCt",
+   "title": "Akady — Sunrela Sun Routine",
+   "client": "Akady",
+   "year": 2025,
    "type": "Social motion ad"
   },
   {
