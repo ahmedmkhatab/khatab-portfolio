@@ -1507,6 +1507,7 @@ window.PROJECTS = {
   },
   {
    "name": "Fitova",
+   "ind": ["Beauty & fashion"],
    "logo": "assets/logos/fitova.webp",
    "ar": 2.187
   },
@@ -1518,11 +1519,13 @@ window.PROJECTS = {
   },
   {
    "name": "SAGmatics",
+   "ind": ["Automotive & EV"],
    "logo": "assets/logos/sagmatecs.webp",
    "ar": 4.211
   },
   {
    "name": "Mohamed Abdel Maaboud",
+   "ind": ["Education"],
    "logo": "assets/logos/abdel-maaboud.webp",
    "scale": 1.15,
    "ar": 1.499
