@@ -157,6 +157,15 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
+   "drive": "1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5",
+   "title": "Al-Mouled Al-Nabawy",
+   "client": "Target",
+   "year": 2025,
+   "type": "AI film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
    "file": "assets/videos/samy-salem-sweet-story.mp4",
    "preview": "assets/previews/samy-salem-sweet-story.mp4",
    "cover": "assets/covers/samy-salem-sweet-story.webp",
@@ -340,15 +349,6 @@ window.PROJECTS = {
    "client": "Target Digital Solutions",
    "type": "AI film",
    "pos": "50% 40%"
-  },
-  {
-   "section": "films",
-   "kind": "video",
-   "drive": "1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5",
-   "title": "Al-Mouled Al-Nabawy",
-   "client": "Target",
-   "year": 2025,
-   "type": "AI film"
   },
   {
    "section": "films",
@@ -998,6 +998,15 @@ window.PROJECTS = {
      "src": "assets/work/samy-salem-mawlid/38.webp"
     }
    ]
+  },
+  {
+   "section": "brand",
+   "kind": "image",
+   "img": "assets/work/samy-salem-rollup/rollup.webp",
+   "cover": "assets/covers/samy-salem-rollup.webp",
+   "title": "Samy Salem — Event Roll-up · رول أب",
+   "client": "Samy Salem",
+   "type": "Print · roll-up banner"
   },
   {
    "section": "brand",
