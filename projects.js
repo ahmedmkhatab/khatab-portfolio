@@ -10,6 +10,8 @@
    and assets/previews/<id>.mp4 (silent hover preview) for videos.
    Clients: add { "name": "...", "logo": "assets/logos/<file>.webp" } to "clients"
    (logo optional — a transparent PNG; make one with python3 scripts/logos.py <image> <name>).
+   About-section industry tags: "clientIndustries" lists which clients pop up under each tag
+   (names must match "clients" exactly; they show in the same order as the clients section).
    Optional per item: "cover": "assets/covers/custom.webp", "latest": true (shown in the top bar as LATEST WORK)
    ===================================================================== */
 window.PROJECTS = {
@@ -1196,6 +1198,19 @@ window.PROJECTS = {
    "type": "Illustration"
   }
  ],
+ "clientIndustries": {
+  "Healthcare & charity": ["Egyptian Cure Bank", "Al-Baqiyat Al-Salihat", "Cure Bank For Kids", "Together For Better Life", "Forsa Hayah Foundation", "Shiny Smile Dental Clinic", "24 Clinic"],
+  "Banking": ["Egyptian Cure Bank", "Cure Bank For Kids"],
+  "Automotive & EV": ["Toyota", "AMTC", "Go Green — Go Electric", "Alienz — EV Hub", "SAG — Salama Automotive Group"],
+  "Energy & logistics": ["Cooperation Petroleum", "Maersk", "TPS Zambia", "Markaship"],
+  "Government": ["General Directorate of Prisons — KSA", "Egyptian Society for Industrial Development"],
+  "Real estate": ["Meras Developments", "Elaf Developments", "Future Commercial Center", "RPC Contracting", "Three Corners Contracting", "Aubusson Design", "Lem Contracting"],
+  "Food & hospitality": ["ISL Catering", "Arabiata Kuwait", "Zabehaty · Oasis Livestock", "Bardalis Resto Cafe", "Just Koshari", "Açaí Vibes", "Samy Salem", "T Break", "Cairo Gourmet", "Mood — Where Rome Meets the Nile", "Palestine Drinks", "Baroon", "Abo El Seed"],
+  "Retail & FMCG": ["SIPES · SI-TECH", "Markaship", "Areej Furniture", "Up Towels", "Shrubs — Creative Woodenwork", "Aldora", "Qaid"],
+  "Beauty & fashion": ["Maqam Al Oud", "EGY Silver", "Akady", "Bella", "Aura", "Coral", "Wed Edris Perfume"],
+  "Education": ["Happy Home Academy", "Prime L&D", "Rewired to Grow"],
+  "Events": ["Saudi Sport Show", "IRTH Award", "4Sure Events"]
+ },
  "clients": [
   {
    "name": "Egyptian Cure Bank",
