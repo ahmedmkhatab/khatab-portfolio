@@ -146,6 +146,17 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
+   "file": "assets/videos/zabehaty-rutab-season.mp4",
+   "preview": "assets/previews/zabehaty-rutab-season.mp4",
+   "cover": "assets/covers/zabehaty-rutab-season.webp",
+   "pos": "50% 55%",
+   "title": "Zabehaty — Rutab Season · موسم الرطب يجمعنا",
+   "client": "Zabehaty · Oasis Livestock",
+   "type": "AI commercial"
+  },
+  {
+   "section": "films",
+   "kind": "video",
    "drive": "1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5",
    "title": "Al-Mouled Al-Nabawy",
    "client": "Target",
@@ -357,6 +368,51 @@ window.PROJECTS = {
    "client": "ITI",
    "year": 2025,
    "type": "2D animation"
+  },
+  {
+   "section": "animation",
+   "kind": "video",
+   "file": "assets/videos/zabehaty-eid-al-adha.mp4",
+   "preview": "assets/previews/zabehaty-eid-al-adha.mp4",
+   "cover": "assets/covers/zabehaty-eid-al-adha.webp",
+   "pos": "50% 40%",
+   "title": "Zabehaty — Eid Al-Adha · عيد الأضحى",
+   "client": "Zabehaty · Oasis Livestock",
+   "type": "2D motion film"
+  },
+  {
+   "section": "animation",
+   "kind": "video",
+   "file": "assets/videos/zabehaty-bokhaled-promo.mp4",
+   "preview": "assets/previews/zabehaty-bokhaled.mp4",
+   "cover": "assets/covers/zabehaty-bokhaled.webp",
+   "pos": "50% 32%",
+   "title": "Bo Khaled & Falfoul — بو خالد وفلفول",
+   "client": "Zabehaty · Oasis Livestock",
+   "year": 2026,
+   "type": "Ramadan 2D series",
+   "episodes": [
+    {
+     "label": "Promo",
+     "file": "assets/videos/zabehaty-bokhaled-promo.mp4"
+    },
+    {
+     "label": "Episode 2",
+     "file": "assets/videos/zabehaty-bokhaled-ep2.mp4"
+    },
+    {
+     "label": "Episode 3",
+     "file": "assets/videos/zabehaty-bokhaled-ep3.mp4"
+    },
+    {
+     "label": "Episode 4",
+     "file": "assets/videos/zabehaty-bokhaled-ep4.mp4"
+    },
+    {
+     "label": "Episode 7",
+     "file": "assets/videos/zabehaty-bokhaled-ep7.mp4"
+    }
+   ]
   },
   {
    "section": "animation",
@@ -617,6 +673,16 @@ window.PROJECTS = {
   },
   {
    "section": "brand",
+   "kind": "video",
+   "file": "assets/videos/rewired-branding-motion.mp4",
+   "preview": "assets/previews/rewired-branding-motion.mp4",
+   "cover": "assets/covers/rewired-branding-motion.webp",
+   "title": "Rewired to Grow — Branding Motion",
+   "client": "Rewired to Grow",
+   "type": "Branding motion"
+  },
+  {
+   "section": "brand",
    "kind": "pdf",
    "drive": "1dz8fG3Vqp8yFsmx8-b2UTPENq0_sIo_K",
    "title": "Bella",
@@ -813,6 +879,32 @@ window.PROJECTS = {
   {
    "section": "social",
    "kind": "video",
+   "file": "assets/videos/baqiyat-ooh-onsite.mp4",
+   "preview": "assets/previews/baqiyat-ooh.mp4",
+   "cover": "assets/covers/baqiyat-ooh.webp",
+   "title": "We Are the Support — إحنا السند",
+   "client": "Al-Baqiyat Al-Salihat",
+   "year": 2026,
+   "type": "Ramadan OOH campaign · motion",
+   "episodes": [
+    {
+     "label": "On the street",
+     "file": "assets/videos/baqiyat-ooh-onsite.mp4"
+    },
+    {
+     "label": "Bridge screen",
+     "file": "assets/videos/baqiyat-ooh-bridge.mp4"
+    },
+    {
+     "label": "Vertical screen",
+     "file": "assets/videos/baqiyat-ooh-vertical.mp4"
+    }
+   ],
+   "epsWord": "screens"
+  },
+  {
+   "section": "social",
+   "kind": "video",
    "file": "assets/videos/wededris-aura.mp4",
    "preview": "assets/previews/wededris-aura.mp4",
    "cover": "assets/covers/wededris-aura.webp",
@@ -858,6 +950,56 @@ window.PROJECTS = {
    "cover": "assets/covers/arabiata-om-ali.webp",
    "title": "Arabiata — Om Ali",
    "client": "Arabiata Kuwait",
+   "type": "Social motion ad"
+  },
+  {
+   "section": "social",
+   "kind": "video",
+   "file": "assets/videos/arabiata-reel-rice-pot.mp4",
+   "preview": "assets/previews/arabiata-reel-rice-pot.mp4",
+   "cover": "assets/covers/arabiata-reel-rice-pot.webp",
+   "title": "Arabiata — From the Pot",
+   "client": "Arabiata Kuwait",
+   "type": "Social motion ad"
+  },
+  {
+   "section": "social",
+   "kind": "video",
+   "file": "assets/videos/arabiata-reel-healthy-life.mp4",
+   "preview": "assets/previews/arabiata-reel-healthy-life.mp4",
+   "cover": "assets/covers/arabiata-reel-healthy-life.webp",
+   "title": "Arabiata — Choose a Healthy Life · اختار حياة هيلثي",
+   "client": "Arabiata Kuwait",
+   "type": "Social motion ad"
+  },
+  {
+   "section": "social",
+   "kind": "video",
+   "file": "assets/videos/arabiata-reel-game-night.mp4",
+   "preview": "assets/previews/arabiata-reel-game-night.mp4",
+   "cover": "assets/covers/arabiata-reel-game-night.webp",
+   "title": "Arabiata — Game Night",
+   "client": "Arabiata Kuwait",
+   "type": "Social motion ad"
+  },
+  {
+   "section": "social",
+   "kind": "video",
+   "file": "assets/videos/tbreak-offers.mp4",
+   "preview": "assets/previews/tbreak-offers.mp4",
+   "cover": "assets/covers/tbreak-offers.webp",
+   "title": "T Break — Two Deals",
+   "client": "T Break",
+   "type": "Social motion ad"
+  },
+  {
+   "section": "social",
+   "kind": "video",
+   "file": "assets/videos/tbreak-surprise-wheel.mp4",
+   "preview": "assets/previews/tbreak-surprise-wheel.mp4",
+   "cover": "assets/covers/tbreak-surprise-wheel.webp",
+   "title": "T Break — Surprise Offers Wheel",
+   "client": "T Break",
    "type": "Social motion ad"
   },
   {

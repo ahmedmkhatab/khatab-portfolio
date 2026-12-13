@@ -69,7 +69,7 @@ P.sections.forEach((s,si)=>{
     if(i>=LIM[s.layout||'wide'])a.hidden=true;
     const pv=preview(it);
     const cv=cover(it),tb=thumb(cv),feat=s.layout==='wide'&&i===0;
-    a.innerHTML=`<div class="th"><img src="${esc(cv)}"${tb!==cv&&!feat?` srcset="${esc(tb)} 480w, ${esc(cv)} 1000w" sizes="${SIZES[s.layout||'wide']}"`:''} alt="${esc([it.title,it.type,it.client&&('for '+it.client)].filter(Boolean).join(' — ')+' — by Ahmed Khatab')}"${it.pos?` style="object-position:${esc(it.pos)}"`:''} loading="lazy" decoding="async" referrerpolicy="no-referrer">${it.views&&it.views[1]?`<img class="alt" src="assets/covers/${esc(it.views[1].drive)}.webp" alt="" loading="lazy" decoding="async"><span class="views">${it.views.map(v=>esc(v.label)).join(' · ')}</span>`:''}${pv&&hover?`<video muted loop playsinline preload="none" data-src="${esc(pv)}"></video>`:''}<span class="no">${pad(i+1)}</span>${it.badge?`<span class="badge">★ ${esc(it.badge)}</span>`:''}<span class="kind">${it.kind==='video'?'▶':it.kind==='link'?'↗':'⤢'}</span></div>
+    a.innerHTML=`<div class="th"><img src="${esc(cv)}"${tb!==cv&&!feat?` srcset="${esc(tb)} 480w, ${esc(cv)} 1000w" sizes="${SIZES[s.layout||'wide']}"`:''} alt="${esc([it.title,it.type,it.client&&('for '+it.client)].filter(Boolean).join(' — ')+' — by Ahmed Khatab')}"${it.pos?` style="object-position:${esc(it.pos)}"`:''} loading="lazy" decoding="async" referrerpolicy="no-referrer">${it.episodes?`<span class="views">${it.episodes.length} ${esc(it.epsWord||'episodes')}</span>`:''}${it.views&&it.views[1]?`<img class="alt" src="assets/covers/${esc(it.views[1].drive)}.webp" alt="" loading="lazy" decoding="async"><span class="views">${it.views.map(v=>esc(v.label)).join(' · ')}</span>`:''}${pv&&hover?`<video muted loop playsinline preload="none" data-src="${esc(pv)}"></video>`:''}<span class="no">${pad(i+1)}</span>${it.badge?`<span class="badge">★ ${esc(it.badge)}</span>`:''}<span class="kind">${it.kind==='video'?'▶':it.kind==='link'?'↗':'⤢'}</span></div>
       <div class="meta"><h4>${esc(it.title)}</h4><p>${[it.client,it.type,it.year].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('')}</p></div>`;
     if(it.kind!=='link')a.addEventListener('click',e=>{e.preventDefault();openLB(idx)});
     if(pv&&hover){const v=a.querySelector('video');
@@ -132,6 +132,10 @@ function openLB(i){
     :webkitBlocksDrive?`<a class="lb-ext" href="${esc(openUrl(it))}" target="_blank" rel="noopener"><img src="${esc(cover(it))}" alt="${esc(it.title)}"><span class="lb-play"><b>▶</b><span class="mono">Watch on Google Drive ↗</span></span></a>`
     :`<iframe src="https://drive.google.com/file/d/${it.drive}/preview" allow="autoplay; fullscreen" allowfullscreen title="${esc(it.title)}"></iframe>`;
   {const im=lbm.querySelector('img');if(im)im.addEventListener('error',()=>{im.src=cover(it)},{once:true})}
+  if(it.episodes&&it.episodes.length>1){const bar=document.createElement('div');bar.className='lb-views lb-eps';
+    bar.innerHTML=it.episodes.map((v,k)=>`<button type="button" data-k="${k}"${k?'':' class="on"'}>${esc(v.label)}</button>`).join('');
+    bar.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=lbm.querySelector('video');if(!v)return;
+      v.src=it.episodes[+b.dataset.k].file;v.play().catch(()=>{});bar.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b))});lbm.appendChild(bar)}
   if(it.views&&it.views.length>1){const bar=document.createElement('div');bar.className='lb-views';
     bar.innerHTML=it.views.map((v,k)=>`<button type="button" data-k="${k}"${k?'':' class="on"'}>${esc(v.label)}</button>`).join('');
     bar.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=it.views[+b.dataset.k],im=lbm.querySelector('img');

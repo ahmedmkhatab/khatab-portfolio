@@ -15,6 +15,7 @@
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/toyota-amtc-ramadan.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-eid.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-the-painters.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/zabehaty-rutab-season.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1XsBFF00qW43cvGJ9c4iSGC8aSKrz9QcK.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1KVTijNcoLZk-cO7To7wFBEBO0TsY_Ga1.webp</image:loc></image:image>
@@ -39,6 +40,8 @@
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1ydoatblcigs6GxQ4ce65TEpGo_zzsA01.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1fVn13tamynP0aJTHTk3I07_72pTV5faX.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1IirLahZ3pLg44drZM4zzmi34vRxncRYV.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/zabehaty-eid-al-adha.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/zabehaty-bokhaled.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/cbk-missing-piece.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/cbk-7esba.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/wededris-powder-pukka.webp</image:loc></image:image>
@@ -63,6 +66,7 @@
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/eighty-four-logo.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/maqam-branding.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/markaship-branding.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/rewired-branding-motion.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1dz8fG3Vqp8yFsmx8-b2UTPENq0_sIo_K.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1WZwt0djofVVYV0AfFVS9AcycrVbwXoOA.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1slgHTTnHLgk2k7gJkvNnO9EibgF7Thgo.webp</image:loc></image:image>
@@ -84,11 +88,17 @@
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/behance-otaku.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/behance-gem.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/behance-nova.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/baqiyat-ooh.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/wededris-aura.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sag-royal-club.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/go-green-ev.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/aldora-salon.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/arabiata-om-ali.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/arabiata-reel-rice-pot.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/arabiata-reel-healthy-life.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/arabiata-reel-game-night.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/tbreak-offers.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/tbreak-surprise-wheel.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-painters.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1Rp0pK61UTCTznzXGOCZi51938vU7nlzE.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/19D30mkKlYUUgMtdhFfWLvXjJGe9p-3Hz.webp</image:loc></image:image>
@@ -167,6 +177,27 @@
       <video:description>SIPES — The Painters — AI commercial · 0:39 · SIPES. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
       <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sipes-the-painters.mp4</video:content_loc>
       <video:duration>39</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/zabehaty-rutab-season.webp</video:thumbnail_loc>
+      <video:title>Zabehaty — Rutab Season · موسم الرطب يجمعنا — Ahmed Khatab</video:title>
+      <video:description>Zabehaty — Rutab Season · موسم الرطب يجمعنا — AI commercial · Zabehaty · Oasis Livestock. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/zabehaty-rutab-season.mp4</video:content_loc>
+      <video:duration>59</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/zabehaty-eid-al-adha.webp</video:thumbnail_loc>
+      <video:title>Zabehaty — Eid Al-Adha · عيد الأضحى — Ahmed Khatab</video:title>
+      <video:description>Zabehaty — Eid Al-Adha · عيد الأضحى — 2D motion film · Zabehaty · Oasis Livestock. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/zabehaty-eid-al-adha.mp4</video:content_loc>
+      <video:duration>91</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/zabehaty-bokhaled.webp</video:thumbnail_loc>
+      <video:title>Bo Khaled &amp; Falfoul — بو خالد وفلفول — Ahmed Khatab</video:title>
+      <video:description>Bo Khaled &amp; Falfoul — بو خالد وفلفول — Ramadan 2D series · Zabehaty · Oasis Livestock. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/zabehaty-bokhaled-promo.mp4</video:content_loc>
+      <video:duration>30</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/cbk-missing-piece.webp</video:thumbnail_loc>
@@ -323,6 +354,20 @@
       <video:duration>29</video:duration>
     </video:video>
     <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/rewired-branding-motion.webp</video:thumbnail_loc>
+      <video:title>Rewired to Grow — Branding Motion — Ahmed Khatab</video:title>
+      <video:description>Rewired to Grow — Branding Motion — Branding motion · Rewired to Grow. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/rewired-branding-motion.mp4</video:content_loc>
+      <video:duration>21</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/baqiyat-ooh.webp</video:thumbnail_loc>
+      <video:title>We Are the Support — إحنا السند — Ahmed Khatab</video:title>
+      <video:description>We Are the Support — إحنا السند — Ramadan OOH campaign · motion · Al-Baqiyat Al-Salihat. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/baqiyat-ooh-onsite.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/wededris-aura.webp</video:thumbnail_loc>
       <video:title>Wed Edris — Aura — Ahmed Khatab</video:title>
       <video:description>Wed Edris — Aura — Social motion ad · Wed Edris Perfume. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
@@ -356,6 +401,41 @@
       <video:description>Arabiata — Om Ali — Social motion ad · Arabiata Kuwait. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
       <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/arabiata-om-ali.mp4</video:content_loc>
       <video:duration>12</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/arabiata-reel-rice-pot.webp</video:thumbnail_loc>
+      <video:title>Arabiata — From the Pot — Ahmed Khatab</video:title>
+      <video:description>Arabiata — From the Pot — Social motion ad · Arabiata Kuwait. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/arabiata-reel-rice-pot.mp4</video:content_loc>
+      <video:duration>16</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/arabiata-reel-healthy-life.webp</video:thumbnail_loc>
+      <video:title>Arabiata — Choose a Healthy Life · اختار حياة هيلثي — Ahmed Khatab</video:title>
+      <video:description>Arabiata — Choose a Healthy Life · اختار حياة هيلثي — Social motion ad · Arabiata Kuwait. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/arabiata-reel-healthy-life.mp4</video:content_loc>
+      <video:duration>21</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/arabiata-reel-game-night.webp</video:thumbnail_loc>
+      <video:title>Arabiata — Game Night — Ahmed Khatab</video:title>
+      <video:description>Arabiata — Game Night — Social motion ad · Arabiata Kuwait. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/arabiata-reel-game-night.mp4</video:content_loc>
+      <video:duration>22</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/tbreak-offers.webp</video:thumbnail_loc>
+      <video:title>T Break — Two Deals — Ahmed Khatab</video:title>
+      <video:description>T Break — Two Deals — Social motion ad · T Break. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/tbreak-offers.mp4</video:content_loc>
+      <video:duration>28</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/tbreak-surprise-wheel.webp</video:thumbnail_loc>
+      <video:title>T Break — Surprise Offers Wheel — Ahmed Khatab</video:title>
+      <video:description>T Break — Surprise Offers Wheel — Social motion ad · T Break. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/tbreak-surprise-wheel.mp4</video:content_loc>
+      <video:duration>20</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-painters.webp</video:thumbnail_loc>
