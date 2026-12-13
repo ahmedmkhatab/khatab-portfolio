@@ -461,24 +461,6 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
-   "drive": "1FLqn4Kn1_wDmflHn1Wv_uX4Gwhtkh7p2",
-   "title": "Markaship — Shop from Turkey & Europe",
-   "client": "Markaship",
-   "year": 2025,
-   "type": "Reel"
-  },
-  {
-   "section": "films",
-   "kind": "video",
-   "drive": "1SQ9c2B5tjOnGKje0qcIvGgSCuRWt3MRJ",
-   "title": "Markaship — Step by Step",
-   "client": "Markaship",
-   "year": 2025,
-   "type": "Explainer"
-  },
-  {
-   "section": "films",
-   "kind": "video",
    "drive": "1Z3JwSPRnBYE7LVMIVyHVpg9FfNWVyggI",
    "title": "Arabiata — Don't Overthink It",
    "client": "Arabiata Kuwait",
@@ -511,15 +493,6 @@ window.PROJECTS = {
    "client": "Aldora",
    "year": 2025,
    "type": "Motion video"
-  },
-  {
-   "section": "films",
-   "kind": "video",
-   "drive": "1W95A_rbFrf7PG4EZbSWxvqanrC-wHpZ6",
-   "title": "FTTH",
-   "client": "Telecom",
-   "year": 2025,
-   "type": "Explainer"
   },
   {
    "section": "films",
@@ -645,6 +618,15 @@ window.PROJECTS = {
    "url": "https://www.behance.net/gallery/187473771/Mary-Anning-_-",
    "cover": "assets/covers/behance-mary-anning.webp",
    "pos": "50% 40%"
+  },
+  {
+   "section": "animation",
+   "kind": "video",
+   "drive": "1SQ9c2B5tjOnGKje0qcIvGgSCuRWt3MRJ",
+   "title": "Markaship — Step by Step",
+   "client": "Markaship",
+   "year": 2025,
+   "type": "Explainer"
   },
   {
    "section": "logo",
@@ -2149,6 +2131,14 @@ window.PROJECTS = {
    ],
    "logo": "assets/logos/areej.webp",
    "ar": 2.059
+  },
+  {
+   "name": "Daikin",
+   "ind": [
+    "Retail & FMCG"
+   ],
+   "logo": "assets/logos/daikin.webp",
+   "ar": 3.602
   },
   {
    "name": "Shiny Smile Dental Clinic",
