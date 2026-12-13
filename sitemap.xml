@@ -58,6 +58,9 @@
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1fzxIkj2pfbazGXIcgnu5Ax0b_5qzi7_Z.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1p7pngi_QO7v1BDumUhuRPyZZrg2Fe91r.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1WxKL15uMLU9W_74IuyEddz-i2I5IzLpD.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sevecen-logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/ashtar-logo.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/eighty-four-logo.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/maqam-branding.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/markaship-branding.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1dz8fG3Vqp8yFsmx8-b2UTPENq0_sIo_K.webp</image:loc></image:image>
@@ -282,6 +285,27 @@
       <video:title>Target Zone — Ahmed Khatab</video:title>
       <video:description>Target Zone — Logo motion · Target Zone. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
       <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/target-zone-logo.mp4</video:content_loc>
+      <video:duration>6</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/sevecen-logo.webp</video:thumbnail_loc>
+      <video:title>Sevecen Toys — Ahmed Khatab</video:title>
+      <video:description>Sevecen Toys — Logo motion · Sevecen Toys. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sevecen-logo.mp4</video:content_loc>
+      <video:duration>5</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/ashtar-logo.webp</video:thumbnail_loc>
+      <video:title>Ashtar Resto Cafe — Ahmed Khatab</video:title>
+      <video:description>Ashtar Resto Cafe — Logo motion · Ashtar Resto Cafe. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/ashtar-logo.mp4</video:content_loc>
+      <video:duration>5</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/eighty-four-logo.webp</video:thumbnail_loc>
+      <video:title>Eighty Four Kitchen — Ahmed Khatab</video:title>
+      <video:description>Eighty Four Kitchen — Logo motion · Eighty Four Kitchen. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/eighty-four-logo.mp4</video:content_loc>
       <video:duration>6</video:duration>
     </video:video>
     <video:video>

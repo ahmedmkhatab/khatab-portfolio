@@ -567,6 +567,33 @@ window.PROJECTS = {
    "type": "Logo motion"
   },
   {
+   "section": "logo",
+   "kind": "video",
+   "file": "assets/videos/sevecen-logo.mp4",
+   "cover": "assets/covers/sevecen-logo.webp",
+   "title": "Sevecen Toys",
+   "client": "Sevecen Toys",
+   "type": "Logo motion"
+  },
+  {
+   "section": "logo",
+   "kind": "video",
+   "file": "assets/videos/ashtar-logo.mp4",
+   "cover": "assets/covers/ashtar-logo.webp",
+   "title": "Ashtar Resto Cafe",
+   "client": "Ashtar Resto Cafe",
+   "type": "Logo motion"
+  },
+  {
+   "section": "logo",
+   "kind": "video",
+   "file": "assets/videos/eighty-four-logo.mp4",
+   "cover": "assets/covers/eighty-four-logo.webp",
+   "title": "Eighty Four Kitchen",
+   "client": "Eighty Four Kitchen",
+   "type": "Logo motion"
+  },
+  {
    "section": "brand",
    "kind": "video",
    "file": "assets/videos/maqam-branding.mp4",
@@ -1202,41 +1229,53 @@ window.PROJECTS = {
  "clients": [
   {
    "name": "Egyptian Cure Bank",
-   "ind": ["Healthcare & charity"],
+   "ind": [
+    "Healthcare & charity"
+   ],
    "logo": "assets/logos/ecb.webp",
    "scale": 1.3,
    "ar": 1.532
   },
   {
    "name": "Al-Baqiyat Al-Salihat",
-   "ind": ["Healthcare & charity"],
+   "ind": [
+    "Healthcare & charity"
+   ],
    "logo": "assets/logos/baqiyat.webp",
    "scale": 1.2,
    "ar": 1.739
   },
   {
    "name": "Cure Bank For Kids",
-   "ind": ["Healthcare & charity"],
+   "ind": [
+    "Healthcare & charity"
+   ],
    "logo": "assets/logos/cbk.webp",
    "scale": 1.15,
    "ar": 1.497
   },
   {
    "name": "SIPES · SI-TECH",
-   "ind": ["Retail & FMCG"],
+   "ind": [
+    "Retail & FMCG"
+   ],
    "logo": "assets/logos/sipes.webp",
    "scale": 1.1,
    "ar": 1.662
   },
   {
    "name": "Cooperation Petroleum",
-   "ind": ["Energy & logistics"],
+   "ind": [
+    "Energy & logistics"
+   ],
    "logo": "assets/logos/cpc.webp",
    "ar": 1.816
   },
   {
    "name": "Maersk",
-   "ind": ["Energy & logistics"],
+   "ind": [
+    "Energy & logistics"
+   ],
    "logo": "assets/logos/maersk.webp",
    "ar": 3.972
   },
@@ -1247,185 +1286,262 @@ window.PROJECTS = {
   },
   {
    "name": "Toyota",
-   "ind": ["Automotive & EV"],
+   "ind": [
+    "Automotive & EV"
+   ],
    "logo": "assets/logos/toyota.webp",
    "ar": 1.368
   },
   {
    "name": "AMTC",
-   "ind": ["Automotive & EV"],
+   "ind": [
+    "Automotive & EV"
+   ],
    "logo": "assets/logos/amtc.webp",
    "ar": 2.887
   },
   {
    "name": "Go Green — Go Electric",
-   "ind": ["Automotive & EV"],
+   "ind": [
+    "Automotive & EV"
+   ],
    "logo": "assets/logos/go-green.webp",
    "ar": 1.362
   },
   {
    "name": "Alienz — EV Hub",
-   "ind": ["Automotive & EV"],
+   "ind": [
+    "Automotive & EV"
+   ],
    "logo": "assets/logos/alienz.webp",
    "ar": 1.107
   },
   {
    "name": "General Directorate of Prisons — KSA",
-   "ind": ["Government"],
+   "ind": [
+    "Government"
+   ],
    "logo": "assets/logos/saudi-prisons.webp",
    "ar": 0.965,
    "scale": 1.3
   },
   {
+   "name": "Ministry of Municipalities and Housing — KSA",
+   "ind": [
+    "Government"
+   ],
+   "logo": "assets/logos/momah.webp",
+   "ar": 1.485
+  },
+  {
+   "name": "Qassim Region Municipality",
+   "ind": [
+    "Government"
+   ],
+   "logo": "assets/logos/qassim-amana.webp",
+   "ar": 1.21
+  },
+  {
    "name": "Saudi Sport Show",
-   "ind": ["Events"],
+   "ind": [
+    "Events"
+   ],
    "logo": "assets/logos/saudi-sport-show.webp",
    "ar": 1.798
   },
   {
    "name": "TPS Zambia",
-   "ind": ["Energy & logistics"],
+   "ind": [
+    "Energy & logistics"
+   ],
    "logo": "assets/logos/tps-zambia.webp",
    "ar": 1.321
   },
   {
    "name": "Maqam Al Oud",
-   "ind": ["Beauty & fashion"],
+   "ind": [
+    "Beauty & fashion"
+   ],
    "logo": "assets/logos/maqam.webp",
    "ar": 0.455
   },
   {
    "name": "Together For Better Life",
-   "ind": ["Healthcare & charity"],
+   "ind": [
+    "Healthcare & charity"
+   ],
    "logo": "assets/logos/tfbl.webp",
    "ar": 1.335
   },
   {
    "name": "Forsa Hayah Foundation",
-   "ind": ["Healthcare & charity"],
+   "ind": [
+    "Healthcare & charity"
+   ],
    "logo": "assets/logos/forsa-hayah.webp",
    "ar": 0.819
   },
   {
    "name": "IRTH Award",
-   "ind": ["Events"],
+   "ind": [
+    "Events"
+   ],
    "logo": "assets/logos/irth.webp",
    "ar": 0.82
   },
   {
    "name": "Egyptian Society for Industrial Development",
-   "ind": ["Government"],
+   "ind": [
+    "Government"
+   ],
    "logo": "assets/logos/esid.webp",
    "ar": 0.809
   },
   {
    "name": "Markaship",
-   "ind": ["Energy & logistics", "Retail & FMCG"],
+   "ind": [
+    "Energy & logistics",
+    "Retail & FMCG"
+   ],
    "logo": "assets/logos/markaship.webp",
    "ar": 2.5
   },
   {
    "name": "ISL Catering",
-   "ind": ["Food & hospitality"],
+   "ind": [
+    "Food & hospitality"
+   ],
    "logo": "assets/logos/isl.webp",
    "ar": 1.016
   },
   {
    "name": "SAG — Salama Automotive Group",
-   "ind": ["Automotive & EV"],
+   "ind": [
+    "Automotive & EV"
+   ],
    "logo": "assets/logos/sag.webp",
-   "ar": 0.659
+   "ar": 0.645
   },
   {
    "name": "EGY Silver",
-   "ind": ["Beauty & fashion"],
+   "ind": [
+    "Beauty & fashion"
+   ],
    "logo": "assets/logos/egy-silver.webp",
    "ar": 1.938
   },
   {
    "name": "Meras Developments",
-   "ind": ["Real estate"],
+   "ind": [
+    "Real estate"
+   ],
    "logo": "assets/logos/meras.webp",
    "ar": 2.295
   },
   {
    "name": "Elaf Developments",
-   "ind": ["Real estate"],
+   "ind": [
+    "Real estate"
+   ],
    "logo": "assets/logos/elaf.webp",
    "ar": 1.11
   },
   {
    "name": "Arabiata Kuwait",
-   "ind": ["Food & hospitality"],
+   "ind": [
+    "Food & hospitality"
+   ],
    "logo": "assets/logos/arabiata.webp",
    "ar": 2.839
   },
   {
    "name": "Zabehaty · Oasis Livestock",
-   "ind": ["Food & hospitality"],
+   "ind": [
+    "Food & hospitality"
+   ],
    "logo": "assets/logos/zabehaty.webp",
    "ar": 0.998,
    "scale": 1.3
   },
   {
    "name": "Bardalis Resto Cafe",
-   "ind": ["Food & hospitality"],
+   "ind": [
+    "Food & hospitality"
+   ],
    "logo": "assets/logos/bardalis.webp",
    "ar": 0.981
   },
   {
    "name": "Just Koshari",
-   "ind": ["Food & hospitality"],
+   "ind": [
+    "Food & hospitality"
+   ],
    "logo": "assets/logos/just-koshari.webp",
    "ar": 1.0,
    "scale": 1.3
   },
   {
    "name": "Açaí Vibes",
-   "ind": ["Food & hospitality"],
+   "ind": [
+    "Food & hospitality"
+   ],
    "logo": "assets/logos/acai-vibes.webp",
    "ar": 1.439
   },
   {
    "name": "Samy Salem",
-   "ind": ["Food & hospitality"],
+   "ind": [
+    "Food & hospitality"
+   ],
    "logo": "assets/logos/samy-salem.webp",
    "ar": 4.0
   },
   {
    "name": "Akady",
-   "ind": ["Beauty & fashion"],
+   "ind": [
+    "Beauty & fashion"
+   ],
    "logo": "assets/logos/akady.webp",
    "ar": 0.78
   },
   {
    "name": "T Break",
-   "ind": ["Food & hospitality"],
+   "ind": [
+    "Food & hospitality"
+   ],
    "logo": "assets/logos/t-break.webp",
    "scale": 1.3,
    "ar": 0.736
   },
   {
    "name": "Future Commercial Center",
-   "ind": ["Real estate"],
+   "ind": [
+    "Real estate"
+   ],
    "logo": "assets/logos/fcc.webp",
    "ar": 4.828
   },
   {
    "name": "RPC Contracting",
-   "ind": ["Real estate"],
+   "ind": [
+    "Real estate"
+   ],
    "logo": "assets/logos/rpc.webp",
    "ar": 2.814
   },
   {
    "name": "Three Corners Contracting",
-   "ind": ["Real estate"],
+   "ind": [
+    "Real estate"
+   ],
    "logo": "assets/logos/three-corners.webp",
    "ar": 1.773
   },
   {
    "name": "Prime L&D",
-   "ind": ["Education"],
+   "ind": [
+    "Education"
+   ],
    "logo": "assets/logos/prime-ld.webp",
    "ar": 3.657
   },
@@ -1436,49 +1552,65 @@ window.PROJECTS = {
   },
   {
    "name": "Happy Home Academy",
-   "ind": ["Education"],
+   "ind": [
+    "Education"
+   ],
    "logo": "assets/logos/happy-home.webp",
    "ar": 0.859
   },
   {
    "name": "Cairo Gourmet",
-   "ind": ["Food & hospitality"],
+   "ind": [
+    "Food & hospitality"
+   ],
    "logo": "assets/logos/cairo-gourmet.webp",
    "ar": 1.25
   },
   {
    "name": "Mood — Where Rome Meets the Nile",
-   "ind": ["Food & hospitality"],
+   "ind": [
+    "Food & hospitality"
+   ],
    "logo": "assets/logos/mood.webp",
    "ar": 2.642
   },
   {
    "name": "Rewired to Grow",
-   "ind": ["Education"],
+   "ind": [
+    "Education"
+   ],
    "logo": "assets/logos/rewired.webp",
    "ar": 3.111
   },
   {
    "name": "Areej Furniture",
-   "ind": ["Retail & FMCG"],
+   "ind": [
+    "Retail & FMCG"
+   ],
    "logo": "assets/logos/areej.webp",
    "ar": 2.059
   },
   {
    "name": "Shiny Smile Dental Clinic",
-   "ind": ["Healthcare & charity"],
+   "ind": [
+    "Healthcare & charity"
+   ],
    "logo": "assets/logos/shiny-smile.webp",
    "ar": 1.019
   },
   {
    "name": "Padel Zero",
-   "ind": ["Sports"],
+   "ind": [
+    "Sports"
+   ],
    "logo": "assets/logos/padel-zero.webp",
    "ar": 1.834
   },
   {
    "name": "Up Towels",
-   "ind": ["Retail & FMCG"],
+   "ind": [
+    "Retail & FMCG"
+   ],
    "logo": "assets/logos/up-towels.webp",
    "ar": 1.252
   },
@@ -1489,52 +1621,68 @@ window.PROJECTS = {
   },
   {
    "name": "PAT",
-   "ind": ["Beauty & fashion"],
+   "ind": [
+    "Beauty & fashion"
+   ],
    "logo": "assets/logos/pat.webp",
    "ar": 0.88
   },
   {
    "name": "Shrubs — Creative Woodenwork",
-   "ind": ["Retail & FMCG"],
+   "ind": [
+    "Retail & FMCG"
+   ],
    "logo": "assets/logos/shrubs.webp",
    "ar": 0.825
   },
   {
    "name": "Aubusson Design",
-   "ind": ["Real estate"],
+   "ind": [
+    "Real estate"
+   ],
    "logo": "assets/logos/aubusson.webp",
    "ar": 1.505
   },
   {
    "name": "Fitova",
-   "ind": ["Beauty & fashion"],
+   "ind": [
+    "Beauty & fashion"
+   ],
    "logo": "assets/logos/fitova.webp",
    "ar": 2.187
   },
   {
    "name": "Palestine Drinks",
-   "ind": ["Food & hospitality"],
+   "ind": [
+    "Food & hospitality"
+   ],
    "logo": "assets/logos/palestine-cola.webp",
    "ar": 2.623
   },
   {
    "name": "SAGmatics",
-   "ind": ["Automotive & EV"],
+   "ind": [
+    "Automotive & EV"
+   ],
    "logo": "assets/logos/sagmatecs.webp",
    "ar": 4.211
   },
   {
    "name": "Mohamed Abdel Maaboud",
-   "ind": ["Education"],
+   "ind": [
+    "Education"
+   ],
    "logo": "assets/logos/abdel-maaboud.webp",
    "scale": 1.15,
    "ar": 1.499
   },
   {
    "name": "Lem Contracting",
-   "ind": ["Real estate"],
+   "ind": [
+    "Real estate"
+   ],
    "logo": "assets/logos/lem.webp",
-   "ar": 1.236
+   "ar": 1.058
   },
   {
    "name": "Scale",
@@ -1548,49 +1696,65 @@ window.PROJECTS = {
   },
   {
    "name": "Baroon",
-   "ind": ["Food & hospitality"],
+   "ind": [
+    "Food & hospitality"
+   ],
    "logo": "assets/logos/baroon.webp",
    "ar": 2.882
   },
   {
    "name": "24 Clinic",
-   "ind": ["Healthcare & charity"],
+   "ind": [
+    "Healthcare & charity"
+   ],
    "logo": "assets/logos/24-clinic.webp",
    "ar": 4.48
   },
   {
    "name": "4Sure Events",
-   "ind": ["Events"],
+   "ind": [
+    "Events"
+   ],
    "logo": "assets/logos/4sure.webp",
    "ar": 2.039
   },
   {
    "name": "Aldora",
-   "ind": ["Retail & FMCG"],
+   "ind": [
+    "Retail & FMCG"
+   ],
    "logo": "assets/logos/aldora.webp",
    "ar": 4.638
   },
   {
    "name": "Qaid",
-   "ind": ["Retail & FMCG"],
+   "ind": [
+    "Retail & FMCG"
+   ],
    "logo": "assets/logos/qaid.webp",
    "ar": 2.188
   },
   {
    "name": "Abo El Seed",
-   "ind": ["Food & hospitality"],
+   "ind": [
+    "Food & hospitality"
+   ],
    "logo": "assets/logos/abo-el-seed.webp",
    "ar": 0.859
   },
   {
    "name": "Valore",
-   "ind": ["Beauty & fashion"],
+   "ind": [
+    "Beauty & fashion"
+   ],
    "logo": "assets/logos/valore.webp",
    "ar": 1.0
   },
   {
    "name": "Bella",
-   "ind": ["Beauty & fashion"],
+   "ind": [
+    "Beauty & fashion"
+   ],
    "logo": "assets/logos/bella.webp",
    "ar": 2.617
   },
@@ -1601,21 +1765,27 @@ window.PROJECTS = {
   },
   {
    "name": "Aura",
-   "ind": ["Beauty & fashion"],
+   "ind": [
+    "Beauty & fashion"
+   ],
    "logo": "assets/logos/aura.webp",
    "scale": 0.85,
    "ar": 2.557
   },
   {
    "name": "Coral",
-   "ind": ["Beauty & fashion"],
+   "ind": [
+    "Beauty & fashion"
+   ],
    "logo": "assets/logos/coral.webp",
    "scale": 0.85,
    "ar": 2.902
   },
   {
    "name": "Wed Edris Perfume",
-   "ind": ["Beauty & fashion"],
+   "ind": [
+    "Beauty & fashion"
+   ],
    "logo": "assets/logos/wed-edris.webp",
    "ar": 1.011
   },
@@ -1623,6 +1793,72 @@ window.PROJECTS = {
    "name": "POA — Piece of Art",
    "logo": "assets/logos/poa.webp",
    "ar": 0.874
+  },
+  {
+   "name": "Tiryadh Charitable Association",
+   "ind": [
+    "Healthcare & charity"
+   ],
+   "logo": "assets/logos/tiryadh.webp",
+   "ar": 3.123
+  },
+  {
+   "name": "Made in Egypt Gate",
+   "ind": [
+    "Retail & FMCG"
+   ],
+   "logo": "assets/logos/made-in-egypt-gate.webp",
+   "ar": 1.0
+  },
+  {
+   "name": "KICE Construction Equipment",
+   "ind": [
+    "Real estate"
+   ],
+   "logo": "assets/logos/kice.webp",
+   "ar": 0.975
+  },
+  {
+   "name": "Sukoon Al Mabani Real Estate",
+   "ind": [
+    "Real estate"
+   ],
+   "logo": "assets/logos/sukoon.webp",
+   "ar": 1.049
+  },
+  {
+   "name": "Nexus Alliance Solutions",
+   "logo": "assets/logos/nexus.webp",
+   "ar": 3.153
+  },
+  {
+   "name": "Abstract",
+   "logo": "assets/logos/abstract.webp",
+   "ar": 1.633
+  },
+  {
+   "name": "Sevecen Toys",
+   "ind": [
+    "Retail & FMCG"
+   ],
+   "logo": "assets/logos/sevecen.webp",
+   "ar": 1.067
+  },
+  {
+   "name": "Ashtar Resto Cafe",
+   "ind": [
+    "Food & hospitality"
+   ],
+   "logo": "assets/logos/ashtar.webp",
+   "ar": 1.538
+  },
+  {
+   "name": "Eighty Four Kitchen",
+   "ind": [
+    "Food & hospitality"
+   ],
+   "logo": "assets/logos/eighty-four.webp",
+   "ar": 1.702
   }
  ]
 };
