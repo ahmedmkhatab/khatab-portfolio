@@ -103,6 +103,48 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
+   "file": "assets/videos/rcrc-full.mp4",
+   "preview": "assets/previews/rcrc.mp4",
+   "cover": "assets/covers/rcrc.webp",
+   "title": "Riyadh, Then & Now — Royal Commission for Riyadh City",
+   "client": "Royal Commission for Riyadh City · Whizz Film",
+   "year": 2026,
+   "type": "AI film sequences · music video",
+   "episodes": [
+    {
+     "label": "Full reel",
+     "file": "assets/videos/rcrc-full.mp4"
+    },
+    {
+     "label": "Camel Caravan",
+     "file": "assets/videos/rcrc-caravan.mp4"
+    },
+    {
+     "label": "The Eye & the Door",
+     "file": "assets/videos/rcrc-eye.mp4"
+    },
+    {
+     "label": "Old vs. Young",
+     "file": "assets/videos/rcrc-matchcut.mp4"
+    },
+    {
+     "label": "Wadi Hanifa",
+     "file": "assets/videos/rcrc-wadi.mp4"
+    },
+    {
+     "label": "King Salman Park",
+     "file": "assets/videos/rcrc-park.mp4"
+    },
+    {
+     "label": "Map Expand",
+     "file": "assets/videos/rcrc-map.mp4"
+    }
+   ],
+   "epsWord": "sequences"
+  },
+  {
+   "section": "films",
+   "kind": "video",
    "file": "assets/videos/tfbl-sadaqa-doors.mp4",
    "preview": "assets/previews/tfbl-sadaqa-doors.mp4",
    "cover": "assets/covers/tfbl-sadaqa-doors.webp",
@@ -602,6 +644,38 @@ window.PROJECTS = {
   {
    "section": "animation",
    "kind": "video",
+   "file": "assets/videos/maqam-branding.mp4",
+   "preview": "assets/previews/maqam-branding.mp4",
+   "cover": "assets/covers/maqam-branding.webp",
+   "title": "Maqam Al Oud — Award-winning Branding",
+   "client": "Maqam Al Oud · Target",
+   "year": 2026,
+   "type": "Branding & packaging"
+  },
+  {
+   "section": "animation",
+   "kind": "video",
+   "file": "assets/videos/markaship-branding.mp4",
+   "preview": "assets/previews/markaship-branding.mp4",
+   "cover": "assets/covers/markaship-branding.webp",
+   "title": "Markaship — Branding Motion",
+   "client": "Markaship · Target",
+   "year": 2026,
+   "type": "Branding motion"
+  },
+  {
+   "section": "animation",
+   "kind": "video",
+   "file": "assets/videos/rewired-branding-motion.mp4",
+   "preview": "assets/previews/rewired-branding-motion.mp4",
+   "cover": "assets/covers/rewired-branding-motion.webp",
+   "title": "Rewired to Grow — Branding Motion",
+   "client": "Rewired to Grow",
+   "type": "Branding motion"
+  },
+  {
+   "section": "animation",
+   "kind": "video",
    "file": "assets/videos/cbk-missing-piece.mp4",
    "preview": "assets/previews/cbk-missing-piece.mp4",
    "cover": "assets/covers/cbk-missing-piece.webp",
@@ -1006,38 +1080,6 @@ window.PROJECTS = {
      "src": "assets/work/samy-salem-mawlid/38.webp"
     }
    ]
-  },
-  {
-   "section": "brand",
-   "kind": "video",
-   "file": "assets/videos/maqam-branding.mp4",
-   "preview": "assets/previews/maqam-branding.mp4",
-   "cover": "assets/covers/maqam-branding.webp",
-   "title": "Maqam Al Oud — Award-winning Branding",
-   "client": "Maqam Al Oud · Target",
-   "year": 2026,
-   "type": "Branding & packaging"
-  },
-  {
-   "section": "brand",
-   "kind": "video",
-   "file": "assets/videos/markaship-branding.mp4",
-   "preview": "assets/previews/markaship-branding.mp4",
-   "cover": "assets/covers/markaship-branding.webp",
-   "title": "Markaship — Branding Motion",
-   "client": "Markaship · Target",
-   "year": 2026,
-   "type": "Branding motion"
-  },
-  {
-   "section": "brand",
-   "kind": "video",
-   "file": "assets/videos/rewired-branding-motion.mp4",
-   "preview": "assets/previews/rewired-branding-motion.mp4",
-   "cover": "assets/covers/rewired-branding-motion.webp",
-   "title": "Rewired to Grow — Branding Motion",
-   "client": "Rewired to Grow",
-   "type": "Branding motion"
   },
   {
    "section": "brand",
@@ -1929,6 +1971,15 @@ window.PROJECTS = {
    "scale": 1.1
   },
   {
+   "name": "Royal Commission for Riyadh City",
+   "ind": [
+    "Government"
+   ],
+   "logo": "assets/logos/rcrc.webp",
+   "ar": 1.214,
+   "scale": 1.15
+  },
+  {
    "name": "Saudi Sport Show",
    "ind": [
     "Events"
@@ -1990,6 +2041,11 @@ window.PROJECTS = {
    "logo": "assets/logos/damascus-records.webp",
    "ar": 1.0,
    "scale": 1.3
+  },
+  {
+   "name": "Whizz Film",
+   "logo": "assets/logos/whizz-film.webp",
+   "ar": 1.988
   },
   {
    "name": "Egyptian Society for Industrial Development",
