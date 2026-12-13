@@ -2045,7 +2045,7 @@ window.PROJECTS = {
   {
    "name": "Whizz Film",
    "logo": "assets/logos/whizz-film.webp",
-   "ar": 1.988
+   "ar": 2.645
   },
   {
    "name": "Egyptian Society for Industrial Development",
@@ -2278,7 +2278,7 @@ window.PROJECTS = {
     "Food & hospitality"
    ],
    "logo": "assets/logos/eighty-four.webp",
-   "ar": 1.702
+   "ar": 2.213
   },
   {
    "name": "Ashtar Resto Cafe",
