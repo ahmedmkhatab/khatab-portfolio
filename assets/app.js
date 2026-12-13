@@ -101,7 +101,8 @@ function openLB(i){
   $('#lbt').textContent=it.title;$('#lbmeta').textContent=[it.client,it.type,it.year].filter(Boolean).join(' · ');$('#lbo').href=safeUrl(openUrl(it));$('#lbo').style.display=(it.file&&!it.url)?'none':'';$('#lbo').textContent=it.url&&/behance/.test(it.url)?'Case study on Behance ↗':'Open original ↗';
   lb.classList.add('open');document.body.style.overflow='hidden';
 }
-const step=d=>{if(cur<0)return;let j=cur;do{j=(j+d+flat.length)%flat.length}while(flat[j].kind==='link'&&j!==cur);openLB(j)};
+/* arrows stay inside the section of the open work */
+const step=d=>{if(cur<0)return;const ring=flat.map((it,i)=>i).filter(i=>flat[i].section===flat[cur].section&&flat[i].kind!=='link');const at=ring.indexOf(cur);if(at<0||ring.length<2)return;openLB(ring[(at+d+ring.length)%ring.length])};
 const closeLB=()=>{lb.classList.remove('open','cert');lbm.innerHTML='';document.body.style.overflow=''};
 $('#lbx').onclick=closeLB;$('#lbp').onclick=()=>step(-1);$('#lbn').onclick=()=>step(1);
 lb.addEventListener('click',e=>{if(e.target===lb)closeLB()});
@@ -139,7 +140,7 @@ onT();tp.onclick=()=>scrollTo({top:0,behavior:reduce?'auto':'smooth'});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
   const b=e.target.querySelector('b[data-to]');
   if(b&&!b.done&&!b.dataset.plain){b.done=1;const to=+b.dataset.to,suf=b.dataset.suf||'',t0=performance.now();
-    const f=t=>{const k=Math.min(1,(t-t0)/1400),v=Math.round(to*(1-Math.pow(1-k,3)));b.innerHTML=v+(suf?`<em>${suf}</em>`:'');if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+    const f=t=>{const k=Math.max(0,Math.min(1,(t-t0)/1400)),v=Math.round(to*(1-Math.pow(1-k,3)));b.innerHTML=v+(suf?`<em>${suf}</em>`:'');if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
   io.unobserve(e.target)}),{threshold:.12});
 document.querySelectorAll('.rv,.tile:not([hidden])').forEach(el=>io.observe(el));
 

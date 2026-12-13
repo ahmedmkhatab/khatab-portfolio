@@ -93,7 +93,7 @@ window.PROJECTS = {
    "title": "El Leila El Kebira — Al-Mawlid Al-Nabawi",
    "client": "Target Digital Solutions",
    "year": 2026,
-   "type": "AI film · AI video generation & type animation",
+   "type": "AI film · type animation",
    "badge": "Award-winning",
    "embed": "https://www-ccv.adobe.io/v1/player/ccv/6BhQUMAByUM/embed?api_key=behance1&bgcolor=%23000000"
   },
