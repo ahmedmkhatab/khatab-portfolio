@@ -1200,7 +1200,6 @@ window.PROJECTS = {
  ],
  "clientIndustries": {
   "Healthcare & charity": ["Egyptian Cure Bank", "Al-Baqiyat Al-Salihat", "Cure Bank For Kids", "Together For Better Life", "Forsa Hayah Foundation", "Shiny Smile Dental Clinic", "24 Clinic"],
-  "Banking": [],
   "Automotive & EV": ["Toyota", "AMTC", "Go Green — Go Electric", "Alienz — EV Hub", "SAG — Salama Automotive Group"],
   "Energy & logistics": ["Cooperation Petroleum", "Maersk", "TPS Zambia", "Markaship"],
   "Government": ["General Directorate of Prisons — KSA", "Egyptian Society for Industrial Development"],
