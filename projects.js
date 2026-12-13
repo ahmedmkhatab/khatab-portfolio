@@ -157,6 +157,183 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
+   "file": "assets/videos/samy-salem-sweet-story.mp4",
+   "preview": "assets/previews/samy-salem-sweet-story.mp4",
+   "cover": "assets/covers/samy-salem-sweet-story.webp",
+   "title": "Samy Salem — A Sweet Story from Port Said · حكاية حلوة من بورسعيد",
+   "client": "Samy Salem",
+   "type": "AI brand film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/samy-salem-basbosa.mp4",
+   "preview": "assets/previews/samy-salem-basbosa.mp4",
+   "cover": "assets/covers/samy-salem-basbosa.webp",
+   "title": "Samy Salem — The Basbosa Story · أحلى بسبوسة",
+   "client": "Samy Salem",
+   "type": "AI origin-story film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/samy-salem-cassata.mp4",
+   "preview": "assets/previews/samy-salem-cassata.mp4",
+   "cover": "assets/covers/samy-salem-cassata.webp",
+   "title": "Samy Salem — Cassata · كاساتا",
+   "client": "Samy Salem",
+   "type": "AI origin-story film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/samy-salem-mangia-una.mp4",
+   "preview": "assets/previews/samy-salem-mangia-una.mp4",
+   "cover": "assets/covers/samy-salem-mangia-una.webp",
+   "title": "Samy Salem — Mangia Una · منجاونا",
+   "client": "Samy Salem",
+   "type": "AI film",
+   "episodes": [
+    {
+     "label": "Mangia Una",
+     "file": "assets/videos/samy-salem-mangia-una.mp4"
+    },
+    {
+     "label": "Mangia Una 2026",
+     "file": "assets/videos/samy-salem-mangia-una-2026.mp4"
+    }
+   ],
+   "epsWord": "films",
+   "pos": "50% 45%"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/baqiyat-father.mp4",
+   "preview": "assets/previews/baqiyat-father.mp4",
+   "cover": "assets/covers/baqiyat-father.webp",
+   "title": "Al-Baqiyat — A Father’s Worry",
+   "client": "Al-Baqiyat Al-Salihat",
+   "type": "AI cause film",
+   "pos": "50% 22%"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/baqiyat-mother-night.mp4",
+   "preview": "assets/previews/baqiyat-mother-night.mp4",
+   "cover": "assets/covers/baqiyat-mother-night.webp",
+   "title": "Al-Baqiyat — The Long Night",
+   "client": "Al-Baqiyat Al-Salihat",
+   "type": "AI cause film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/baqiyat-dar-abi-w-omi.mp4",
+   "preview": "assets/previews/baqiyat-dar-abi-w-omi.mp4",
+   "cover": "assets/covers/baqiyat-dar-abi-w-omi.webp",
+   "title": "Al-Baqiyat — Dar Abi w Omi · دار أبي وأمي",
+   "client": "Al-Baqiyat Al-Salihat",
+   "type": "AI cause film",
+   "pos": "50% 35%"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/ecb-treatment-closer.mp4",
+   "preview": "assets/previews/ecb-treatment-closer.mp4",
+   "cover": "assets/covers/ecb-treatment-closer.webp",
+   "title": "Egyptian Cure Bank — Treatment Is Closer · العلاج بقى أقرب",
+   "client": "Egyptian Cure Bank",
+   "type": "AI cause film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/tfbl-ramadan-ad.mp4",
+   "preview": "assets/previews/tfbl-ramadan-ad.mp4",
+   "cover": "assets/covers/tfbl-ramadan-ad.webp",
+   "title": "Together For Better Life — Ramadan",
+   "client": "Together For Better Life",
+   "type": "AI cause film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/tfbl-omnia.mp4",
+   "preview": "assets/previews/tfbl-omnia.mp4",
+   "cover": "assets/covers/tfbl-omnia.webp",
+   "title": "Together For Better Life — Omnia’s Story · حكاية أمنية",
+   "client": "Together For Better Life",
+   "type": "AI cause film",
+   "pos": "50% 30%"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/made-in-egypt-gate-platform.mp4",
+   "preview": "assets/previews/made-in-egypt-gate-platform.mp4",
+   "cover": "assets/covers/made-in-egypt-gate-platform.webp",
+   "title": "Made in Egypt Gate — Your Gateway to Egyptian Industry",
+   "client": "Made in Egypt Gate",
+   "type": "Platform film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/esid-industry.mp4",
+   "preview": "assets/previews/esid-industry.mp4",
+   "cover": "assets/covers/esid-industry.webp",
+   "title": "ESID — Connecting Industry with Opportunity",
+   "client": "Egyptian Society for Industrial Development",
+   "type": "AI corporate film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/abstract-real-estate.mp4",
+   "preview": "assets/previews/abstract-real-estate.mp4",
+   "cover": "assets/covers/abstract-real-estate.webp",
+   "title": "Abstract — Revealing the Essence",
+   "client": "Abstract",
+   "type": "AI real-estate film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/sag-black-friday.mp4",
+   "preview": "assets/previews/sag-black-friday.mp4",
+   "cover": "assets/covers/sag-black-friday.webp",
+   "title": "SAG × MG — Black Friday Race",
+   "client": "SAG",
+   "type": "AI commercial"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/cpc-one-extra.mp4",
+   "preview": "assets/previews/cpc-one-extra.mp4",
+   "cover": "assets/covers/cpc-one-extra.webp",
+   "title": "CPC — One Extra Motor Oil",
+   "client": "Cooperation Petroleum",
+   "type": "AI commercial",
+   "pos": "50% 55%"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/target-new-year.mp4",
+   "preview": "assets/previews/target-new-year.mp4",
+   "cover": "assets/covers/target-new-year.webp",
+   "title": "Target — Happy New Year",
+   "client": "Target Digital Solutions",
+   "type": "AI film",
+   "pos": "50% 40%"
+  },
+  {
+   "section": "films",
+   "kind": "video",
    "drive": "1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5",
    "title": "Al-Mouled Al-Nabawy",
    "client": "Target",

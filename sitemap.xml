@@ -16,6 +16,22 @@
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-eid.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-the-painters.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/zabehaty-rutab-season.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/samy-salem-sweet-story.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/samy-salem-basbosa.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/samy-salem-cassata.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/samy-salem-mangia-una.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/baqiyat-father.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/baqiyat-mother-night.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/baqiyat-dar-abi-w-omi.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/ecb-treatment-closer.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/tfbl-ramadan-ad.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/tfbl-omnia.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/made-in-egypt-gate-platform.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/esid-industry.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/abstract-real-estate.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sag-black-friday.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/cpc-one-extra.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/target-new-year.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1XsBFF00qW43cvGJ9c4iSGC8aSKrz9QcK.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1KVTijNcoLZk-cO7To7wFBEBO0TsY_Ga1.webp</image:loc></image:image>
@@ -185,6 +201,118 @@
       <video:description>Zabehaty — Rutab Season · موسم الرطب يجمعنا — AI commercial · Zabehaty · Oasis Livestock. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
       <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/zabehaty-rutab-season.mp4</video:content_loc>
       <video:duration>59</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/samy-salem-sweet-story.webp</video:thumbnail_loc>
+      <video:title>Samy Salem — A Sweet Story from Port Said · حكاية حلوة من بورسعيد — Ahmed Khatab</video:title>
+      <video:description>Samy Salem — A Sweet Story from Port Said · حكاية حلوة من بورسعيد — AI brand film · Samy Salem. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/samy-salem-sweet-story.mp4</video:content_loc>
+      <video:duration>117</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/samy-salem-basbosa.webp</video:thumbnail_loc>
+      <video:title>Samy Salem — The Basbosa Story · أحلى بسبوسة — Ahmed Khatab</video:title>
+      <video:description>Samy Salem — The Basbosa Story · أحلى بسبوسة — AI origin-story film · Samy Salem. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/samy-salem-basbosa.mp4</video:content_loc>
+      <video:duration>84</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/samy-salem-cassata.webp</video:thumbnail_loc>
+      <video:title>Samy Salem — Cassata · كاساتا — Ahmed Khatab</video:title>
+      <video:description>Samy Salem — Cassata · كاساتا — AI origin-story film · Samy Salem. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/samy-salem-cassata.mp4</video:content_loc>
+      <video:duration>83</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/samy-salem-mangia-una.webp</video:thumbnail_loc>
+      <video:title>Samy Salem — Mangia Una · منجاونا — Ahmed Khatab</video:title>
+      <video:description>Samy Salem — Mangia Una · منجاونا — AI film · Samy Salem. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/samy-salem-mangia-una.mp4</video:content_loc>
+      <video:duration>60</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/baqiyat-father.webp</video:thumbnail_loc>
+      <video:title>Al-Baqiyat — A Father’s Worry — Ahmed Khatab</video:title>
+      <video:description>Al-Baqiyat — A Father’s Worry — AI cause film · Al-Baqiyat Al-Salihat. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/baqiyat-father.mp4</video:content_loc>
+      <video:duration>84</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/baqiyat-mother-night.webp</video:thumbnail_loc>
+      <video:title>Al-Baqiyat — The Long Night — Ahmed Khatab</video:title>
+      <video:description>Al-Baqiyat — The Long Night — AI cause film · Al-Baqiyat Al-Salihat. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/baqiyat-mother-night.mp4</video:content_loc>
+      <video:duration>45</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/baqiyat-dar-abi-w-omi.webp</video:thumbnail_loc>
+      <video:title>Al-Baqiyat — Dar Abi w Omi · دار أبي وأمي — Ahmed Khatab</video:title>
+      <video:description>Al-Baqiyat — Dar Abi w Omi · دار أبي وأمي — AI cause film · Al-Baqiyat Al-Salihat. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/baqiyat-dar-abi-w-omi.mp4</video:content_loc>
+      <video:duration>41</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/ecb-treatment-closer.webp</video:thumbnail_loc>
+      <video:title>Egyptian Cure Bank — Treatment Is Closer · العلاج بقى أقرب — Ahmed Khatab</video:title>
+      <video:description>Egyptian Cure Bank — Treatment Is Closer · العلاج بقى أقرب — AI cause film · Egyptian Cure Bank. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/ecb-treatment-closer.mp4</video:content_loc>
+      <video:duration>84</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/tfbl-ramadan-ad.webp</video:thumbnail_loc>
+      <video:title>Together For Better Life — Ramadan — Ahmed Khatab</video:title>
+      <video:description>Together For Better Life — Ramadan — AI cause film · Together For Better Life. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/tfbl-ramadan-ad.mp4</video:content_loc>
+      <video:duration>71</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/tfbl-omnia.webp</video:thumbnail_loc>
+      <video:title>Together For Better Life — Omnia’s Story · حكاية أمنية — Ahmed Khatab</video:title>
+      <video:description>Together For Better Life — Omnia’s Story · حكاية أمنية — AI cause film · Together For Better Life. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/tfbl-omnia.mp4</video:content_loc>
+      <video:duration>58</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/made-in-egypt-gate-platform.webp</video:thumbnail_loc>
+      <video:title>Made in Egypt Gate — Your Gateway to Egyptian Industry — Ahmed Khatab</video:title>
+      <video:description>Made in Egypt Gate — Your Gateway to Egyptian Industry — Platform film · Made in Egypt Gate. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/made-in-egypt-gate-platform.mp4</video:content_loc>
+      <video:duration>98</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/esid-industry.webp</video:thumbnail_loc>
+      <video:title>ESID — Connecting Industry with Opportunity — Ahmed Khatab</video:title>
+      <video:description>ESID — Connecting Industry with Opportunity — AI corporate film · Egyptian Society for Industrial Development. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/esid-industry.mp4</video:content_loc>
+      <video:duration>82</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/abstract-real-estate.webp</video:thumbnail_loc>
+      <video:title>Abstract — Revealing the Essence — Ahmed Khatab</video:title>
+      <video:description>Abstract — Revealing the Essence — AI real-estate film · Abstract. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/abstract-real-estate.mp4</video:content_loc>
+      <video:duration>61</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/sag-black-friday.webp</video:thumbnail_loc>
+      <video:title>SAG × MG — Black Friday Race — Ahmed Khatab</video:title>
+      <video:description>SAG × MG — Black Friday Race — AI commercial · SAG. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sag-black-friday.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/cpc-one-extra.webp</video:thumbnail_loc>
+      <video:title>CPC — One Extra Motor Oil — Ahmed Khatab</video:title>
+      <video:description>CPC — One Extra Motor Oil — AI commercial · Cooperation Petroleum. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/cpc-one-extra.mp4</video:content_loc>
+      <video:duration>37</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/target-new-year.webp</video:thumbnail_loc>
+      <video:title>Target — Happy New Year — Ahmed Khatab</video:title>
+      <video:description>Target — Happy New Year — AI film · Target Digital Solutions. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/target-new-year.mp4</video:content_loc>
+      <video:duration>42</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/zabehaty-eid-al-adha.webp</video:thumbnail_loc>
