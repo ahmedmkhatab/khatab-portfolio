@@ -1886,7 +1886,7 @@ window.PROJECTS = {
   {
    "name": "Made in Egypt Gate",
    "ind": [
-    "Retail & FMCG"
+    "Government"
    ],
    "logo": "assets/logos/made-in-egypt-gate.webp",
    "ar": 1.0
