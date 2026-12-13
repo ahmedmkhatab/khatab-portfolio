@@ -157,26 +157,6 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
-   "file": "assets/videos/samy-salem-sweet-story.mp4",
-   "preview": "assets/previews/samy-salem-sweet-story.mp4",
-   "cover": "assets/covers/samy-salem-sweet-story.webp",
-   "title": "Samy Salem — A Sweet Story from Port Said · حكاية حلوة من بورسعيد",
-   "client": "Samy Salem",
-   "type": "AI brand film"
-  },
-  {
-   "section": "films",
-   "kind": "video",
-   "file": "assets/videos/samy-salem-basbosa.mp4",
-   "preview": "assets/previews/samy-salem-basbosa.mp4",
-   "cover": "assets/covers/samy-salem-basbosa.webp",
-   "title": "Samy Salem — The Basbosa Story · أحلى بسبوسة",
-   "client": "Samy Salem",
-   "type": "AI origin-story film"
-  },
-  {
-   "section": "films",
-   "kind": "video",
    "drive": "1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5",
    "title": "Al-Mouled Al-Nabawy",
    "client": "Target",
