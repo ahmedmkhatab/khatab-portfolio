@@ -18,6 +18,7 @@
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/zabehaty-rutab-season.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/samy-salem-sweet-story.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/abstract-real-estate.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/samy-salem-basbosa.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/samy-salem-cassata.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/samy-salem-mangia-una.webp</image:loc></image:image>
@@ -29,7 +30,6 @@
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/tfbl-omnia.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/made-in-egypt-gate-platform.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/esid-industry.webp</image:loc></image:image>
-    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/abstract-real-estate.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/mainfold-location-tracking.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sag-black-friday.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/cpc-one-extra.webp</image:loc></image:image>
@@ -212,6 +212,13 @@
       <video:duration>117</video:duration>
     </video:video>
     <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/abstract-real-estate.webp</video:thumbnail_loc>
+      <video:title>Abstract — Revealing the Essence — Ahmed Khatab</video:title>
+      <video:description>Abstract — Revealing the Essence — AI real-estate film · Abstract. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/abstract-real-estate.mp4</video:content_loc>
+      <video:duration>61</video:duration>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/samy-salem-basbosa.webp</video:thumbnail_loc>
       <video:title>Samy Salem — The Basbosa Story · أحلى بسبوسة — Ahmed Khatab</video:title>
       <video:description>Samy Salem — The Basbosa Story · أحلى بسبوسة — AI origin-story film · Samy Salem. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
@@ -287,13 +294,6 @@
       <video:description>ESID — Connecting Industry with Opportunity — AI corporate film · Egyptian Society for Industrial Development. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
       <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/esid-industry.mp4</video:content_loc>
       <video:duration>82</video:duration>
-    </video:video>
-    <video:video>
-      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/abstract-real-estate.webp</video:thumbnail_loc>
-      <video:title>Abstract — Revealing the Essence — Ahmed Khatab</video:title>
-      <video:description>Abstract — Revealing the Essence — AI real-estate film · Abstract. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
-      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/abstract-real-estate.mp4</video:content_loc>
-      <video:duration>61</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/mainfold-location-tracking.webp</video:thumbnail_loc>

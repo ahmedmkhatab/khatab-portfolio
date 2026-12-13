@@ -176,6 +176,16 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
+   "file": "assets/videos/abstract-real-estate.mp4",
+   "preview": "assets/previews/abstract-real-estate.mp4",
+   "cover": "assets/covers/abstract-real-estate.webp",
+   "title": "Abstract — Revealing the Essence",
+   "client": "Abstract",
+   "type": "AI real-estate film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
    "file": "assets/videos/samy-salem-basbosa.mp4",
    "preview": "assets/previews/samy-salem-basbosa.mp4",
    "cover": "assets/covers/samy-salem-basbosa.webp",
@@ -297,16 +307,6 @@ window.PROJECTS = {
    "title": "ESID — Connecting Industry with Opportunity",
    "client": "Egyptian Society for Industrial Development",
    "type": "AI corporate film"
-  },
-  {
-   "section": "films",
-   "kind": "video",
-   "file": "assets/videos/abstract-real-estate.mp4",
-   "preview": "assets/previews/abstract-real-estate.mp4",
-   "cover": "assets/covers/abstract-real-estate.webp",
-   "title": "Abstract — Revealing the Essence",
-   "client": "Abstract",
-   "type": "AI real-estate film"
   },
   {
    "section": "films",
