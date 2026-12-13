@@ -96,9 +96,10 @@ const fit=img=>{const r=img.naturalWidth/img.naturalHeight||1,dn=Math.min(1.12,M
 document.querySelectorAll('.logo-cell img').forEach(img=>img.complete&&img.naturalWidth?fit(img):img.addEventListener('load',()=>fit(img),{once:true}));
 
 /* ABOUT: each industry tag opens its clients, in the same order as the clients section */
-(()=>{const CI=P.clientIndustries,box=$('#indChips'),pop=$('#indPop'),grid=$('#indGrid'),ttl=$('#indTitle'),bx=$('#indX');if(!CI||!box||!pop||!grid)return;
-const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,byName=new Map(P.clients.map(c=>[c.name,c]));
-const list=k=>{const s=new Set(CI[k]||[]);return P.clients.filter(c=>s.has(c.name))};
+(()=>{const box=$('#indChips'),pop=$('#indPop'),grid=$('#indGrid'),ttl=$('#indTitle'),bx=$('#indX');if(!box||!pop||!grid)return;
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* a client shows under a tag when its "ind" in projects.js has the tag's exact text; order = clients section */
+const list=k=>P.clients.filter(c=>[].concat(c.ind||[]).includes(k));
 const chips=[...box.querySelectorAll('span')].filter(sp=>list(sp.textContent.trim()).length);
 chips.forEach(sp=>{sp.dataset.ind=sp.textContent.trim();sp.setAttribute('role','button');sp.tabIndex=0;sp.setAttribute('aria-expanded','false');sp.setAttribute('aria-controls','indPop')});
 const cell=c=>c.logo?`<div class="logo-cell" title="${esc(c.name)}"><img src="${esc(c.logo)}" alt="${esc(c.name)}" decoding="async"${c.scale?` data-s="${+c.scale}"`:''}></div>`:`<div class="logo-cell word" title="${esc(c.name)}"><span>${esc(c.name)}</span></div>`;
