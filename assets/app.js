@@ -114,7 +114,7 @@ function open(k){if(k===cur)return close();const was=cur;cur=k;mark(k);pop.class
   if(!was){fill(k);pop.style.height='0px';void pop.offsetHeight;pop.classList.add('open');grow();enter();return}
   toPx();ttl.classList.add('sw');[...grid.children].forEach(el=>el.classList.add('out'));
   later(()=>{fill(k);ttl.classList.remove('sw');pop.style.height=pop.getBoundingClientRect().height+'px';grow();enter()},240)}
-function close(){if(!cur)return;cur=null;mark(null);toPx();pop.classList.add('closing');pop.classList.remove('open');pop.style.height='0px';
+function close(){if(!cur)return;if(pop.contains(document.activeElement)){const c=chips.find(sp=>sp.dataset.ind===cur);c&&c.focus({preventScroll:true})}cur=null;mark(null);toPx();pop.classList.add('closing');pop.classList.remove('open');pop.style.height='0px';
   later(()=>{grid.innerHTML='';pop.classList.remove('closing')},470)}
 box.addEventListener('click',e=>{const sp=e.target.closest('span[data-ind]');if(sp)open(sp.dataset.ind)});
 box.addEventListener('keydown',e=>{const sp=e.target.closest('span[data-ind]');if(sp&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(sp.dataset.ind)}});
