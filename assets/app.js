@@ -105,7 +105,7 @@ if(inds&&IND.length){
     secs.forEach(S=>{let c=0;
       S.g.querySelectorAll('.tile').forEach(t=>{const show=curInd?t.dataset.ind===curInd:!(t.dataset.lim&&!S.sec.dataset.open);t.hidden=!show;if(show){c++;if(!t.classList.contains('in'))io.observe(t)}});
       S.sec.hidden=!c;if(S.link)S.link.hidden=!c;if(S.m)S.m.hidden=!!curInd;
-      if(S.cnt)S.cnt.textContent=`${curInd?c:S.n} works`});
+      if(S.cnt){const k=curInd?c:S.n;S.cnt.textContent=`${k} work${k===1?'':'s'}`}});
     const top=$('#work').getBoundingClientRect().top;if(top<-innerHeight)inds.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
   });
 }
