@@ -74,7 +74,7 @@ for it in vids:
     d = dur(it["file"])
     v = {"@type": "VideoObject", "name": it["title"], "description": desc(it),
          "thumbnailUrl": SITE + cover(it), "contentUrl": SITE + it["file"],
-         "uploadDate": f"{it.get('year', 2026)}-01-01", "creator": {"@id": SITE + "#person"}}
+         "uploadDate": f"{it.get('year', 2026)}-01-01T12:00:00+02:00", "creator": {"@id": SITE + "#person"}}
     if d:
         v["duration"] = f"PT{d // 60}M{d % 60}S"
     graph.append(v)
@@ -97,6 +97,6 @@ for tag, body in (("VIDEOS", ld), ("INDEX", nos)):
         h = re.sub(re.escape(a) + r".*?" + re.escape(b), lambda m: block, h, flags=re.S)
     else:
         h = h.replace("</head>", block + "\n</head>", 1) if tag == "VIDEOS" else h.replace("</body>", block + "\n</body>", 1)
-h = re.sub(r'"dateModified": "[0-9-]+"', f'"dateModified": "{today}"', h, count=1)
+h = re.sub(r'"dateModified": "[0-9T:+-]+"', f'"dateModified": "{today}T12:00:00+02:00"', h, count=1)
 (ROOT / "index.html").write_text(h)
 print(f"sitemap: {len(seen)} images, {len(vids)} videos · json-ld {len(graph)} videos")
