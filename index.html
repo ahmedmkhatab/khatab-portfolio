@@ -436,9 +436,11 @@ button{font:inherit;color:inherit}
 .svc-row>.svc-go:hover span{transform:translateX(4px)}
 .svc-row:hover>.svc-go{color:var(--gold)}
 @media (hover:hover) and (min-width:821px){.svc-row p{padding-right:170px}}
-@media (hover:none),(max-width:820px){.svc-row>.svc-go{position:relative;top:auto;right:auto;grid-column:2/-1;justify-self:start;opacity:1;transform:none;pointer-events:auto;padding:9px 14px;font-size:.68rem;border:1px solid var(--line);background:transparent}}
+@media (hover:none),(max-width:820px){.svc-row>.svc-go{position:relative;top:auto;right:auto;grid-column:2/-1;justify-self:start;opacity:1;transform:none;pointer-events:auto;padding:9px 14px;font-size:.68rem;border:1px solid var(--line);background:transparent}
+.svc-row:hover>.svc-go,.svc-row:active>.svc-go{transform:none;background:#0d0d0d;border-color:#0d0d0d;color:var(--gold)}}
 
 .svc-row .i{color:var(--gold)}
+.svc-row:hover .i{color:#000}
 .svc-row h3{font:400 clamp(1.8rem,4.2vw,3.8rem)/1 var(--display);text-transform:uppercase}
 .svc-row p{color:var(--soft);font-size:1.02rem;max-width:520px}
 
