@@ -6,6 +6,7 @@ P = json.loads(s[j:s.rstrip().rstrip(';').rindex('}') + 1])
 out = ["# Ahmed Khatab (أحمد خطاب) — Creative Motion Designer & AI Film Maker", "",
  "> Creative motion designer and AI film maker in Cairo, Egypt — Senior Graphic / Motion Designer at Target Digital Solutions, designing professionally since 2018. AI films and commercials, 2D animation, logo motion, branding and packaging for charities, hospitals, banks, energy, real-estate and food brands across Egypt, the Gulf and Africa.", "",
  "- Award: DA 2026 — 1st Place, AI-Assisted Design (Al-Mouled Al-Nabawy, with Target Digital Solutions)",
+ "- Aired: the 30-second spot of the Cure Bank For Kids launch film (بنك شفاء الأطفال) ran as an ad on the Shahid streaming platform.",
  "- Experience: Target Digital Solutions (2023 — now), Freelance (2021 — now), Scale (2018 — 2020). Trained at ITI.",
  "- Tools: After Effects, Premiere Pro, Photoshop, Illustrator, InDesign, Audition, Cinema 4D, Moho, Kling, Seedance, Nano Banana, Magnific, Higgsfield",
  "- Languages: Arabic, English", "",

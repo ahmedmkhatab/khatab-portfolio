@@ -64,9 +64,21 @@ window.PROJECTS = {
    "title": "Cure Bank For Kids — Launch Film",
    "client": "بنك شفاء الأطفال · Cure Bank For Kids",
    "year": 2026,
-   "type": "AI launch film · 2:40",
+   "type": "AI launch film · 2:40 · 30s TV spot on Shahid",
    "latest": true,
-   "pos": "50% 30%"
+   "pos": "50% 30%",
+   "badge": "Aired on Shahid",
+   "episodes": [
+    {
+     "label": "Full film · 2:40",
+     "file": "assets/videos/cbk-launch-film.mp4"
+    },
+    {
+     "label": "30s TV spot · Shahid",
+     "file": "assets/videos/cbk-tv-spot-30s.mp4"
+    }
+   ],
+   "epsWord": "cuts"
   },
   {
    "section": "films",
