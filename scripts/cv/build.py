@@ -11,11 +11,21 @@ def en(x):
     x=str(x or '')
     x=' — '.join(q for q in (' · '.join(r for r in part.split(' · ') if not AR.search(r)) for part in x.split(' — ')) if q)
     return x.strip(' ·—')
+import sys
+sys.path.insert(0, os.path.join(R, '..'))
+import unicodedata, re as _re
+def slugify(x):
+    x = unicodedata.normalize('NFKD', str(x or '').lower())
+    x = ''.join(c for c in x if not 0x300 <= ord(c) <= 0x36F)
+    x = _re.sub(r'[^a-z0-9]+', '-', x).strip('-')
+    return x[:60].rstrip('-')
+SITE='https://khatab-portfolio.vercel.app'
 rows = []
 for sec, n in pick.items():
     for it in [i for i in P['items'] if i['section'] == sec][:n]:
         sub = " · ".join(en(x) for x in [it.get('client'), it.get('type')] if en(x))
-        rows.append(f'<div class="item"><div><h3>{html.escape(en(it["title"]))}</h3><p>{html.escape(sub)}</p></div><span class="y">{it.get("year","")}</span></div>')
+        sl = slugify(it['title']); href = f'{SITE}/w/{sl}' if os.path.exists(os.path.join(R, '../../w', sl + '.html')) else SITE + '/'
+        rows.append(f'<div class="item"><div><h3><a href="{href}">{html.escape(en(it["title"]))} <span class="go">↗</span></a></h3><p>{html.escape(sub)}</p></div><span class="y">{it.get("year","")}</span></div>')
 order = ["Healthcare & charity","Government","Real estate","Energy & logistics","Automotive & EV","Food & hospitality","Retail & FMCG","Beauty & fashion","Education","Events","Sports"]
 d = {}
 for c in P['clients']:
