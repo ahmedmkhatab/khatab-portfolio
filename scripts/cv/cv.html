@@ -1,91 +1,80 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Ahmed Khatab — CV</title>
 <style>
-@font-face{font-family:Inter;src:url(../../assets/fonts/Inter-latin-12.woff2);font-weight:100 900}
 @font-face{font-family:Anton;src:url(../../assets/fonts/Anton-latin-02.woff2)}
-@font-face{font-family:Mono;src:url(../../assets/fonts/JetBrainsMono-latin-18.woff2);font-weight:100 800}
-@font-face{font-family:Cairo;src:url(../../assets/fonts/Cairo-arabic-03.woff2);font-weight:200 1000}
 @page{size:A4;margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font:400 9.6pt/1.45 Inter,Cairo,sans-serif;color:#1a1918;background:#fff}
-.pg{width:210mm;height:297mm;padding:15mm 15mm 12mm;position:relative;overflow:hidden;page-break-after:always}
+body{font:400 9.2pt/1.42 "Liberation Sans",Arial,sans-serif;color:#1a1918;background:#fff}
+.pg{width:210mm;height:297mm;padding:13mm 15mm 12mm;position:relative;overflow:hidden;page-break-after:always}
 .pg:last-child{page-break-after:auto}
 .gold{color:#9c7c3c}
-header{display:grid;grid-template-columns:30mm 1fr;gap:7mm;align-items:center;padding-bottom:6mm;border-bottom:1.2pt solid #1a1918}
-header img{width:30mm;height:30mm;object-fit:cover;border-radius:50%;filter:grayscale(1)}
+header{display:grid;grid-template-columns:28mm 1fr;gap:7mm;align-items:center;padding-bottom:4.5mm;border-bottom:1.2pt solid #1a1918}
+header img{width:28mm;height:28mm;object-fit:cover;border-radius:50%;filter:grayscale(1)}
 h1{font:400 30pt/1 Anton,sans-serif;letter-spacing:.01em;text-transform:uppercase}
 h1 b{color:#9c7c3c;font-weight:400}
-.ar{font:700 13pt Cairo;margin:1.5mm 0 1mm}
-.role{font:600 8.6pt Mono;letter-spacing:.08em;text-transform:uppercase;color:#555}
-.contact{display:flex;flex-wrap:wrap;gap:1.2mm 5mm;margin-top:3mm;font:500 8pt Mono}
+.ar{font:700 12pt "DejaVu Sans",sans-serif;margin:1.5mm 0 1mm}
+.role{font:600 8.6pt "Liberation Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#555}
+.contact{display:flex;flex-wrap:wrap;gap:1.2mm 5mm;margin-top:3mm;font:500 8pt "Liberation Mono",monospace}
 .contact a{color:#1a1918;text-decoration:none}
 .cols{display:grid;grid-template-columns:1fr 62mm;gap:9mm;margin-top:6mm}
-h2{font:700 8pt Mono;letter-spacing:.16em;text-transform:uppercase;color:#9c7c3c;margin:0 0 2.6mm;padding-bottom:1.4mm;border-bottom:.6pt solid #d8d2c6}
-section{margin-bottom:6mm}
+h2{font:700 8pt "Liberation Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:#9c7c3c;margin:0 0 2.6mm;padding-bottom:1.4mm;border-bottom:.6pt solid #d8d2c6}
+section{margin-bottom:4.2mm}
+header+section{margin-top:5mm}
 p{margin-bottom:2mm}
-.item{display:grid;grid-template-columns:22mm 1fr;gap:3mm;margin-bottom:2.8mm}
-.y{font:600 7.8pt Mono;color:#777;padding-top:.6mm}
-.item h3{font:700 9.6pt Inter}
+.item{display:grid;grid-template-columns:22mm 1fr;gap:3mm;margin-bottom:2.2mm}
+.y{font:600 7.8pt "Liberation Mono",monospace;color:#777;padding-top:.6mm}
+.item h3{font:700 9.6pt "Liberation Sans",Arial}
 .item p{margin:0;color:#444}
-.award{background:#f4efe4;border-left:2.4pt solid #9c7c3c;padding:3mm 3.5mm;margin-bottom:3mm}
-.award h3{font:700 9.8pt Inter}
+.award{background:#f4efe4;border-left:2.4pt solid #9c7c3c;padding:2.2mm 3mm;margin-bottom:3mm}
+.award h3{font:700 9.8pt "Liberation Sans",Arial}
 .chips{display:flex;flex-wrap:wrap;gap:1.4mm}
-.chips span{font:500 7.6pt Mono;border:.6pt solid #cfc8ba;border-radius:9pt;padding:.7mm 2.4mm}
+.chips span{font:500 7.6pt "Liberation Mono",monospace;border:.6pt solid #cfc8ba;border-radius:9pt;padding:.7mm 2.4mm}
 ul{list-style:none}
 li{margin-bottom:1.6mm;padding-left:3.2mm;position:relative}
 li:before{content:"";position:absolute;left:0;top:1.9mm;width:1.3mm;height:1.3mm;background:#9c7c3c;border-radius:50%}
 .svc li b{display:block;font-weight:700}
 .svc li span{color:#555}
 .cl{margin-bottom:2.4mm}
-.cl b{font:700 7.6pt Mono;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.6mm}
+.cl b{font:700 7.6pt "Liberation Mono",monospace;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:.6mm}
 .cl span{color:#444}
 .work .item{grid-template-columns:1fr auto}.work .item.edu{grid-template-columns:22mm 1fr}.work .item.edu .y{text-align:left}
 .work .y{text-align:right}
-footer{position:absolute;left:15mm;right:15mm;bottom:8mm;display:flex;justify-content:space-between;font:500 7.2pt Mono;color:#888;border-top:.6pt solid #d8d2c6;padding-top:2mm}
+footer{position:absolute;left:15mm;right:15mm;bottom:8mm;display:flex;justify-content:space-between;font:500 7.2pt "Liberation Mono",monospace;color:#888;border-top:.6pt solid #d8d2c6;padding-top:2mm}
+.g2{display:grid;grid-template-columns:1fr 1fr;column-gap:8mm;row-gap:0}
+ul.g2 li{margin-bottom:1.4mm}
+.award{margin-bottom:0}
+.g3{display:grid;grid-template-columns:1.4fr 1fr .7fr;column-gap:8mm}
 </style></head><body>
 <div class="pg">
 <header><img src="../../assets/portrait.webp" alt="">
 <div><h1>Ahmed Khatab<b>.</b></h1><div class="ar">أحمد خطاب</div>
-<div class="role">Creative Motion Designer · AI Film Maker · Senior Graphic / Motion Designer</div>
+<div class="role">Senior Graphic / Motion Designer · Video Editor · AI Film Maker</div>
 <div class="contact"><a href="mailto:ahmedmosadkhatab@gmail.com">ahmedmosadkhatab@gmail.com</a><a href="https://wa.me/201149725300">+20 114 972 5300</a><span>Cairo, Egypt</span><a href="https://khatab-portfolio.vercel.app" class="gold">khatab-portfolio.vercel.app</a><a href="https://www.linkedin.com/in/ahmed-m-khatab/">linkedin.com/in/ahmed-m-khatab</a><a href="https://www.behance.net/ahmed-khatab">behance.net/ahmed-khatab</a></div></div></header>
-<div class="cols"><div>
-<section><h2>Profile</h2>
+<section><h2>Summary</h2>
 <p>Creative motion designer and AI film maker — Senior Graphic / Motion Designer at Target Digital Solutions in Cairo. I partner with charities, hospitals, banks, energy, real-estate and food brands across Egypt, the Gulf and Africa, from the first sketch to the final frame.</p>
-<p>Trained in graphic and motion design at ITI, designing professionally since 2018. <b>I design what I animate:</b> every frame starts as my own design — the layout, the type, the characters, the brand system — so the motion sits on graphic design that already works as a still.</p></section>
-<section><h2>Experience</h2>
-<div class="item"><span class="y">2023 — Now</span><div><h3>Sr. Graphic / Motion Designer — Target Digital Solutions</h3><p>AI films, motion, branding and social for the agency's clients.</p></div></div>
-<div class="item"><span class="y">2021 — Now</span><div><h3>Freelance</h3><p>2D design, video editing and motion graphics.</p></div></div>
+<p>Trained in graphic and motion design at ITI, designing professionally since 2018. <b>I design what I animate:</b> every frame starts as my own design — the layout, the type, the characters, the brand system — so the motion sits on graphic design that already works as a still.</p></section><section><h2>Experience</h2><div class="g2">
+<div class="item"><span class="y">2023 — Present</span><div><h3>Sr. Graphic / Motion Designer — Target Digital Solutions</h3><p>AI films, motion, branding and social for the agency's clients.</p></div></div>
+<div class="item"><span class="y">2021 — Present</span><div><h3>Freelance — Graphic Designer, Video Editor &amp; Motion Designer</h3><p>2D design, video editing and motion graphics.</p></div></div>
 <div class="item"><span class="y">2018 — 2020</span><div><h3>Junior Graphic Designer — Scale</h3><p>Mainly branding and POD designs.</p></div></div>
 <div class="item"><span class="y">2018</span><div><h3>Social Media Designer — Vitals</h3><p>Graphic design for social platforms.</p></div></div>
-<div class="item"><span class="y">2015 — 2018</span><div><h3>Volunteer Designer &amp; Video Editor</h3><p>Insider Menofiya University · SSER (Scientific Society for Experimental Research).</p></div></div></section>
-<section><h2>Recognition</h2>
+<div class="item"><span class="y">2015 — 2018</span><div><h3>Volunteer Designer &amp; Video Editor</h3><p>Insider Menofiya University · SSER (Scientific Society for Experimental Research).</p></div></div></div></section><section><h2>Awards</h2><div class="g2">
 <div class="award"><h3>DA Award 2026 — 1st Place, AI-Assisted Design</h3><p style="margin:0">Al-Mouled Al-Nabawy · Companies category, with Target Digital Solutions.</p></div>
-<div class="award"><h3>Aired on Shahid</h3><p style="margin:0">30-second TV spot of the Cure Bank For Kids launch film.</p></div></section>
-
-</div><div>
-<section class="svc"><h2>What I make</h2><ul>
+<div class="award"><h3>Aired on Shahid</h3><p style="margin:0">30-second TV spot of the Cure Bank For Kids launch film.</p></div></div></section><section class="svc"><h2>Skills</h2><ul class="g2">
 <li><b>Motion Design</b><span>Arabic kinetic type, explainers, infographics, tracking and 2.5D in After Effects.</span></li>
 <li><b>AI Films &amp; Ads</b><span>Cause films and commercials — script, shot list, consistent characters, prompts and edit.</span></li>
 <li><b>Logo Motion</b><span>Logo animations, intros, outros and end cards.</span></li>
+<li><b>Video Editing</b><span>Commercials, reels and social video, cause films.</span></li>
 <li><b>2D Animation</b><span>Characters, storyboards, animatics and music clips.</span></li>
 <li><b>Branding &amp; Packaging</b><span>Identities, company profiles, packaging, menus and print-ready files.</span></li>
-<li><b>Social &amp; Key Visuals</b><span>Campaign key visuals, occasions, carousels and social content.</span></li></ul></section>
-<section><h2>Tools</h2><div class="chips"><span>After Effects</span><span>Premiere Pro</span><span>Photoshop</span><span>Illustrator</span><span>InDesign</span><span>Audition</span><span>Cinema 4D</span><span>Moho</span></div>
-<h2 style="margin-top:4mm">AI tools</h2><div class="chips"><span>Kling</span><span>Seedance</span><span>Nano Banana</span><span>Magnific</span><span>Higgsfield</span></div></section>
-<section><h2>Languages</h2><p>Arabic — native<br>English</p></section>
-</div></div>
+<li><b>Social &amp; Key Visuals</b><span>Campaign key visuals, occasions, carousels and social content.</span></li></ul></section><div class="g3"><section><h2>Software</h2><p>Adobe After Effects, Adobe Premiere Pro, Adobe Photoshop, Adobe Illustrator, Adobe InDesign, Adobe Audition, Cinema 4D, Moho</p></section>
+<section><h2>AI tools</h2><p>Kling, Seedance, Nano Banana, Magnific, Higgsfield</p></section>
+<section><h2>Languages</h2><p>Arabic — native<br>English</p></section></div>
 <footer><span>Ahmed Khatab — CV</span><span>Full portfolio: khatab-portfolio.vercel.app</span><span>1 / 2</span></footer>
 </div>
 <div class="pg">
-<div class="cols" style="margin-top:0;grid-template-columns:1fr 1fr">
-<div class="work"><section><h2>Education</h2>
+<section><h2>Education</h2><div class="g2">
 <div class="item edu"><span class="y">2022 — 2023</span><div><h3>Motion Design — Intensive Code Camp</h3><p>Information Technology Institute (ITI), MCIT.</p></div></div>
 <div class="item edu"><span class="y">2021 — 2022</span><div><h3>2D Graphic Design — Intensive Code Camp</h3><p>Information Technology Institute (ITI), MCIT.</p></div></div>
 <div class="item edu"><span class="y">2021</span><div><h3>Graphic Design, Level One</h3><p>National Telecommunication Institute (NTI).</p></div></div>
-<div class="item edu"><span class="y">2014 — 2019</span><div><h3>B.Sc., Department of Chemistry</h3><p>Faculty of Science, Menofia University.</p></div></div></section><section><h2>Selected work</h2>
-<!--WORK-->
-</section></div>
-<div><section><h2>Clients by industry</h2>
-<!--CLIENTS-->
-</section></div></div>
+<div class="item edu"><span class="y">2014 — 2019</span><div><h3>B.Sc., Department of Chemistry</h3><p>Faculty of Science, Menofia University.</p></div></div></div></section><section class="work"><h2>Selected work</h2><div class="g2"><!--WORK--></div></section><section><h2>Clients by industry</h2><div class="g2"><!--CLIENTS--></div></section>
 <footer><span>Ahmed Khatab — CV</span><span>Watch every project: khatab-portfolio.vercel.app</span><span>2 / 2</span></footer>
 </div></body></html>

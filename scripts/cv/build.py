@@ -4,7 +4,7 @@ from playwright.async_api import async_playwright
 R = os.path.dirname(os.path.abspath(__file__))
 s = open(os.path.join(R, '../../projects.js')).read(); j = s.index('{', s.index('window.PROJECTS'))
 P = json.loads(s[j:s.rstrip().rstrip(';').rindex('}') + 1])
-pick = {'films': 6, 'animation': 3, 'brand': 2, 'social': 1}
+pick = {'films': 5, 'animation': 2, 'brand': 1}
 import re
 AR=re.compile(r'[\u0600-\u06FF]')
 def en(x):
