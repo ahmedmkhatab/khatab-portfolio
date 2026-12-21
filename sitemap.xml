@@ -16,6 +16,7 @@
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/toyota-amtc-ramadan.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-eid.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-the-painters.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-new-year-2027.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/zabehaty-rutab-season.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/samy-salem-mangia-una.webp</image:loc></image:image>
@@ -208,6 +209,13 @@
       <video:description>SIPES — The Painters — AI commercial · 0:39 · SIPES. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
       <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sipes-the-painters.mp4</video:content_loc>
       <video:duration>39</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-new-year-2027.webp</video:thumbnail_loc>
+      <video:title>SIPES — Happy New Year 2027 · سنة جديدة سعيدة — Ahmed Khatab</video:title>
+      <video:description>SIPES — Happy New Year 2027 · سنة جديدة سعيدة — AI ad · 0:20 · SIPES. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sipes-new-year-2027.mp4</video:content_loc>
+      <video:duration>20</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/zabehaty-rutab-season.webp</video:thumbnail_loc>
