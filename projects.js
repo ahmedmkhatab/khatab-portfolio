@@ -751,6 +751,28 @@ window.PROJECTS = {
   {
    "section": "animation",
    "kind": "video",
+   "file": "assets/videos/sipes-gold-silver.mp4",
+   "preview": "assets/previews/sipes-gold-silver.mp4",
+   "cover": "assets/covers/sipes-gold-silver.webp",
+   "title": "SIPES — Win Gold or Silver · هتكسب سبايك دهب أو فضة",
+   "client": "SIPES",
+   "year": 2026,
+   "type": "Campaign motion · 0:29"
+  },
+  {
+   "section": "animation",
+   "kind": "video",
+   "file": "assets/videos/sipes-points.mp4",
+   "preview": "assets/previews/sipes-points.mp4",
+   "cover": "assets/covers/sipes-points.webp",
+   "title": "SIPES Points — Charge More, Win More · نقاط سايبس",
+   "client": "SIPES",
+   "year": 2026,
+   "type": "App campaign motion · 0:48"
+  },
+  {
+   "section": "animation",
+   "kind": "video",
    "drive": "1SQ9c2B5tjOnGKje0qcIvGgSCuRWt3MRJ",
    "title": "Markaship — Step by Step",
    "client": "Markaship",

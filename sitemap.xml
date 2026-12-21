@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://khatab-portfolio.vercel.app/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/og.jpg</image:loc></image:image>
@@ -68,6 +68,8 @@
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/ksa-prisons-safety.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/behance-mary-anning.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/target-showreel.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-gold-silver.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-points.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1SQ9c2B5tjOnGKje0qcIvGgSCuRWt3MRJ.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/meras-logo.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/rewired-logo.webp</image:loc></image:image>
@@ -416,6 +418,20 @@
       <video:description>Target — Agency Showreel — Motion showreel · Target Digital Solutions. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
       <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/target-showreel.mp4</video:content_loc>
       <video:duration>49</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-gold-silver.webp</video:thumbnail_loc>
+      <video:title>SIPES — Win Gold or Silver · هتكسب سبايك دهب أو فضة — Ahmed Khatab</video:title>
+      <video:description>SIPES — Win Gold or Silver · هتكسب سبايك دهب أو فضة — Campaign motion · 0:29 · SIPES. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sipes-gold-silver.mp4</video:content_loc>
+      <video:duration>29</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-points.webp</video:thumbnail_loc>
+      <video:title>SIPES Points — Charge More, Win More · نقاط سايبس — Ahmed Khatab</video:title>
+      <video:description>SIPES Points — Charge More, Win More · نقاط سايبس — App campaign motion · 0:48 · SIPES. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sipes-points.mp4</video:content_loc>
+      <video:duration>47</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/meras-logo.webp</video:thumbnail_loc>
