@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://khatab-portfolio.vercel.app/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/og.jpg</image:loc></image:image>
@@ -180,7 +180,7 @@
       <video:title>Riyadh, Then &amp; Now — Royal Commission for Riyadh City — Ahmed Khatab</video:title>
       <video:description>Riyadh, Then &amp; Now — Royal Commission for Riyadh City — AI film sequences · music video · Royal Commission for Riyadh City · Whizz Film. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
       <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/rcrc-full.mp4</video:content_loc>
-      <video:duration>80</video:duration>
+      <video:duration>83</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/tfbl-sadaqa-doors.webp</video:thumbnail_loc>
