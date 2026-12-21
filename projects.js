@@ -200,18 +200,6 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
-   "file": "assets/videos/sipes-new-year-2027.mp4",
-   "preview": "assets/previews/sipes-new-year-2027.mp4",
-   "cover": "assets/covers/sipes-new-year-2027.webp",
-   "pos": "50% 62%",
-   "title": "SIPES — Happy New Year 2027 · سنة جديدة سعيدة",
-   "client": "SIPES",
-   "year": 2026,
-   "type": "AI ad · 0:20"
-  },
-  {
-   "section": "films",
-   "kind": "video",
    "file": "assets/videos/zabehaty-rutab-season.mp4",
    "preview": "assets/previews/zabehaty-rutab-season.mp4",
    "cover": "assets/covers/zabehaty-rutab-season.webp",
@@ -228,6 +216,18 @@ window.PROJECTS = {
    "client": "Target Digital Solutions",
    "year": 2025,
    "type": "AI film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/sipes-new-year-2027.mp4",
+   "preview": "assets/previews/sipes-new-year-2027.mp4",
+   "cover": "assets/covers/sipes-new-year-2027.webp",
+   "pos": "50% 62%",
+   "title": "SIPES — Happy New Year 2027 · سنة جديدة سعيدة",
+   "client": "SIPES",
+   "year": 2026,
+   "type": "AI ad · 0:20"
   },
   {
    "section": "films",
