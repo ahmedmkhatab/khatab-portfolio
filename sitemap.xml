@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://khatab-portfolio.vercel.app/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/og.jpg</image:loc></image:image>
@@ -18,6 +18,7 @@
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-the-painters.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/zabehaty-rutab-season.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5.webp</image:loc></image:image>
+    <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/samy-hotline.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-new-year-2027.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/samy-salem-mangia-una.webp</image:loc></image:image>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/abstract-real-estate.webp</image:loc></image:image>
@@ -216,6 +217,13 @@
       <video:description>Zabehaty — Rutab Season · موسم الرطب يجمعنا — AI commercial · Zabehaty · Oasis Livestock. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
       <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/zabehaty-rutab-season.mp4</video:content_loc>
       <video:duration>59</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/samy-hotline.webp</video:thumbnail_loc>
+      <video:title>Samy Salem — Hotline 777111 · الخط الساخن — Ahmed Khatab</video:title>
+      <video:description>Samy Salem — Hotline 777111 · الخط الساخن — AI hotline launch campaign · 2 films + jingle · Samy Salem. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/samy-hotline-genie.mp4</video:content_loc>
+      <video:duration>45</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/sipes-new-year-2027.webp</video:thumbnail_loc>

@@ -220,6 +220,37 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
+   "file": "assets/videos/samy-hotline-genie.mp4",
+   "preview": "assets/previews/samy-hotline.mp4",
+   "cover": "assets/covers/samy-hotline.webp",
+   "pos": "50% 22%",
+   "title": "Samy Salem — Hotline 777111 · الخط الساخن",
+   "client": "Samy Salem",
+   "year": 2026,
+   "type": "AI hotline launch campaign · 2 films + jingle",
+   "episodes": [
+    {
+     "label": "The Genie · 0:45",
+     "file": "assets/videos/samy-hotline-genie.mp4"
+    },
+    {
+     "label": "Hot, for real · 0:15",
+     "file": "assets/videos/samy-hotline-hot.mp4"
+    },
+    {
+     "label": "Jingle — 3 Sevens · v1",
+     "file": "assets/videos/samy-hotline-jingle-1.mp4"
+    },
+    {
+     "label": "Jingle — 3 Sevens · v2",
+     "file": "assets/videos/samy-hotline-jingle-2.mp4"
+    }
+   ],
+   "epsWord": "pieces"
+  },
+  {
+   "section": "films",
+   "kind": "video",
    "file": "assets/videos/sipes-new-year-2027.mp4",
    "preview": "assets/previews/sipes-new-year-2027.mp4",
    "cover": "assets/covers/sipes-new-year-2027.webp",
