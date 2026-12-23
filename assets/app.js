@@ -144,8 +144,11 @@ function galOpen(it){galIt=it;const g=it.gallery,groups=[...new Set(g.map(x=>x.g
   let sx=null;const st=lbm.querySelector('.gal-stage');st.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
   st.addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)galShow(galK+(dx<0?1:-1));sx=null});
   galShow(0)}
+/* tall videos fill the phone screen instead of a small 16:9 box */
+const setTall=ar=>lb.querySelector('.lb-in').classList.toggle('tall',!!ar&&ar<1.2);
 function openLB(i){
   const it=flat[i];if(!it)return;if(it.kind==='link'){window.open(it.url,'_blank');return}cur=i;lb.classList.remove('cert');
+  lb.querySelectorAll('.lb-views').forEach(b=>b.remove());setTall(it.ar);
   lbm.className='lb-media'+(it.kind==='image'?' img':'');
   if(it.gallery&&it.gallery.length){lbm.className='lb-media gal';galOpen(it);}else lbm.innerHTML=it.embed?`<iframe src="${esc(it.embed)}" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;background:#000"></iframe>`:it.vimeo?`<iframe src="${esc(vimeoSrc(it))}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${esc(it.title)}"></iframe>`:it.file?`<video src="${esc(it.file)}" poster="${esc(cover(it))}" preload="auto" controls autoplay playsinline controlslist="nodownload" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000"></video>`:it.kind==='image'?(it.img?`<img src="${esc(it.img)}" alt="${esc(it.title)}">`:`<img src="https://drive.google.com/thumbnail?id=${it.drive}&sz=w2000" alt="${it.title}" referrerpolicy="no-referrer">`)
     :webkitBlocksDrive?`<a class="lb-ext" href="${esc(openUrl(it))}" target="_blank" rel="noopener"><img src="${esc(cover(it))}" alt="${esc(it.title)}"><span class="lb-play"><b>▶</b><span class="mono">Watch on Google Drive ↗</span></span></a>`
@@ -154,25 +157,25 @@ function openLB(i){
   if(it.episodes&&it.episodes.length>1){const bar=document.createElement('div');bar.className='lb-views lb-eps';
     bar.innerHTML=it.episodes.map((v,k)=>`<button type="button" data-k="${k}"${k?'':' class="on"'}>${esc(v.label)}</button>`).join('');
     bar.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=lbm.querySelector('video');if(!v)return;
-      v.src=it.episodes[+b.dataset.k].file;v.play().catch(()=>{});bar.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b))});lbm.appendChild(bar)}
+      v.src=it.episodes[+b.dataset.k].file;v.play().catch(()=>{});bar.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));setTall(it.episodes[+b.dataset.k].ar);b.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'})});lbm.before(bar)}
   if(it.views&&it.views.length>1){const bar=document.createElement('div');bar.className='lb-views';
     bar.innerHTML=it.views.map((v,k)=>`<button type="button" data-k="${k}"${k?'':' class="on"'}>${esc(v.label)}</button>`).join('');
     bar.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=it.views[+b.dataset.k],im=lbm.querySelector('img');
       im.src=`https://drive.google.com/thumbnail?id=${v.drive}&sz=w2000`;im.onerror=()=>{im.onerror=null;im.src=`assets/covers/${v.drive}.webp`};
-      bar.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b))});lbm.appendChild(bar)}
+      bar.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b))});lbm.before(bar)}
   $('#lbt').textContent=it.title;$('#lbmeta').textContent=[it.client,it.type,it.year].filter(Boolean).join(' · ');$('#lbo').href=safeUrl(openUrl(it));$('#lbo').style.display=((it.file||it.gallery||it.img)&&!it.url)?'none':'';$('#lbo').textContent=it.url&&/behance/.test(it.url)?'Case study on Behance ↗':it.url&&/youtube\.com|youtu\.be/.test(it.url)?'Watch on YouTube ↗':'Open original ↗';
   const sh=$('#lbs');if(sh){sh.style.display='';sh.textContent='Share ↗'}
   lb.classList.add('open');document.body.style.overflow='hidden';
 }
 /* arrows stay inside the section of the open work */
 const step=d=>{if(cur<0)return;const ring=flat.map((it,i)=>i).filter(i=>flat[i].section===flat[cur].section&&flat[i].kind!=='link');const at=ring.indexOf(cur);if(at<0||ring.length<2)return;openLB(ring[(at+d+ring.length)%ring.length])};
-const closeLB=()=>{lb.classList.remove('open','cert');lbm.innerHTML='';document.body.style.overflow=''};
+const closeLB=()=>{lb.classList.remove('open','cert');lbm.innerHTML='';lb.querySelectorAll('.lb-views').forEach(b=>b.remove());setTall(0);document.body.style.overflow=''};
 $('#lbx').onclick=closeLB;$('#lbp').onclick=()=>step(-1);$('#lbn').onclick=()=>step(1);
 lb.addEventListener('click',e=>{if(e.target===lb)closeLB()});
 addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')closeLB();if(lb.classList.contains('cert'))return;if(galIt&&lbm.classList.contains('gal')){if(e.key==='ArrowRight')galShow(galK+1);if(e.key==='ArrowLeft')galShow(galK-1);return}if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
 
 /* CERTIFICATES */
-document.querySelectorAll('a.cert').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();cur=-1;
+document.querySelectorAll('a.cert').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();cur=-1;setTall(0);
   lbm.className='lb-media img';lbm.innerHTML=`<img src="${esc(a.getAttribute('href'))}" alt="${esc(a.dataset.title)}" decoding="async">`;
   $('#lbt').textContent=a.dataset.title;$('#lbmeta').textContent=a.dataset.meta||'';
   const o=$('#lbo');if(a.dataset.verify){o.href=safeUrl(a.dataset.verify);o.textContent=a.dataset.label||'Verify ↗';o.style.display=''}else o.style.display='none';
