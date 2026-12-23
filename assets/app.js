@@ -25,6 +25,9 @@ const safeUrl=u=>/^(https:\/\/|assets\/|#)/.test(u||'')?u:'#';
 const slugify=t=>String(t||'').toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,60).replace(/-+$/,'');
 const SLUG=new Map();{const used=new Set();P.items.forEach((it,i)=>{let s=slugify(it.title)||'work-'+(i+1);if(used.has(s))s=s+'-'+it.section;let n=2;const b=s;while(used.has(s))s=b+'-'+n++;used.add(s);SLUG.set(it,s)})}
 
+/* works with their own indexable page — same rule as has_page in scripts/common.py */
+const hasPage=it=>!!((it.kind==='video'&&it.file)||it.gallery);
+
 /* STATS */
 $('#stProjects').dataset.to=P.items.length;$('#stFilms').dataset.to=P.items.filter(i=>i.kind==='video').length;$('#stClients').dataset.to=P.clients.length;
 
@@ -67,13 +70,13 @@ P.sections.forEach((s,si)=>{
   const g=document.createElement('div');g.className='tiles '+(s.layout||'wide');
   items.forEach((it,i)=>{
     const idx=flat.push(it)-1;
-    const a=document.createElement('a');a.className='tile'+(s.layout==='wide'&&i===0?' feat':'');a.href=safeUrl(openUrl(it));a.target='_blank';a.rel='noopener';
+    const a=document.createElement('a');a.className='tile'+(s.layout==='wide'&&i===0?' feat':'');if(hasPage(it))a.href='/w/'+SLUG.get(it);else{a.href=safeUrl(openUrl(it));a.target='_blank';a.rel='noopener'}
     if(i>=LIM[s.layout||'wide'])a.hidden=true;
     const pv=preview(it);
     const cv=cover(it),tb=thumb(cv),feat=s.layout==='wide'&&i===0;
     a.innerHTML=`<div class="th"><img src="${esc(cv)}"${tb!==cv&&!feat?` srcset="${esc(tb)} 480w, ${esc(cv)} 1000w" sizes="${SIZES[s.layout||'wide']}"`:''} alt="${esc([it.title,it.type,it.client&&('for '+it.client)].filter(Boolean).join(' — ')+' — by Ahmed Khatab')}"${it.pos?` style="object-position:${esc(it.pos)}"`:''} loading="lazy" decoding="async" referrerpolicy="no-referrer">${it.gallery?`<span class="views">${it.gallery.length} images</span>`:''}${it.episodes?`<span class="views">${it.episodes.length} ${esc(it.epsWord||'episodes')}</span>`:''}${it.views&&it.views[1]?`<img class="alt" src="assets/covers/${esc(it.views[1].drive)}.webp" alt="" loading="lazy" decoding="async"><span class="views">${it.views.map(v=>esc(v.label)).join(' · ')}</span>`:''}${pv&&hover?`<video muted loop playsinline preload="none" data-src="${esc(pv)}"></video>`:''}<span class="no">${pad(i+1)}</span>${it.badge?`<span class="badge">★ ${esc(it.badge)}</span>`:''}<span class="kind">${it.kind==='video'?'▶':it.kind==='link'?'↗':'⤢'}</span></div>
       <div class="meta"><h4>${esc(it.title)}</h4><p>${[it.client,it.type,it.year].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('')}</p></div>`;
-    if(it.kind!=='link')a.addEventListener('click',e=>{e.preventDefault();openLB(idx)});
+    if(it.kind!=='link')a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();openLB(idx)});
     if(pv&&hover){const v=a.querySelector('video');
       pvIO.observe(a);
       a.addEventListener('mouseenter',()=>{if(!v.src){v.preload='auto';v.src=v.dataset.src}v.currentTime=0;v.play().then(()=>a.classList.add('playing')).catch(()=>{})});

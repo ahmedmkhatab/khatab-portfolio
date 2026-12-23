@@ -1,8 +1,10 @@
 """Builds llms.txt from projects.js + the site's own bio (no new copy). Run after data changes."""
 import json, re
+from common import has_page, slugs
 SITE = "https://khatab-portfolio.vercel.app"
 s = open('projects.js').read(); j = s.index('{', s.index('window.PROJECTS'))
 P = json.loads(s[j:s.rstrip().rstrip(';').rindex('}') + 1])
+SL = dict(zip(map(id, P['items']), slugs(P['items'])))
 out = ["# Ahmed Khatab (أحمد خطاب) — Creative Motion Designer & AI Film Maker", "",
  "> Creative motion designer and AI film maker in Cairo, Egypt — Senior Graphic / Motion Designer at Target Digital Solutions, designing professionally since 2018. AI films and commercials, 2D animation, logo motion, branding and packaging for charities, hospitals, banks, energy, real-estate and food brands across Egypt, the Gulf and Africa.", "",
  "- Award: DA 2026 — 1st Place, AI-Assisted Design (Al-Mouled Al-Nabawy, with Target Digital Solutions)",
@@ -19,7 +21,8 @@ for sec in P['sections']:
     out += [f"## {sec['title']}", "", sec.get('sub', ''), ""]
     for it in items:
         meta = " · ".join(str(x) for x in [it.get('client'), it.get('type'), it.get('year')] if x)
-        out.append(f"- {it['title']}" + (f" — {meta}" if meta else ""))
+        name = f"[{it['title']}]({SITE}/w/{SL[id(it)]})" if has_page(it) else it['title']
+        out.append(f"- {name}" + (f" — {meta}" if meta else ""))
     out.append("")
 clients = sorted({c['name'] for c in P['clients']})
 out += ["## Clients", "", ", ".join(clients), "",
