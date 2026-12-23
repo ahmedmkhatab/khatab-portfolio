@@ -25,7 +25,7 @@ window.PROJECTS = {
   },
   {
    "key": "animation",
-   "title": "2D Animation & Storytelling",
+   "title": "2D Animation & Motion Design",
    "sub": "Character animation, animatics and music clips.",
    "layout": "wide"
   },
