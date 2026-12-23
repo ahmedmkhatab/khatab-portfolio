@@ -223,7 +223,6 @@ window.PROJECTS = {
    "file": "assets/videos/samy-hotline-genie.mp4",
    "preview": "assets/previews/samy-hotline.mp4",
    "cover": "assets/covers/samy-hotline.webp",
-   "pos": "50% 22%",
    "title": "Samy Salem — Hotline 777111 · الخط الساخن",
    "client": "Samy Salem",
    "year": 2026,
