@@ -197,7 +197,7 @@ window.PROJECTS = {
    "title": "Samy Salem — Hotline 777111 · الخط الساخن",
    "client": "Samy Salem",
    "year": 2026,
-   "type": "AI hotline launch campaign · 2 films + jingle",
+   "type": "AI hotline launch campaign · 2 films + jingle motion",
    "episodes": [
     {
      "label": "The Genie · 0:45",
@@ -210,12 +210,12 @@ window.PROJECTS = {
      "ar": 0.562
     },
     {
-     "label": "Jingle — 3 Sevens · v1",
-     "file": "assets/videos/samy-hotline-jingle-1.mp4",
+     "label": "Jingle motion · 0:30",
+     "file": "assets/videos/samy-hotline-jingle-motion.mp4",
      "ar": 0.562
     },
     {
-     "label": "Jingle — 3 Sevens · v2",
+     "label": "Jingle · v2 (audio)",
      "file": "assets/videos/samy-hotline-jingle-2.mp4",
      "ar": 0.562
     }
