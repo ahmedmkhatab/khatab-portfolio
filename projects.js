@@ -1330,12 +1330,12 @@ window.PROJECTS = {
   },
   {
    "section": "brand",
-   "kind": "image",
-   "img": "assets/work/samy-salem-rollup/rollup.webp",
-   "cover": "assets/covers/samy-salem-rollup.webp",
-   "title": "Samy Salem — Event Roll-up · رول أب",
-   "client": "Samy Salem",
-   "type": "Print · roll-up banner"
+   "kind": "pdf",
+   "drive": "1x6_-BQP8N-_fqL4MEgvzZr51qhWTvyM6",
+   "title": "Elaf Developments",
+   "client": "Elaf Developments",
+   "year": 2024,
+   "type": "Company profile"
   },
   {
    "section": "brand",
@@ -1367,6 +1367,15 @@ window.PROJECTS = {
   },
   {
    "section": "brand",
+   "kind": "image",
+   "img": "assets/work/samy-salem-rollup/rollup.webp",
+   "cover": "assets/covers/samy-salem-rollup.webp",
+   "title": "Samy Salem — Event Roll-up · رول أب",
+   "client": "Samy Salem",
+   "type": "Print · roll-up banner"
+  },
+  {
+   "section": "brand",
    "kind": "pdf",
    "drive": "1L7aK_UR-ufYuHaj4BObmfPmh6fXkq-64",
    "title": "Sukoon Al Mabani — Sokoon 118",
@@ -1390,15 +1399,6 @@ window.PROJECTS = {
    "title": "Lem Contracting",
    "client": "Lem Contracting",
    "year": 2025,
-   "type": "Company profile"
-  },
-  {
-   "section": "brand",
-   "kind": "pdf",
-   "drive": "1x6_-BQP8N-_fqL4MEgvzZr51qhWTvyM6",
-   "title": "Elaf Developments",
-   "client": "Elaf Developments",
-   "year": 2024,
    "type": "Company profile"
   },
   {
