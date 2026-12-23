@@ -189,37 +189,6 @@ window.PROJECTS = {
   {
    "section": "films",
    "kind": "video",
-   "file": "assets/videos/sipes-the-painters.mp4",
-   "preview": "assets/previews/sipes-the-painters.mp4",
-   "cover": "assets/covers/sipes-the-painters.webp",
-   "title": "SIPES — The Painters",
-   "client": "SIPES",
-   "year": 2026,
-   "type": "AI commercial · 0:39"
-  },
-  {
-   "section": "films",
-   "kind": "video",
-   "file": "assets/videos/zabehaty-rutab-season.mp4",
-   "preview": "assets/previews/zabehaty-rutab-season.mp4",
-   "cover": "assets/covers/zabehaty-rutab-season.webp",
-   "pos": "50% 55%",
-   "title": "Zabehaty — Rutab Season · موسم الرطب يجمعنا",
-   "client": "Zabehaty · Oasis Livestock",
-   "type": "AI commercial"
-  },
-  {
-   "section": "films",
-   "kind": "video",
-   "drive": "1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5",
-   "title": "Al-Mouled Al-Nabawy",
-   "client": "Target Digital Solutions",
-   "year": 2025,
-   "type": "AI film"
-  },
-  {
-   "section": "films",
-   "kind": "video",
    "file": "assets/videos/samy-hotline-genie.mp4",
    "preview": "assets/previews/samy-hotline.mp4",
    "cover": "assets/covers/samy-hotline.webp",
@@ -246,6 +215,37 @@ window.PROJECTS = {
     }
    ],
    "epsWord": "pieces"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/zabehaty-rutab-season.mp4",
+   "preview": "assets/previews/zabehaty-rutab-season.mp4",
+   "cover": "assets/covers/zabehaty-rutab-season.webp",
+   "pos": "50% 55%",
+   "title": "Zabehaty — Rutab Season · موسم الرطب يجمعنا",
+   "client": "Zabehaty · Oasis Livestock",
+   "type": "AI commercial"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "drive": "1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5",
+   "title": "Al-Mouled Al-Nabawy",
+   "client": "Target Digital Solutions",
+   "year": 2025,
+   "type": "AI film"
+  },
+  {
+   "section": "films",
+   "kind": "video",
+   "file": "assets/videos/sipes-the-painters.mp4",
+   "preview": "assets/previews/sipes-the-painters.mp4",
+   "cover": "assets/covers/sipes-the-painters.webp",
+   "title": "SIPES — The Painters",
+   "client": "SIPES",
+   "year": 2026,
+   "type": "AI commercial · 0:39"
   },
   {
    "section": "films",
