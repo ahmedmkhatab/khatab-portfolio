@@ -10,7 +10,7 @@ const thumb=u=>/^assets\/covers\/[^/]+\.webp$/.test(u||'')?u.replace('assets/cov
 const SIZES={wide:'(max-width:820px) 100vw, 34vw',square:'(max-width:820px) 50vw, 18vw',doc:'(max-width:820px) 50vw, 25vw',portrait:'(max-width:820px) 50vw, 20vw'};
 /* warm hover previews as tiles come near the screen, so they start the moment the pointer lands */
 const pvIO='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const v=e.target.querySelector('video[data-src]');if(v&&!v.src){v.preload='auto';v.src=v.dataset.src;v.load()}pvIO.unobserve(e.target)}),{rootMargin:'300px 0px'}):{observe(){},unobserve(){}};
-const preview=it=>it.kind==='video'&&!it.embed&&it.preview!==false?(it.preview||it.file||(it.drive?`assets/previews/${it.drive}.mp4`:'')):'';
+const preview=it=>it.kind==='video'&&it.preview!==false?(it.preview||(it.embed?'':it.file||(it.drive?`assets/previews/${it.drive}.mp4`:''))):'';
 /* Vimeo: "vimeo": "<id>" or "<id>/<hash>" (unlisted). Plays inline on every phone. */
 const vimeoId=it=>String(it.vimeo||'').split('/');
 const vimeoSrc=it=>{const [id,h]=vimeoId(it);return `https://player.vimeo.com/video/${encodeURIComponent(id)}?${h?'h='+encodeURIComponent(h)+'&':''}autoplay=1&playsinline=1&title=0&byline=0&portrait=0&dnt=1&color=c9a45c`};

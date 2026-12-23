@@ -110,7 +110,8 @@ window.PROJECTS = {
    "year": 2026,
    "type": "AI film · type animation",
    "badge": "Award-winning",
-   "embed": "https://www-ccv.adobe.io/v1/player/ccv/6BhQUMAByUM/embed?api_key=behance1&bgcolor=%23000000"
+   "embed": "https://www-ccv.adobe.io/v1/player/ccv/6BhQUMAByUM/embed?api_key=behance1&bgcolor=%23000000",
+   "preview": "assets/previews/al-mouled-behance.mp4"
   },
   {
    "section": "films",
