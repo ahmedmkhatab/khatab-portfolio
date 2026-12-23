@@ -8,6 +8,8 @@ const cover=it=>it.cover||(it.drive?`assets/covers/${it.drive}.webp`:'');
 /* small 480px copy of a local cover, for places that show it small */
 const thumb=u=>/^assets\/covers\/[^/]+\.webp$/.test(u||'')?u.replace('assets/covers/','assets/covers/sm/'):u;
 const SIZES={wide:'(max-width:820px) 100vw, 34vw',square:'(max-width:820px) 50vw, 18vw',doc:'(max-width:820px) 50vw, 25vw',portrait:'(max-width:820px) 50vw, 20vw'};
+/* warm hover previews as tiles come near the screen, so they start the moment the pointer lands */
+const pvIO='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const v=e.target.querySelector('video[data-src]');if(v&&!v.src){v.preload='auto';v.src=v.dataset.src;v.load()}pvIO.unobserve(e.target)}),{rootMargin:'300px 0px'}):{observe(){},unobserve(){}};
 const preview=it=>it.kind==='video'&&!it.embed&&it.preview!==false?(it.preview||it.file||(it.drive?`assets/previews/${it.drive}.mp4`:'')):'';
 /* Vimeo: "vimeo": "<id>" or "<id>/<hash>" (unlisted). Plays inline on every phone. */
 const vimeoId=it=>String(it.vimeo||'').split('/');
@@ -73,7 +75,8 @@ P.sections.forEach((s,si)=>{
       <div class="meta"><h4>${esc(it.title)}</h4><p>${[it.client,it.type,it.year].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join('')}</p></div>`;
     if(it.kind!=='link')a.addEventListener('click',e=>{e.preventDefault();openLB(idx)});
     if(pv&&hover){const v=a.querySelector('video');
-      a.addEventListener('mouseenter',()=>{if(!v.src)v.src=v.dataset.src;v.play().then(()=>a.classList.add('playing')).catch(()=>{})});
+      pvIO.observe(a);
+      a.addEventListener('mouseenter',()=>{if(!v.src){v.preload='auto';v.src=v.dataset.src}v.currentTime=0;v.play().then(()=>a.classList.add('playing')).catch(()=>{})});
       a.addEventListener('mouseleave',()=>{v.pause();a.classList.remove('playing')});}
     g.appendChild(a);
   });
