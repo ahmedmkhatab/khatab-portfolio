@@ -211,7 +211,7 @@ window.PROJECTS = {
     },
     {
      "label": "Jingle motion · 0:30",
-     "file": "assets/videos/samy-hotline-jingle-motion.mp4",
+     "file": "assets/videos/samy-hotline-jingle-motion-v2.mp4",
      "ar": 0.562
     },
     {
