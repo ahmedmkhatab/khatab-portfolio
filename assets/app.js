@@ -210,11 +210,23 @@ Promise.all([...tt.querySelectorAll('img')].map(im=>im.decode?im.decode().catch(
 /* pause looping animations that are off screen */
 const vis=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('off',!e.isIntersecting)));
 document.querySelectorAll('.trust,.end').forEach(el=>vis.observe(el));
-/* LATEST WORK */
-const latest=flat.find(i=>i.latest)||flat.find(i=>i.kind==='video');
-if(latest){const li=flat.indexOf(latest);$('#latestTitle').textContent=latest.title;
-  $('#latestThumb').innerHTML=`<img src="${esc(thumb(cover(latest)))}" alt="">`+(preview(latest)&&!reduce&&!mobile?`<video src="${esc(preview(latest))}" muted loop playsinline autoplay preload="metadata"></video>`:'');
-  $('#latest').onclick=()=>openLB(li);}
+/* LATEST WORK: the 5 newest uploads, by themselves. scripts/added.py dates each work; one without a date yet counts as the newest */
+{const LW=[...flat].map((it,i)=>({it,i,d:it.added||'9999'})).filter(x=>cover(x.it)||x.it.img).sort((a,b)=>a.d<b.d?1:a.d>b.d?-1:a.i-b.i).slice(0,5);
+const lb=$('#latest'),lt=$('#latestThumb'),lx=$('#latestTitle');let n=0,hold=false;
+const pic=it=>thumb(cover(it)||it.img);
+const showL=k=>{n=k;const it=LW[k].it,t=it.title.split(' · ')[0];
+  const f=document.createElement('span');f.className='lf';
+  f.innerHTML=`<img src="${esc(pic(it))}" alt="">`+(preview(it)&&!reduce&&!mobile?`<video src="${esc(preview(it))}" muted loop playsinline autoplay preload="metadata"></video>`:'');
+  const old=[...lt.children];lt.append(f);
+  lx.classList.remove('sw');void lx.offsetWidth;lx.textContent=t;if(old.length)lx.classList.add('sw');
+  lb.setAttribute('aria-label','Latest work: '+t);
+  if(old.length){f.classList.add('in');setTimeout(()=>old.forEach(o=>o.remove()),650)}};
+if(LW.length){showL(0);lb.onclick=()=>openLB(LW[n].i);
+  lb.addEventListener('pointerenter',()=>hold=true);lb.addEventListener('focus',()=>{if(lb.matches(':focus-visible'))hold=true});['pointerleave','blur'].forEach(e=>lb.addEventListener(e,()=>hold=false));
+  /* the first one gets its full turn: count only while the page is really in view (intro gone, no viewer open) */
+  let wait=0;if(LW.length>1&&!reduce)setInterval(()=>{const io=document.getElementById('intro');
+    if((io&&!io.classList.contains('gone'))||hold||document.hidden||document.body.style.overflow==='hidden'){wait=0;return}
+    if(++wait<9)return;wait=0;const k=(n+1)%LW.length,im=new Image();im.onload=()=>{if(!hold)showL(k)};im.src=pic(LW[k].it)},500);}}
 /* BACK TO TOP */
 const tp=$('#totop');let docH=0;const measure=()=>{docH=document.documentElement.scrollHeight-innerHeight};measure();
 if(window.ResizeObserver)new ResizeObserver(()=>{measure();onT()}).observe(document.body);addEventListener('resize',measure,{passive:true});

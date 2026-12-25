@@ -20,8 +20,10 @@ import subprocess
 
 from PIL import Image, ImageFilter, ImageEnhance
 
+import added
 from common import ROOT, SITE, cover, has_page, load, slugs
 
+added.run()  # new works get their upload date, so Latest Work picks them up
 P = load()
 OUT, OG = ROOT / "w", ROOT / "assets" / "og"
 OUT.mkdir(exist_ok=True)

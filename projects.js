@@ -65,7 +65,6 @@ window.PROJECTS = {
    "client": "بنك شفاء الأطفال · Cure Bank For Kids",
    "year": 2026,
    "type": "AI launch film · 2:40 · 30s TV spot on Shahid",
-   "latest": true,
    "pos": "50% 30%",
    "badge": "Aired on Shahid",
    "episodes": [
@@ -78,7 +77,9 @@ window.PROJECTS = {
      "file": "assets/videos/cbk-tv-spot-30s.mp4"
     }
    ],
-   "epsWord": "cuts"
+   "epsWord": "cuts",
+   "added": "2026-12-19T12:38Z",
+   "added_cuts": 2
   },
   {
    "section": "films",
@@ -87,7 +88,8 @@ window.PROJECTS = {
    "title": "15 Years of Egyptian Cure Bank",
    "client": "Egyptian Cure Bank",
    "year": 2025,
-   "type": "Anniversary film"
+   "type": "Anniversary film",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "films",
@@ -98,7 +100,8 @@ window.PROJECTS = {
    "title": "10 Years of Together For Better Life",
    "client": "معًا لحياة أفضل · TFBL",
    "year": 2026,
-   "type": "Anniversary motion film · 4:34"
+   "type": "Anniversary motion film · 4:34",
+   "added": "2026-12-08T13:31Z"
   },
   {
    "section": "films",
@@ -111,7 +114,8 @@ window.PROJECTS = {
    "type": "AI film · type animation",
    "badge": "Award-winning",
    "embed": "https://www-ccv.adobe.io/v1/player/ccv/6BhQUMAByUM/embed?api_key=behance1&bgcolor=%23000000",
-   "preview": "assets/previews/al-mouled-behance.mp4"
+   "preview": "assets/previews/al-mouled-behance.mp4",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "films",
@@ -153,7 +157,9 @@ window.PROJECTS = {
      "file": "assets/videos/rcrc-map.mp4"
     }
    ],
-   "epsWord": "sequences"
+   "epsWord": "sequences",
+   "added": "2026-12-13T13:43Z",
+   "added_cuts": 7
   },
   {
    "section": "films",
@@ -166,7 +172,8 @@ window.PROJECTS = {
    "client": "معًا لحياة أفضل · TFBL",
    "year": 2026,
    "type": "AI cause film · 1:12",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T15:08Z"
   },
   {
    "section": "films",
@@ -176,7 +183,8 @@ window.PROJECTS = {
    "cover": "assets/covers/toyota-amtc-ramadan.webp",
    "title": "Toyota × AMTC — Ramadan",
    "client": "Toyota · AMTC",
-   "type": "Motion commercial"
+   "type": "Motion commercial",
+   "added": "2026-12-08T16:13Z"
   },
   {
    "section": "films",
@@ -186,7 +194,8 @@ window.PROJECTS = {
    "cover": "assets/covers/sipes-eid.webp",
    "title": "SIPES — Eid Mubarak",
    "client": "SIPES",
-   "type": "Motion film"
+   "type": "Motion film",
+   "added": "2026-12-08T16:13Z"
   },
   {
    "section": "films",
@@ -221,7 +230,9 @@ window.PROJECTS = {
     }
    ],
    "epsWord": "pieces",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-23T11:05Z",
+   "added_cuts": 4
   },
   {
    "section": "films",
@@ -233,7 +244,8 @@ window.PROJECTS = {
    "title": "Zabehaty — Rutab Season · موسم الرطب يجمعنا",
    "client": "Zabehaty · Oasis Livestock",
    "type": "AI commercial",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T11:38Z"
   },
   {
    "section": "films",
@@ -242,7 +254,8 @@ window.PROJECTS = {
    "title": "Al-Mouled Al-Nabawy",
    "client": "Target Digital Solutions",
    "year": 2025,
-   "type": "AI film"
+   "type": "AI film",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "films",
@@ -253,7 +266,8 @@ window.PROJECTS = {
    "title": "SIPES — The Painters",
    "client": "SIPES",
    "year": 2026,
-   "type": "AI commercial · 0:39"
+   "type": "AI commercial · 0:39",
+   "added": "2026-12-12T23:06Z"
   },
   {
    "section": "films",
@@ -266,7 +280,8 @@ window.PROJECTS = {
    "client": "SIPES",
    "year": 2026,
    "type": "AI ad · 0:20",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-21T11:39Z"
   },
   {
    "section": "films",
@@ -291,7 +306,9 @@ window.PROJECTS = {
    ],
    "epsWord": "films",
    "pos": "50% 45%",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T12:10Z",
+   "added_cuts": 2
   },
   {
    "section": "films",
@@ -302,7 +319,8 @@ window.PROJECTS = {
    "title": "Abstract — Revealing the Essence",
    "client": "Abstract",
    "type": "AI real-estate film",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T12:10Z"
   },
   {
    "section": "films",
@@ -314,7 +332,8 @@ window.PROJECTS = {
    "client": "Al-Baqiyat Al-Salihat",
    "type": "AI cause film",
    "pos": "50% 22%",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T12:10Z"
   },
   {
    "section": "films",
@@ -325,7 +344,8 @@ window.PROJECTS = {
    "title": "Al-Baqiyat — The Long Night",
    "client": "Al-Baqiyat Al-Salihat",
    "type": "AI cause film",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T12:10Z"
   },
   {
    "section": "films",
@@ -337,7 +357,8 @@ window.PROJECTS = {
    "client": "Al-Baqiyat Al-Salihat",
    "type": "AI cause film",
    "pos": "50% 35%",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T12:10Z"
   },
   {
    "section": "films",
@@ -348,7 +369,8 @@ window.PROJECTS = {
    "title": "Egyptian Cure Bank — Treatment Is Closer · العلاج بقى أقرب",
    "client": "Egyptian Cure Bank",
    "type": "AI cause film",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T12:10Z"
   },
   {
    "section": "films",
@@ -358,7 +380,8 @@ window.PROJECTS = {
    "cover": "assets/covers/tfbl-ramadan-ad.webp",
    "title": "Together For Better Life — Ramadan",
    "client": "Together For Better Life",
-   "type": "AI cause film"
+   "type": "AI cause film",
+   "added": "2026-12-13T12:10Z"
   },
   {
    "section": "films",
@@ -370,7 +393,8 @@ window.PROJECTS = {
    "client": "Together For Better Life",
    "type": "AI cause film",
    "pos": "50% 30%",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T12:10Z"
   },
   {
    "section": "films",
@@ -382,7 +406,8 @@ window.PROJECTS = {
    "title": "Together For Better Life — Clean Water at Home",
    "client": "Together For Better Life",
    "type": "AI cause film",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T13:28Z"
   },
   {
    "section": "films",
@@ -394,7 +419,8 @@ window.PROJECTS = {
    "title": "Together For Better Life — Rebuilding Homes",
    "client": "Together For Better Life",
    "type": "AI cause film",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T13:28Z"
   },
   {
    "section": "films",
@@ -405,7 +431,8 @@ window.PROJECTS = {
    "title": "Ohaybab Qalbi — أحيباب قلبي (feat. Sheikh Hassan Haffar)",
    "client": "Damascus Records",
    "year": 2026,
-   "type": "AI music video"
+   "type": "AI music video",
+   "added": "2026-12-13T13:28Z"
   },
   {
    "section": "films",
@@ -415,7 +442,8 @@ window.PROJECTS = {
    "cover": "assets/covers/made-in-egypt-gate-platform.webp",
    "title": "Made in Egypt Gate — Your Gateway to Egyptian Industry",
    "client": "Made in Egypt Gate",
-   "type": "Platform film"
+   "type": "Platform film",
+   "added": "2026-12-13T12:10Z"
   },
   {
    "section": "films",
@@ -426,7 +454,8 @@ window.PROJECTS = {
    "title": "ESID — Connecting Industry with Opportunity",
    "client": "Egyptian Society for Industrial Development",
    "type": "AI corporate film",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T12:10Z"
   },
   {
    "section": "films",
@@ -436,7 +465,8 @@ window.PROJECTS = {
    "cover": "assets/covers/mainfold-location-tracking.webp",
    "title": "Mainfold — Financial District 2, New Capital",
    "client": "Earthfolds · Mainfold",
-   "type": "Editing & 3D tracking"
+   "type": "Editing & 3D tracking",
+   "added": "2026-12-13T12:23Z"
   },
   {
    "section": "films",
@@ -447,7 +477,8 @@ window.PROJECTS = {
    "title": "Samy Salem — A Sweet Story from Port Said · حكاية حلوة من بورسعيد",
    "client": "Samy Salem",
    "type": "AI brand film",
-   "ar": 0.563
+   "ar": 0.563,
+   "added": "2026-12-13T11:54Z"
   },
   {
    "section": "films",
@@ -458,7 +489,8 @@ window.PROJECTS = {
    "title": "Samy Salem — The Basbosa Story · أحلى بسبوسة",
    "client": "Samy Salem",
    "type": "AI origin-story film",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T11:54Z"
   },
   {
    "section": "films",
@@ -469,7 +501,8 @@ window.PROJECTS = {
    "title": "Samy Salem — Cassata · كاساتا",
    "client": "Samy Salem",
    "type": "AI origin-story film",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T12:10Z"
   },
   {
    "section": "films",
@@ -480,7 +513,8 @@ window.PROJECTS = {
    "title": "SAG × MG — Black Friday Race",
    "client": "SAG · Salama Automotive",
    "type": "AI commercial",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T12:10Z"
   },
   {
    "section": "films",
@@ -492,7 +526,8 @@ window.PROJECTS = {
    "client": "Cooperation Petroleum",
    "type": "AI commercial",
    "pos": "50% 55%",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T12:10Z"
   },
   {
    "section": "films",
@@ -504,7 +539,8 @@ window.PROJECTS = {
    "client": "Target Digital Solutions",
    "type": "AI film",
    "pos": "50% 40%",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T12:10Z"
   },
   {
    "section": "films",
@@ -513,7 +549,8 @@ window.PROJECTS = {
    "title": "A Dialysis Machine, One Tap Away — جهاز غسيل كلوي",
    "client": "Egyptian Cure Bank",
    "year": 2025,
-   "type": "Cause film"
+   "type": "Cause film",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "films",
@@ -522,7 +559,8 @@ window.PROJECTS = {
    "title": "Because of the Heart — بسبب القلب",
    "client": "Egyptian Cure Bank",
    "year": 2025,
-   "type": "Cause film"
+   "type": "Cause film",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "films",
@@ -531,7 +569,8 @@ window.PROJECTS = {
    "title": "A Forgotten Voice — صوت منسي",
    "client": "Together For Better Life",
    "year": 2025,
-   "type": "Cause film"
+   "type": "Cause film",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "films",
@@ -541,7 +580,8 @@ window.PROJECTS = {
    "client": "Together For Better Life",
    "year": 2025,
    "type": "Cause film",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "films",
@@ -551,7 +591,8 @@ window.PROJECTS = {
    "client": "Al-Baqiyat Al-Salihat",
    "year": 2025,
    "type": "Cause film",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "films",
@@ -561,7 +602,8 @@ window.PROJECTS = {
    "client": "Al-Baqiyat Al-Salihat",
    "year": 2024,
    "type": "Cause film",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "films",
@@ -571,7 +613,8 @@ window.PROJECTS = {
    "client": "SIPES",
    "year": 2025,
    "type": "Activation film",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "films",
@@ -580,7 +623,8 @@ window.PROJECTS = {
    "title": "SIPES — Ramadan Rewards",
    "client": "SIPES",
    "year": 2025,
-   "type": "Commercial"
+   "type": "Commercial",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "films",
@@ -590,7 +634,8 @@ window.PROJECTS = {
    "client": "SIPES",
    "year": 2025,
    "type": "Campaign video",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "films",
@@ -600,7 +645,8 @@ window.PROJECTS = {
    "client": "SAG · Salama Automotive",
    "year": 2025,
    "type": "Commercial",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "films",
@@ -609,7 +655,8 @@ window.PROJECTS = {
    "title": "A Moment Never Forgotten — لحظة متتنسيش",
    "client": "Egyptian Cure Bank",
    "year": 2025,
-   "type": "Motion video"
+   "type": "Motion video",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "films",
@@ -618,7 +665,8 @@ window.PROJECTS = {
    "title": "A Moment That Matters — لحظة بتفرق",
    "client": "Egyptian Cure Bank",
    "year": 2025,
-   "type": "Motion video"
+   "type": "Motion video",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "films",
@@ -628,7 +676,8 @@ window.PROJECTS = {
    "client": "Arabiata Kuwait",
    "year": 2025,
    "type": "Food reel",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "films",
@@ -638,7 +687,8 @@ window.PROJECTS = {
    "client": "Qaid",
    "year": 2025,
    "type": "Commercial",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "films",
@@ -648,7 +698,8 @@ window.PROJECTS = {
    "client": "Abo El Seed",
    "year": 2025,
    "type": "Reel",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "films",
@@ -657,7 +708,8 @@ window.PROJECTS = {
    "title": "Aldora — Furnish the Whole Chalet",
    "client": "Aldora",
    "year": 2025,
-   "type": "Motion video"
+   "type": "Motion video",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "films",
@@ -667,7 +719,8 @@ window.PROJECTS = {
    "client": "Palestine Cola",
    "year": 2025,
    "type": "Product reel",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "films",
@@ -677,7 +730,8 @@ window.PROJECTS = {
    "client": "POA — Piece of Art",
    "year": 2024,
    "type": "Showreel",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "animation",
@@ -686,7 +740,8 @@ window.PROJECTS = {
    "title": "Mary Anning — ماري أنينج",
    "client": "ITI",
    "year": 2025,
-   "type": "2D animation"
+   "type": "2D animation",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "animation",
@@ -698,7 +753,8 @@ window.PROJECTS = {
    "title": "Zabehaty — Eid Al-Adha · عيد الأضحى",
    "client": "Zabehaty · Oasis Livestock",
    "type": "2D motion film",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T11:38Z"
   },
   {
    "section": "animation",
@@ -738,7 +794,9 @@ window.PROJECTS = {
      "ar": 0.562
     }
    ],
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T11:38Z",
+   "added_cuts": 5
   },
   {
    "section": "animation",
@@ -750,7 +808,8 @@ window.PROJECTS = {
    "client": "Maqam Al Oud · Target",
    "year": 2026,
    "type": "Branding & packaging",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T12:32Z"
   },
   {
    "section": "animation",
@@ -762,7 +821,8 @@ window.PROJECTS = {
    "client": "Markaship · Target",
    "year": 2026,
    "type": "Branding motion",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T12:32Z"
   },
   {
    "section": "animation",
@@ -773,7 +833,8 @@ window.PROJECTS = {
    "title": "Rewired to Grow — Branding Motion",
    "client": "Rewired to Grow",
    "type": "Branding motion",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T11:38Z"
   },
   {
    "section": "animation",
@@ -785,7 +846,8 @@ window.PROJECTS = {
    "client": "بنك شفاء الأطفال · Cure Bank For Kids",
    "year": 2026,
    "type": "2D animated film",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T13:19Z"
   },
   {
    "section": "animation",
@@ -797,7 +859,8 @@ window.PROJECTS = {
    "client": "بنك شفاء الأطفال · Cure Bank For Kids",
    "year": 2026,
    "type": "Motion explainer · mascot",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T13:19Z"
   },
   {
    "section": "animation",
@@ -808,7 +871,8 @@ window.PROJECTS = {
    "title": "Wed Edris — Powder & Pukka",
    "client": "Wed Edris Perfume",
    "type": "Collage animation · perfume",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T16:13Z"
   },
   {
    "section": "animation",
@@ -818,7 +882,8 @@ window.PROJECTS = {
    "cover": "assets/covers/ksa-prisons-safety.webp",
    "title": "General Directorate of Prisons — Safety",
    "client": "General Directorate of Prisons · KSA",
-   "type": "Motion infographic · 1:51"
+   "type": "Motion infographic · 1:51",
+   "added": "2026-12-08T16:13Z"
   },
   {
    "section": "animation",
@@ -829,7 +894,8 @@ window.PROJECTS = {
    "type": "Case study · Behance",
    "url": "https://www.behance.net/gallery/187473771/Mary-Anning-_-",
    "cover": "assets/covers/behance-mary-anning.webp",
-   "pos": "50% 40%"
+   "pos": "50% 40%",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "animation",
@@ -839,7 +905,8 @@ window.PROJECTS = {
    "cover": "assets/covers/target-showreel.webp",
    "title": "Target — Agency Showreel",
    "client": "Target Digital Solutions",
-   "type": "Motion showreel"
+   "type": "Motion showreel",
+   "added": "2026-12-13T13:23Z"
   },
   {
    "section": "animation",
@@ -851,7 +918,8 @@ window.PROJECTS = {
    "client": "SIPES",
    "year": 2026,
    "type": "Campaign motion · 0:29",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-21T11:37Z"
   },
   {
    "section": "animation",
@@ -863,7 +931,8 @@ window.PROJECTS = {
    "client": "SIPES",
    "year": 2026,
    "type": "App campaign motion · 0:48",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-21T11:37Z"
   },
   {
    "section": "animation",
@@ -873,7 +942,8 @@ window.PROJECTS = {
    "client": "Markaship",
    "year": 2025,
    "type": "Explainer",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "logo",
@@ -883,7 +953,8 @@ window.PROJECTS = {
    "title": "Meras Developments",
    "client": "Meras Developments",
    "year": 2026,
-   "type": "Logo motion"
+   "type": "Logo motion",
+   "added": "2026-12-08T12:32Z"
   },
   {
    "section": "logo",
@@ -894,7 +965,8 @@ window.PROJECTS = {
    "client": "Rewired to Grow",
    "year": 2026,
    "type": "Logo motion",
-   "ar": 0.75
+   "ar": 0.75,
+   "added": "2026-12-08T12:33Z"
   },
   {
    "section": "logo",
@@ -905,7 +977,8 @@ window.PROJECTS = {
    "client": "Future Commercial Center",
    "year": 2026,
    "type": "Logo motion",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T12:35Z"
   },
   {
    "section": "logo",
@@ -915,7 +988,8 @@ window.PROJECTS = {
    "title": "Areej Furniture",
    "client": "Areej Furniture",
    "year": 2026,
-   "type": "Logo motion"
+   "type": "Logo motion",
+   "added": "2026-12-08T12:36Z"
   },
   {
    "section": "logo",
@@ -926,7 +1000,8 @@ window.PROJECTS = {
    "client": "EGY Silver",
    "year": 2026,
    "type": "Logo motion",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T12:22Z"
   },
   {
    "section": "logo",
@@ -939,7 +1014,8 @@ window.PROJECTS = {
    "client": "Egyptian Cure Bank",
    "year": 2025,
    "type": "Logo motion",
-   "ar": 1.0
+   "ar": 1.0,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "logo",
@@ -952,7 +1028,8 @@ window.PROJECTS = {
    "client": "SIPES",
    "year": 2025,
    "type": "Outro",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "logo",
@@ -965,7 +1042,8 @@ window.PROJECTS = {
    "client": "Markaship",
    "year": 2025,
    "type": "Outro",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "logo",
@@ -978,7 +1056,8 @@ window.PROJECTS = {
    "client": "Cairo Gourmet",
    "year": 2025,
    "type": "Logo motion",
-   "ar": 1.0
+   "ar": 1.0,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "logo",
@@ -991,7 +1070,8 @@ window.PROJECTS = {
    "client": "Fitova",
    "year": 2025,
    "type": "Logo motion",
-   "ar": 1.0
+   "ar": 1.0,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "logo",
@@ -1004,7 +1084,8 @@ window.PROJECTS = {
    "client": "Aubusson Design",
    "year": 2025,
    "type": "Outro",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "logo",
@@ -1017,7 +1098,8 @@ window.PROJECTS = {
    "client": "Happy Home Academy",
    "year": 2025,
    "type": "Logo motion",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "logo",
@@ -1030,7 +1112,8 @@ window.PROJECTS = {
    "client": "Target Zone",
    "year": 2024,
    "type": "Logo motion",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "logo",
@@ -1040,7 +1123,8 @@ window.PROJECTS = {
    "title": "Sevecen Toys",
    "client": "Sevecen Toys",
    "type": "Logo motion",
-   "ar": 1.0
+   "ar": 1.0,
+   "added": "2026-12-13T11:17Z"
   },
   {
    "section": "logo",
@@ -1050,7 +1134,8 @@ window.PROJECTS = {
    "title": "Ashtar Resto Cafe",
    "client": "Ashtar Resto Cafe",
    "type": "Logo motion",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T11:17Z"
   },
   {
    "section": "logo",
@@ -1059,7 +1144,8 @@ window.PROJECTS = {
    "cover": "assets/covers/eighty-four-logo.webp",
    "title": "Eighty Four Kitchen",
    "client": "Eighty Four Kitchen",
-   "type": "Logo motion"
+   "type": "Logo motion",
+   "added": "2026-12-13T11:17Z"
   },
   {
    "section": "brand",
@@ -1222,7 +1308,8 @@ window.PROJECTS = {
      "group": "AI photoshoot",
      "src": "assets/work/samy-salem-mawlid/38.webp"
     }
-   ]
+   ],
+   "added": "2026-12-13T11:54Z"
   },
   {
    "section": "brand",
@@ -1231,7 +1318,8 @@ window.PROJECTS = {
    "title": "Bella",
    "client": "Bella",
    "year": 2023,
-   "type": "Branding"
+   "type": "Branding",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "brand",
@@ -1240,7 +1328,8 @@ window.PROJECTS = {
    "title": "7areef",
    "client": "7areef",
    "year": 2024,
-   "type": "Logo & branding"
+   "type": "Logo & branding",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "brand",
@@ -1307,7 +1396,8 @@ window.PROJECTS = {
      "group": "Print files",
      "src": "assets/work/samy-salem-new-year/14.webp"
     }
-   ]
+   ],
+   "added": "2026-12-13T13:18Z"
   },
   {
    "section": "brand",
@@ -1316,7 +1406,8 @@ window.PROJECTS = {
    "title": "Base",
    "client": "Base",
    "year": 2024,
-   "type": "Logo & branding"
+   "type": "Logo & branding",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "brand",
@@ -1326,7 +1417,8 @@ window.PROJECTS = {
    "client": "Wed Edris Perfume",
    "year": 2024,
    "type": "Packaging",
-   "cover": "assets/covers/pack-aura.webp"
+   "cover": "assets/covers/pack-aura.webp",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "brand",
@@ -1335,7 +1427,8 @@ window.PROJECTS = {
    "title": "Elaf Developments",
    "client": "Elaf Developments",
    "year": 2024,
-   "type": "Company profile"
+   "type": "Company profile",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "brand",
@@ -1345,7 +1438,8 @@ window.PROJECTS = {
    "client": "Wed Edris Perfume",
    "year": 2024,
    "type": "Packaging",
-   "cover": "assets/covers/pack-coral.webp"
+   "cover": "assets/covers/pack-coral.webp",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "brand",
@@ -1354,7 +1448,8 @@ window.PROJECTS = {
    "title": "Baroon",
    "client": "Baroon",
    "year": 2024,
-   "type": "Packaging"
+   "type": "Packaging",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "brand",
@@ -1363,7 +1458,8 @@ window.PROJECTS = {
    "title": "Baroon — Menu",
    "client": "Baroon",
    "year": 2024,
-   "type": "Menu"
+   "type": "Menu",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "brand",
@@ -1372,7 +1468,8 @@ window.PROJECTS = {
    "cover": "assets/covers/samy-salem-rollup.webp",
    "title": "Samy Salem — Event Roll-up · رول أب",
    "client": "Samy Salem",
-   "type": "Print · roll-up banner"
+   "type": "Print · roll-up banner",
+   "added": "2026-12-13T12:27Z"
   },
   {
    "section": "brand",
@@ -1381,7 +1478,8 @@ window.PROJECTS = {
    "title": "Sukoon Al Mabani — Sokoon 118",
    "client": "Sukoon Al Mabani",
    "year": 2025,
-   "type": "Real-estate campaign"
+   "type": "Real-estate campaign",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "brand",
@@ -1390,7 +1488,8 @@ window.PROJECTS = {
    "title": "Sukoon Al Mabani — Sokoon Al-Hamra 119",
    "client": "Sukoon Al Mabani",
    "year": 2025,
-   "type": "Brochure"
+   "type": "Brochure",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "brand",
@@ -1399,7 +1498,8 @@ window.PROJECTS = {
    "title": "Lem Contracting",
    "client": "Lem Contracting",
    "year": 2025,
-   "type": "Company profile"
+   "type": "Company profile",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "brand",
@@ -1408,7 +1508,8 @@ window.PROJECTS = {
    "title": "El Yusser",
    "client": "El Yusser",
    "year": 2024,
-   "type": "Company profile"
+   "type": "Company profile",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "brand",
@@ -1417,7 +1518,8 @@ window.PROJECTS = {
    "title": "Aldora",
    "client": "Aldora",
    "year": 2024,
-   "type": "Brochure"
+   "type": "Brochure",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "brand",
@@ -1426,7 +1528,8 @@ window.PROJECTS = {
    "title": "Saudi Sports Academies Forum",
    "client": "Saudi Sports Academies Forum",
    "year": 2025,
-   "type": "Event identity"
+   "type": "Event identity",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "brand",
@@ -1435,7 +1538,8 @@ window.PROJECTS = {
    "title": "4Sure Events",
    "client": "4Sure",
    "year": 2023,
-   "type": "Presentation"
+   "type": "Presentation",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "brand",
@@ -1444,7 +1548,8 @@ window.PROJECTS = {
    "title": "AW Cooling",
    "client": "AW Cooling",
    "year": 2023,
-   "type": "Presentation"
+   "type": "Presentation",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "brand",
@@ -1453,7 +1558,8 @@ window.PROJECTS = {
    "title": "Aldora — 30% Off Roll-ups",
    "client": "Aldora",
    "year": 2024,
-   "type": "Print · roll-up banners"
+   "type": "Print · roll-up banners",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "brand",
@@ -1463,7 +1569,8 @@ window.PROJECTS = {
    "year": 2022,
    "type": "2D design · Behance",
    "url": "https://www.behance.net/gallery/142124365/ITI-Graduation-Project-(2D-Design-Track)-GODWIT",
-   "cover": "assets/covers/behance-godwit.webp"
+   "cover": "assets/covers/behance-godwit.webp",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "brand",
@@ -1473,7 +1580,8 @@ window.PROJECTS = {
    "year": 2022,
    "type": "Editorial · Behance",
    "url": "https://www.behance.net/gallery/142634833/Otaku-magazine-pamphlet-and-calendar",
-   "cover": "assets/covers/behance-otaku.webp"
+   "cover": "assets/covers/behance-otaku.webp",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "brand",
@@ -1483,7 +1591,8 @@ window.PROJECTS = {
    "year": 2022,
    "type": "Rebranding · Behance",
    "url": "https://www.behance.net/gallery/134937433/Grand-egyptien-museum-rebranding",
-   "cover": "assets/covers/behance-gem.webp"
+   "cover": "assets/covers/behance-gem.webp",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "brand",
@@ -1493,7 +1602,8 @@ window.PROJECTS = {
    "year": 2023,
    "type": "Web design · Behance",
    "url": "https://www.behance.net/gallery/183856723/Nova-Medical-Web-Design-Development",
-   "cover": "assets/covers/behance-nova.webp"
+   "cover": "assets/covers/behance-nova.webp",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "social",
@@ -1520,7 +1630,9 @@ window.PROJECTS = {
      "ar": 0.562
     }
    ],
-   "epsWord": "screens"
+   "epsWord": "screens",
+   "added": "2026-12-13T11:38Z",
+   "added_cuts": 3
   },
   {
    "section": "social",
@@ -1531,7 +1643,8 @@ window.PROJECTS = {
    "title": "Wed Edris — Aura",
    "client": "Wed Edris Perfume",
    "type": "Social motion ad",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T16:13Z"
   },
   {
    "section": "social",
@@ -1542,7 +1655,8 @@ window.PROJECTS = {
    "title": "SAG — Royal Club",
    "client": "SAG · Salama Automotive",
    "type": "Social motion ad",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T16:13Z"
   },
   {
    "section": "social",
@@ -1553,7 +1667,8 @@ window.PROJECTS = {
    "title": "Go Green — Go Electric",
    "client": "Go Green",
    "type": "Social motion ad",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T16:13Z"
   },
   {
    "section": "social",
@@ -1564,7 +1679,8 @@ window.PROJECTS = {
    "title": "Aldora — The Salon",
    "client": "Aldora",
    "type": "Social motion ad",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T16:13Z"
   },
   {
    "section": "social",
@@ -1574,7 +1690,8 @@ window.PROJECTS = {
    "client": "Akady",
    "year": 2025,
    "type": "Social motion ad",
-   "ar": 1.0
+   "ar": 1.0,
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "social",
@@ -1585,7 +1702,8 @@ window.PROJECTS = {
    "title": "Arabiata — Om Ali",
    "client": "Arabiata Kuwait",
    "type": "Social motion ad",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T16:13Z"
   },
   {
    "section": "social",
@@ -1596,7 +1714,8 @@ window.PROJECTS = {
    "title": "Arabiata — From the Pot",
    "client": "Arabiata Kuwait",
    "type": "Social motion ad",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T11:38Z"
   },
   {
    "section": "social",
@@ -1607,7 +1726,8 @@ window.PROJECTS = {
    "title": "Arabiata — Choose a Healthy Life · اختار حياة هيلثي",
    "client": "Arabiata Kuwait",
    "type": "Social motion ad",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T11:38Z"
   },
   {
    "section": "social",
@@ -1618,7 +1738,8 @@ window.PROJECTS = {
    "title": "Arabiata — Game Night",
    "client": "Arabiata Kuwait",
    "type": "Social motion ad",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T11:38Z"
   },
   {
    "section": "social",
@@ -1629,7 +1750,8 @@ window.PROJECTS = {
    "title": "T Break — Two Deals",
    "client": "T Break",
    "type": "Social motion ad",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T11:38Z"
   },
   {
    "section": "social",
@@ -1640,7 +1762,8 @@ window.PROJECTS = {
    "title": "T Break — Surprise Offers Wheel",
    "client": "T Break",
    "type": "Social motion ad",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-13T11:38Z"
   },
   {
    "section": "social",
@@ -1651,7 +1774,8 @@ window.PROJECTS = {
    "title": "SIPES — Painters Map",
    "client": "SIPES",
    "type": "Social motion",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T16:13Z"
   },
   {
    "section": "social",
@@ -1661,7 +1785,8 @@ window.PROJECTS = {
    "title": "SIPES — S70 Launch",
    "client": "SIPES",
    "year": 2026,
-   "type": "Product launch ad · 0:30"
+   "type": "Product launch ad · 0:30",
+   "added": "2026-12-12T23:04Z"
   },
   {
    "section": "social",
@@ -1671,7 +1796,8 @@ window.PROJECTS = {
    "title": "SIPES — Back to School",
    "client": "SIPES",
    "year": 2026,
-   "type": "Campaign video · 0:51"
+   "type": "Campaign video · 0:51",
+   "added": "2026-12-12T23:04Z"
   },
   {
    "section": "social",
@@ -1681,7 +1807,8 @@ window.PROJECTS = {
    "title": "SIPES — Retro",
    "client": "SIPES",
    "year": 2026,
-   "type": "Social ad · 0:41"
+   "type": "Social ad · 0:41",
+   "added": "2026-12-12T23:04Z"
   },
   {
    "section": "social",
@@ -1692,7 +1819,8 @@ window.PROJECTS = {
    "title": "Wed Edris — Gift Box",
    "client": "Wed Edris Perfume",
    "type": "Social motion ad",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T16:13Z"
   },
   {
    "section": "social",
@@ -1703,7 +1831,8 @@ window.PROJECTS = {
    "title": "SAG — Every 10,000 km",
    "client": "SAG · Salama Automotive",
    "type": "Social motion ad",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T16:13Z"
   },
   {
    "section": "social",
@@ -1714,7 +1843,8 @@ window.PROJECTS = {
    "title": "Aldora — Lazy Boy",
    "client": "Aldora",
    "type": "Social motion ad",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T16:13Z"
   },
   {
    "section": "social",
@@ -1725,7 +1855,8 @@ window.PROJECTS = {
    "title": "Wed Edris — Saudi National Day",
    "client": "Wed Edris Perfume",
    "type": "Social motion ad",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T16:13Z"
   },
   {
    "section": "social",
@@ -1736,7 +1867,8 @@ window.PROJECTS = {
    "title": "SAG — Biggest Service Center",
    "client": "SAG · Salama Automotive",
    "type": "Social motion ad",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T16:13Z"
   },
   {
    "section": "social",
@@ -1747,7 +1879,8 @@ window.PROJECTS = {
    "title": "Wed Edris — Enchanting Blend",
    "client": "Wed Edris Perfume",
    "type": "Social motion ad",
-   "ar": 0.562
+   "ar": 0.562,
+   "added": "2026-12-08T16:13Z"
   },
   {
    "section": "social",
@@ -1756,7 +1889,8 @@ window.PROJECTS = {
    "title": "Samy Salem — New Year Sweets",
    "client": "Samy Salem",
    "year": 2025,
-   "type": "Key visual"
+   "type": "Key visual",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "social",
@@ -1765,7 +1899,8 @@ window.PROJECTS = {
    "title": "Aldora — White Friday Dreams",
    "client": "Aldora",
    "year": 2024,
-   "type": "Social"
+   "type": "Social",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "social",
@@ -1774,7 +1909,8 @@ window.PROJECTS = {
    "title": "SAG — Play Time, Service Time",
    "client": "SAG · Salama Automotive",
    "year": 2024,
-   "type": "Social"
+   "type": "Social",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "social",
@@ -1783,7 +1919,8 @@ window.PROJECTS = {
    "title": "SAG — Open 12 Hours a Day",
    "client": "SAG · Salama Automotive",
    "year": 2024,
-   "type": "Social"
+   "type": "Social",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "social",
@@ -1792,7 +1929,8 @@ window.PROJECTS = {
    "title": "SAG — Drive Safe Checklist",
    "client": "SAG · Salama Automotive",
    "year": 2024,
-   "type": "Social"
+   "type": "Social",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "social",
@@ -1801,7 +1939,8 @@ window.PROJECTS = {
    "title": "Target — 6 October",
    "client": "Target Digital Solutions",
    "year": 2024,
-   "type": "Occasion"
+   "type": "Occasion",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "social",
@@ -1810,7 +1949,8 @@ window.PROJECTS = {
    "title": "Brown Sofa Chair",
    "client": "Furniture",
    "year": 2024,
-   "type": "Product"
+   "type": "Product",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "social",
@@ -1819,7 +1959,8 @@ window.PROJECTS = {
    "title": "Arabiata — The Taste of Eid",
    "client": "Arabiata Kuwait",
    "year": 2024,
-   "type": "Occasion"
+   "type": "Occasion",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "social",
@@ -1828,7 +1969,8 @@ window.PROJECTS = {
    "title": "Arabiata — Eid With Friends",
    "client": "Arabiata Kuwait",
    "year": 2024,
-   "type": "Occasion"
+   "type": "Occasion",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "social",
@@ -1837,7 +1979,8 @@ window.PROJECTS = {
    "title": "Aldora — Last Year's Prices",
    "client": "Aldora",
    "year": 2024,
-   "type": "Key visual"
+   "type": "Key visual",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "social",
@@ -1846,7 +1989,8 @@ window.PROJECTS = {
    "title": "Aldora — What Voids Your Warranty?",
    "client": "Aldora",
    "year": 2024,
-   "type": "Key visual"
+   "type": "Key visual",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "social",
@@ -1855,7 +1999,8 @@ window.PROJECTS = {
    "title": "Aldora — Eid Al-Adha",
    "client": "Aldora",
    "year": 2024,
-   "type": "Key visual"
+   "type": "Key visual",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "social",
@@ -1864,7 +2009,8 @@ window.PROJECTS = {
    "title": "Aldora — Hijri New Year 1446",
    "client": "Aldora",
    "year": 2024,
-   "type": "Key visual"
+   "type": "Key visual",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "social",
@@ -1873,7 +2019,8 @@ window.PROJECTS = {
    "title": "SAG — Sham El Nessim",
    "client": "SAG · Salama Automotive",
    "year": 2024,
-   "type": "Occasion"
+   "type": "Occasion",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "social",
@@ -1882,7 +2029,8 @@ window.PROJECTS = {
    "title": "Shawarma Loves Company — 10% Off",
    "client": "Shawarma Loves Company",
    "year": 2024,
-   "type": "Campaign"
+   "type": "Campaign",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "social",
@@ -1891,7 +2039,8 @@ window.PROJECTS = {
    "title": "Daikin — Ramadan at Home",
    "client": "Daikin",
    "year": 2024,
-   "type": "Occasion"
+   "type": "Occasion",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "social",
@@ -1901,7 +2050,8 @@ window.PROJECTS = {
    "year": 2024,
    "type": "Social visuals · Behance",
    "url": "https://www.behance.net/gallery/189075909/Wed-Edris-Social-Media-Visuals",
-   "cover": "assets/covers/behance-wededris.webp"
+   "cover": "assets/covers/behance-wededris.webp",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "social",
@@ -1911,7 +2061,8 @@ window.PROJECTS = {
    "year": 2024,
    "type": "Social visuals · Behance",
    "url": "https://www.behance.net/gallery/190215621/IRTH-Competition-Social-Media-Visuals",
-   "cover": "assets/covers/behance-irth.webp"
+   "cover": "assets/covers/behance-irth.webp",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "illustration",
@@ -1920,7 +2071,8 @@ window.PROJECTS = {
    "title": "The Owl Keeper — Character Design",
    "client": "ITI",
    "year": 2023,
-   "type": "Characters"
+   "type": "Characters",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "illustration",
@@ -1929,7 +2081,8 @@ window.PROJECTS = {
    "title": "The Owl Keeper — Alternate Design",
    "client": "ITI",
    "year": 2023,
-   "type": "Characters"
+   "type": "Characters",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "illustration",
@@ -1938,7 +2091,8 @@ window.PROJECTS = {
    "title": "Storm Over the Cliffs — Style Frame",
    "client": "ITI",
    "year": 2023,
-   "type": "Style frame"
+   "type": "Style frame",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "illustration",
@@ -1947,7 +2101,8 @@ window.PROJECTS = {
    "title": "Storm Over the Cliffs — Line Sketch",
    "client": "ITI",
    "year": 2023,
-   "type": "Style frame"
+   "type": "Style frame",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "illustration",
@@ -1966,7 +2121,8 @@ window.PROJECTS = {
      "drive": "1vdHaM0ZA0egV9qDnaUjsvm8Xon6-TPP3",
      "label": "Greyscale"
     }
-   ]
+   ],
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "illustration",
@@ -1975,7 +2131,8 @@ window.PROJECTS = {
    "title": "Where the Sword Rests — Thumbnails",
    "client": "ITI",
    "year": 2023,
-   "type": "Environment"
+   "type": "Environment",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "illustration",
@@ -1984,7 +2141,8 @@ window.PROJECTS = {
    "title": "Mary Anning — Storyboard",
    "client": "ITI",
    "year": 2023,
-   "type": "Storyboard"
+   "type": "Storyboard",
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "illustration",
@@ -2003,7 +2161,8 @@ window.PROJECTS = {
      "drive": "19qrke3djYr0IsU9IpoECjknmMMWZ5suD",
      "label": "Greyscale"
     }
-   ]
+   ],
+   "added": "2026-12-08T11:35Z"
   },
   {
    "section": "illustration",
@@ -2012,7 +2171,8 @@ window.PROJECTS = {
    "title": "The Ful Cart — عربية الفول",
    "client": "Personal",
    "year": 2023,
-   "type": "Illustration"
+   "type": "Illustration",
+   "added": "2026-12-08T11:35Z"
   }
  ],
  "clients": [
