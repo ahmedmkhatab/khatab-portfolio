@@ -65,6 +65,11 @@ for it in [i for i in P["items"] if has_page(i)]:
     if d:
         x.append(f"      <video:duration>{d}</video:duration>")
     x.append("    </video:video>\n  </url>")
+R = P.get("showreel") or {}
+if R.get("file"):
+    x += [f"  <url>\n    <loc>{SITE}showreel</loc>", "    <video:video>", f"      <video:thumbnail_loc>{SITE}assets/og/showreel.jpg</video:thumbnail_loc>",
+          f"      <video:title>Ahmed Khatab — {html.escape(R['title'])}</video:title>", f"      <video:description>{html.escape(R['title'])} by Ahmed Khatab, creative motion designer in Cairo.</video:description>",
+          f"      <video:content_loc>{SITE}{R['file']}</video:content_loc>", f"      <video:duration>{dur(R['file']) or 1}</video:duration>", "    </video:video>\n  </url>"]
 x.append("</urlset>\n")
 (ROOT / "sitemap.xml").write_text("\n".join(x))
 

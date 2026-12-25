@@ -246,6 +246,29 @@ for it, slug in zip(P["items"], SL):
         title=e(it["title"]), h1=rich(it["title"]), desc=e(desc), url=e(url), img=e(img), og="video.other" if it.get("file") else "website", cssv=CSSV, ld=ld,
         hero=hero, meta=" · ".join(e(b) for b in reversed(bits[:2])) + (f" · {bits[2]}" if len(bits) > 2 else ""), wa=WA,
         seckey=it["section"], sect=e(SECT[it["section"]]), more=more, rel=related(it)))
+# /showreel: its own page and share picture ("showreel" in projects.js; no "file" yet = coming soon, kept out of Google)
+R = P.get("showreel")
+if R:
+    og_image(ROOT / R["still"], OG / "showreel.jpg")
+    keep.add("showreel.jpg")
+    url, img = f"{SITE}showreel", f"{SITE}assets/og/showreel.jpg"
+    desc = f"{R['title']} by Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo."
+    main = {"@type": "WebPage", "name": R["title"], "url": url}
+    if R.get("file"):
+        d = dur(R["file"]) or 0
+        main = {"@type": "VideoObject", "@id": url + "#video", "name": f"Ahmed Khatab — {R['title']}", "description": desc, "thumbnailUrl": [img], "contentUrl": SITE + R["file"],
+                "url": url, "uploadDate": ADDED.get(R["file"], NOW), "duration": f"PT{d // 60}M{d % 60}S", "creator": {"@type": "Person", "@id": SITE + "#person", "name": "Ahmed Khatab", "url": SITE}}
+        w, h = size(R["file"])
+        hero = f'<video class="play" controls playsinline preload="metadata" poster="/{e(R["still"])}" width="{w}" height="{h}" style="aspect-ratio:{w}/{h}" aria-label="{e(R["title"])}" src="/{e(R["file"])}"></video>'
+    else:
+        hero = f'<img class="play" src="/{e(R["still"])}" width="1600" height="900" alt="{e(R["title"])}" />'
+    top = [x for x in P["items"] if x["section"] == "films" and cover(x)][:4]
+    page = FULL.format(title=e(R["title"]), h1=e(R["title"]), desc=e(desc), url=url, img=img, og="video.other" if R.get("file") else "website", cssv=CSSV,
+                       ld=json.dumps({"@context": "https://schema.org", "@graph": [main]}, ensure_ascii=False).replace("</", "<\\/"), hero=hero,
+                       meta="Ahmed Khatab" + ("" if R.get("file") else " · Coming soon"), wa=WA, seckey="films", sect=e(SECT["films"]), more="", rel=block("Selected work", top))
+    if not R.get("file"):
+        page = page.replace('content="index, follow, max-image-preview:large, max-video-preview:-1"', 'content="noindex, follow"')
+    (ROOT / "showreel.html").write_text(page)
 for f in OUT.glob("*.html"):
     if f.stem not in SL:
         f.unlink()

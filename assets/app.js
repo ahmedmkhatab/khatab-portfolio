@@ -188,7 +188,7 @@ document.querySelectorAll('a.cert').forEach(a=>a.addEventListener('click',e=>{e.
 /* SHARE: each work has its own link that shows its own picture and name in WhatsApp */
 const shareUrl=it=>`${location.origin}/w/${SLUG.get(it)}`;
 const sb=$('#lbs');
-if(sb)sb.onclick=async()=>{const it=flat[cur];if(!it)return;const url=shareUrl(it);
+if(sb)sb.onclick=async()=>{const it=cur===-2?P.showreel:flat[cur];if(!it)return;const url=cur===-2?location.origin+'/showreel':shareUrl(it);
   if(navigator.share&&!hover){try{await navigator.share({title:it.title+' — Ahmed Khatab',url})}catch(e){}return}
   try{await navigator.clipboard.writeText(url);sb.textContent='Link copied ✓'}catch(e){window.prompt('Copy this link',url)}
   setTimeout(()=>{sb.textContent='Share ↗'},2200)};
@@ -231,15 +231,83 @@ if(LW.length){showL(0);lb.onclick=()=>openLB(LW[n].i);
 const tp=$('#totop');let docH=0;const measure=()=>{docH=document.documentElement.scrollHeight-innerHeight};measure();
 if(window.ResizeObserver)new ResizeObserver(()=>{measure();onT()}).observe(document.body);addEventListener('resize',measure,{passive:true});
 const onT=()=>{const h=docH;tp.classList.toggle('show',scrollY>innerHeight*.8);tp.style.setProperty('--sp',(h>0?scrollY/h*100:0)+'%')};
-onT();tp.onclick=()=>scrollTo({top:0,behavior:reduce?'auto':'smooth'});
+onT();tp.onclick=()=>glide(null);
 
-/* REVEAL + COUNTERS */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
-  const b=e.target.querySelector('b[data-to]');
-  if(b&&!b.done&&!b.dataset.plain){b.done=1;const to=+b.dataset.to,suf=b.dataset.suf||'',t0=performance.now();
-    const f=t=>{const k=Math.max(0,Math.min(1,(t-t0)/1400)),v=Math.round(to*(1-Math.pow(1-k,3)));b.innerHTML=v+(suf?`<em>${suf}</em>`:'');if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
-  io.unobserve(e.target)}),{threshold:.12});
+/* SECTION TITLES: each line rises out of its own mask, then the rule and the text follow */
+if(!reduce)document.querySelectorAll('.shead.rv').forEach(sh=>{const h=sh.querySelector('h2');if(!h)return;const lines=[[]];
+  [...h.childNodes].forEach(n=>n.nodeName==='BR'?lines.push([]):lines[lines.length-1].push(n));h.textContent='';
+  lines.forEach((ns,i)=>{if(i)h.append(' ');const o=document.createElement('span'),s=document.createElement('span');o.className='ln';s.append(...ns);o.append(s);h.append(o)});
+  sh.classList.remove('rv');sh.classList.add('sp')});
+/* REVEAL: works that arrive together come in one after the other */
+const io=new IntersectionObserver(es=>{let k=0;es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;io.unobserve(t);
+  if(t.classList.contains('tile')&&!reduce&&k){t.style.transitionDelay=Math.min(k,7)*70+'ms';setTimeout(()=>{t.style.transitionDelay=''},1500)}k++;
+  t.classList.add('in')})},{threshold:.12});
 document.querySelectorAll('.rv,.tile:not([hidden])').forEach(el=>io.observe(el));
+const ho=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ho.unobserve(e.target)}}),{rootMargin:'0px 0px -14% 0px',threshold:.2});
+document.querySelectorAll('.shead.sp').forEach(el=>ho.observe(el));
+/* NUMBERS: wait at the start value, count once they are really on screen, and count again if they left before the end */
+if(!reduce)document.querySelectorAll('.stat b').forEach((b,i)=>{
+  const plain=!!b.dataset.plain,to=+b.dataset.to,from=plain?to-16:0,suf=b.dataset.suf||'';let raf=0,done=false,last=null;
+  const tn=document.createTextNode('');b.textContent='';b.append(tn);if(suf){const em=document.createElement('em');em.textContent=suf;b.append(em)}
+  const set=v=>{if(v!==last){last=v;tn.data=v}};set(from);
+  /* passing by on the way to a section: race; stopping to look: count calmly */
+  const run=()=>{const fast=!!gl,D=fast?850:1900,t0=performance.now()+(fast?0:180+i*90);const f=t=>{const k=Math.max(0,Math.min(1,(t-t0)/D));set(Math.round(from+(to-from)*(1-Math.pow(1-k,2.6))));if(k<1)raf=requestAnimationFrame(f);else{raf=0;done=true;no.disconnect()}};raf=requestAnimationFrame(f)};
+  const no=new IntersectionObserver(es=>{const e=es[es.length-1];
+    if(!e.isIntersecting){if(raf){cancelAnimationFrame(raf);raf=0;set(from)}}else if(!raf&&!done&&e.intersectionRatio>=(gl?.02:.35))run()},{threshold:[0,.02,.35]});
+  no.observe(b.parentElement)});
+
+/* GLIDE: links inside the page start slow, speed up, then settle on the section. Any touch, wheel or key hands control back */
+let gl=0;const glideStop=()=>{if(gl){cancelAnimationFrame(gl);gl=0}};
+['wheel','touchstart','pointerdown','keydown'].forEach(e=>addEventListener(e,glideStop,{passive:true}));
+const goY=y=>scrollTo({top:y,behavior:'instant'});
+function glide(el,after){glideStop();
+  const y0=scrollY,goal=()=>{const max=document.documentElement.scrollHeight-innerHeight;return Math.max(0,Math.min(max,el?el.getBoundingClientRect().top+scrollY-(parseFloat(getComputedStyle(el).scrollMarginTop)||0):0))};
+  if(reduce){goY(goal());after&&after();return}
+  let g=goal();const D=Math.max(700,Math.min(2100,650+Math.abs(g-y0)*.5)),t0=performance.now();
+  const f=t=>{const k=Math.max(0,Math.min(1,(t-t0)/D)),q=k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;
+    /* pictures load on the way and can move the section: follow it softly */
+    const n=goal();g+=(n-g)*(k>.9?.5:.2);goY(y0+(g-y0)*q);
+    if(k<1)gl=requestAnimationFrame(f);else{gl=0;goY(goal());after&&after()}};
+  gl=requestAnimationFrame(f)}
+document.addEventListener('click',e=>{if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+  const a=e.target.closest('a[href^="#"]');if(!a||a.dataset.m)return;const id=a.getAttribute('href').slice(1),el=id==='top'?null:document.getElementById(id);if(id!=='top'&&!el)return;
+  e.preventDefault();try{history.pushState(null,'',id==='top'?location.pathname+location.search:'#'+id)}catch(x){}
+  glide(el,()=>{const f=el||$('#top');if(f){if(!f.hasAttribute('tabindex'))f.tabIndex=-1;f.focus({preventScroll:true})}})});
+
+/* SHOWREEL: "showreel" in projects.js. No "file" yet = the opening still with "coming soon" */
+const REEL=P.showreel,srb=$('#srb'),rs=$('#showreel'),rb=$('#playReel');
+if(!REEL||!srb){rs&&rs.remove();rb&&rb.remove()}
+else{const crt=srb.querySelector('.crt');let v=null,onS2=false,busy=false;
+  const still=new Image(),warm=()=>{if(!still.src)still.src=REEL.still};
+  if(!reduce)srb.classList.add('arm');
+  const sync=()=>{const go=onS2&&!document.hidden&&!lb.classList.contains('open');srb.classList.toggle('play',go&&!reduce);if(v){if(go)v.play().catch(()=>{});else v.pause()}};
+  /* the room only loads when the card is close */
+  new IntersectionObserver((es,o)=>{if(!es.some(e=>e.isIntersecting))return;o.disconnect();srb.classList.add('near');warm();if(reduce)return;
+    v=document.createElement('video');v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('aria-hidden','true');v.tabIndex=-1;v.disablePictureInPicture=true;v.preload='auto';v.style.opacity=0;
+    v.onplaying=()=>{v.style.opacity=1};v.src=mobile?'assets/showreel/tv-loop-m.mp4':'assets/showreel/tv-loop.mp4';crt.querySelector('picture').after(v);sync()},{rootMargin:'600px 0px'}).observe(srb);
+  new IntersectionObserver(es=>{const e=es[es.length-1];onS2=e.isIntersecting;
+    if(e.intersectionRatio>=.3&&srb.classList.contains('arm')){srb.classList.remove('arm');srb.classList.add('power');setTimeout(()=>srb.classList.remove('power'),1400)}
+    sync()},{threshold:[0,.3]}).observe(srb);
+  document.addEventListener('visibilitychange',sync);new MutationObserver(sync).observe(lb,{attributes:true,attributeFilter:['class']});
+  const glitch=()=>{srb.classList.remove('glitch');void srb.offsetWidth;srb.classList.add('glitch');setTimeout(()=>srb.classList.remove('glitch'),270)};
+  if(hover&&!reduce)srb.addEventListener('mouseenter',()=>{if(!srb.classList.contains('arm')&&!busy)glitch()});
+  [srb,rb].forEach(b=>b&&['pointerenter','touchstart','focus'].forEach(e=>b.addEventListener(e,warm,{passive:true,once:true})));
+  /* the room grows from where it was pressed until it is the player */
+  const fly=from=>{lb.classList.remove('open');cur=-2;galIt=null;setTall(0);lb.querySelectorAll('.lb-views').forEach(b=>b.remove());lbm.className='lb-media';
+    lbm.innerHTML=REEL.file?`<video src="${esc(REEL.file)}" poster="${esc(REEL.still)}" preload="auto" controls autoplay playsinline controlslist="nodownload" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000"></video>`:`<img src="${esc(REEL.still)}" alt="${esc(REEL.title)}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span class="reel-soon">Coming soon</span>`;
+    $('#lbt').textContent=REEL.title;$('#lbmeta').textContent='Ahmed Khatab'+(REEL.file?'':' · Coming soon');$('#lbo').style.display='none';
+    const s=$('#lbs');if(s){s.style.display='';s.textContent='Share ↗'}
+    lb.classList.add('open','cert');document.body.style.overflow='hidden';
+    const done=()=>{busy=false;srb.classList.remove('down')};
+    if(reduce||!from||!lbm.animate||!still.complete||!still.naturalWidth)return done();
+    const r=lbm.getBoundingClientRect(),k=Math.max(from.width/r.width,from.height/r.height),x=from.left+from.width/2-r.left-r.width/2,y=from.top+from.height/2-r.top-r.height/2;
+    const cx=Math.max(0,(r.width-from.width/k)/2),cy=Math.max(0,(r.height-from.height/k)/2);
+    const im=document.createElement('img');im.className='reel-fly';im.alt='';im.src=REEL.still;im.style.cssText=`left:${r.left}px;top:${r.top}px;width:${r.width}px;height:${r.height}px`;document.body.append(im);
+    im.animate([{transform:`translate3d(${x}px,${y}px,0) scale(${k})`,clipPath:`inset(${cy}px ${cx}px round ${14/k}px)`},{transform:'none',clipPath:'inset(0px 0px round 10px)'}],{duration:mobile?560:680,easing:'cubic-bezier(.5,0,.15,1)',fill:'both'}).onfinish=()=>{
+      im.animate([{opacity:1},{opacity:0}],{duration:220,fill:'both'}).onfinish=()=>im.remove();done()}};
+  const press=(e,el)=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;e.preventDefault();if(busy)return;busy=true;warm();
+    if(el===srb&&!reduce){srb.classList.add('down');glitch();setTimeout(()=>fly(srb.getBoundingClientRect()),230)}else fly(el.getBoundingClientRect())};
+  srb.addEventListener('click',e=>press(e,srb));rb&&rb.addEventListener('click',e=>press(e,rb))}
 
 /* PORTRAIT SIGNATURE MOTION: gold scan reveal, light sweep, depth tilt (pointer / scroll / phone tilt), badge ring */
 const pr=$('.about .portrait');

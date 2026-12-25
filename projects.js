@@ -13,9 +13,16 @@
    Industry popup (About section tags): give a client "ind": ["Food & hospitality"] — the tag's exact
    text; a client can sit under more than one tag. It then shows when that tag is tapped, in the same
    order as the clients section. A client with no "ind" just doesn't appear in any popup.
-   Optional per item: "cover": "assets/covers/custom.webp", "latest": true (shown in the top bar as LATEST WORK)
+   Optional per item: "cover": "assets/covers/custom.webp", (LATEST WORK in the top bar fills itself from upload dates)
+   Showreel: when the film is ready put it in assets/videos/ (new file name) and write its path in "showreel" → "file".
+   Then run python3 scripts/share.py and python3 scripts/seo.py. Empty "file" = "coming soon" still.
    ===================================================================== */
 window.PROJECTS = {
+ "showreel": {
+  "title": "Showreel 2026",
+  "file": "",
+  "still": "assets/showreel/still.webp"
+ },
  "sections": [
   {
    "key": "films",
