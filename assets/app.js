@@ -1,3 +1,6 @@
+/* if anything below ever breaks while the page starts, show everything instead of a covered or empty page */
+const HT=document.documentElement;HT.classList.add('js');let started=false;
+addEventListener('error',e=>{if(started||!/app\.js|projects\.js/.test(e.filename||''))return;HT.classList.remove('js');document.body.classList.add('loaded');const i=document.getElementById('intro');i&&i.classList.add('gone');document.querySelectorAll('.srb.arm').forEach(x=>x.classList.remove('arm'));document.querySelectorAll('.shead.sp').forEach(x=>x.classList.add('in'))});
 (()=>{
 const P=window.PROJECTS||{sections:[],items:[],clients:[]};
 const $=s=>document.querySelector(s);
@@ -26,7 +29,7 @@ const slugify=t=>String(t||'').toLowerCase().normalize('NFKD').replace(/[\u0300-
 const SLUG=new Map();{const used=new Set();P.items.forEach((it,i)=>{let s=slugify(it.title)||'work-'+(i+1);if(used.has(s))s=s+'-'+it.section;let n=2;const b=s;while(used.has(s))s=b+'-'+n++;used.add(s);SLUG.set(it,s)})}
 
 /* works with their own indexable page — same rule as has_page in scripts/common.py */
-const hasPage=it=>!!((it.kind==='video'&&it.file)||it.gallery);
+const hasPage=it=>it.kind!=='link';
 
 /* STATS */
 $('#stProjects').dataset.to=P.items.length;$('#stFilms').dataset.to=P.items.filter(i=>i.kind==='video').length;$('#stClients').dataset.to=P.clients.length;
@@ -68,7 +71,7 @@ P.sections.forEach((s,si)=>{
   const sec=document.createElement('div');sec.className='rsec';sec.id='s-'+s.key;
   sec.innerHTML=`<div class="rhead rv"><span class="no">${n}</span><h3>${s.title}</h3><p>${s.sub}<b>${items.length} works</b></p></div>`;
   const g=document.createElement('div');g.className='tiles '+(s.layout||'wide');
-  items.forEach((it,i)=>{
+  items.forEach((it,i)=>{try{
     const idx=flat.push(it)-1;
     const a=document.createElement('a');a.className='tile'+(s.layout==='wide'&&i===0?' feat':'');if(hasPage(it))a.href='/w/'+SLUG.get(it);else{a.href=safeUrl(openUrl(it));a.target='_blank';a.rel='noopener'}
     if(i>=LIM[s.layout||'wide'])a.hidden=true;
@@ -82,7 +85,7 @@ P.sections.forEach((s,si)=>{
       a.addEventListener('mouseenter',()=>{if(!v.src){v.preload='auto';v.src=v.dataset.src}v.currentTime=0;v.play().then(()=>a.classList.add('playing')).catch(()=>{})});
       a.addEventListener('mouseleave',()=>{v.pause();a.classList.remove('playing')});}
     g.appendChild(a);
-  });
+  }catch(err){console.warn('work skipped:',it&&it.title,err)}});
   sec.appendChild(g);
   if(items.length>LIM[s.layout||'wide']){const m=document.createElement('div');m.className='more';m.innerHTML=`<button class="btn">Show all ${items.length} ↓</button>`;
     m.firstChild.onclick=()=>{g.querySelectorAll('.tile[hidden]').forEach(t=>{t.hidden=false;io.observe(t)});m.remove()};sec.appendChild(m)}
@@ -149,6 +152,8 @@ function galOpen(it){galIt=it;const g=it.gallery,groups=[...new Set(g.map(x=>x.g
   galShow(0)}
 /* tall videos fill the phone screen instead of a small 16:9 box */
 const setTall=ar=>lb.querySelector('.lb-in').classList.toggle('tall',!!ar&&ar<1.2);
+/* a video that fails to load says so and offers another try, never a dead black box */
+function watchV(){const v=lbm.querySelector('video');if(!v)return;v.addEventListener('error',()=>{if(lbm.querySelector('.lb-err')||!v.isConnected)return;const d=document.createElement('div');d.className='lb-err';d.innerHTML='<p>The video did not load. Check the connection and try again.</p><button type="button" class="btn">Try again</button>';d.lastChild.onclick=()=>{d.remove();v.load();v.play().catch(()=>{})};lbm.append(d)})}
 function openLB(i){
   const it=flat[i];if(!it)return;if(it.kind==='link'){window.open(it.url,'_blank');return}cur=i;lb.classList.remove('cert');
   lb.querySelectorAll('.lb-views').forEach(b=>b.remove());setTall(it.ar);
@@ -156,6 +161,7 @@ function openLB(i){
   if(it.gallery&&it.gallery.length){lbm.className='lb-media gal';galOpen(it);}else lbm.innerHTML=it.embed?`<iframe src="${esc(it.embed)}" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0;background:#000"></iframe>`:it.vimeo?`<iframe src="${esc(vimeoSrc(it))}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="${esc(it.title)}"></iframe>`:it.file?`<video src="${esc(it.file)}" poster="${esc(cover(it))}" preload="auto" controls autoplay playsinline controlslist="nodownload" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000"></video>`:it.kind==='image'?(it.img?`<img src="${esc(it.img)}" alt="${esc(it.title)}">`:`<img src="https://drive.google.com/thumbnail?id=${it.drive}&sz=w2000" alt="${it.title}" referrerpolicy="no-referrer">`)
     :webkitBlocksDrive?`<a class="lb-ext" href="${esc(openUrl(it))}" target="_blank" rel="noopener"><img src="${esc(cover(it))}" alt="${esc(it.title)}"><span class="lb-play"><b>▶</b><span class="mono">Watch on Google Drive ↗</span></span></a>`
     :`<iframe src="https://drive.google.com/file/d/${it.drive}/preview" allow="autoplay; fullscreen" allowfullscreen title="${esc(it.title)}"></iframe>`;
+  watchV();
   {const im=lbm.querySelector('img');if(im)im.addEventListener('error',()=>{im.src=cover(it)},{once:true})}
   if(it.episodes&&it.episodes.length>1){const bar=document.createElement('div');bar.className='lb-views lb-eps';
     bar.innerHTML=it.episodes.map((v,k)=>`<button type="button" data-k="${k}"${k?'':' class="on"'}>${esc(v.label)}</button>`).join('');
@@ -164,7 +170,7 @@ function openLB(i){
   if(it.views&&it.views.length>1){const bar=document.createElement('div');bar.className='lb-views';
     bar.innerHTML=it.views.map((v,k)=>`<button type="button" data-k="${k}"${k?'':' class="on"'}>${esc(v.label)}</button>`).join('');
     bar.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=it.views[+b.dataset.k],im=lbm.querySelector('img');
-      im.src=`https://drive.google.com/thumbnail?id=${v.drive}&sz=w2000`;im.onerror=()=>{im.onerror=null;im.src=`assets/covers/${v.drive}.webp`};
+      im.src=v.img||`https://drive.google.com/thumbnail?id=${v.drive}&sz=w2000`;im.onerror=()=>{im.onerror=null;im.src=`assets/covers/${v.drive}.webp`};
       bar.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b))});lbm.before(bar)}
   $('#lbt').textContent=it.title;$('#lbmeta').textContent=[it.client,it.type,it.year].filter(Boolean).join(' · ');$('#lbo').href=safeUrl(openUrl(it));$('#lbo').style.display=((it.file||it.gallery||it.img)&&!it.url)?'none':'';$('#lbo').textContent=it.url&&/behance/.test(it.url)?'Case study on Behance ↗':it.url&&/youtube\.com|youtu\.be/.test(it.url)?'Watch on YouTube ↗':'Open original ↗';
   const sh=$('#lbs');if(sh){sh.style.display='';sh.textContent='Share ↗'}
@@ -219,7 +225,7 @@ const showL=k=>{n=k;const it=LW[k].it,t=it.title.split(' · ')[0];
   f.innerHTML=`<img src="${esc(pic(it))}" alt="">`+(preview(it)&&!reduce&&!mobile?`<video src="${esc(preview(it))}" muted loop playsinline autoplay preload="metadata"></video>`:'');
   const old=[...lt.children];lt.append(f);
   lx.classList.remove('sw');void lx.offsetWidth;lx.textContent=t;if(old.length)lx.classList.add('sw');
-  lb.setAttribute('aria-label','Latest work: '+t);
+  lb.setAttribute('aria-label','LATEST WORK '+t);
   if(old.length){f.classList.add('in');setTimeout(()=>old.forEach(o=>o.remove()),650)}};
 if(LW.length){showL(0);lb.onclick=()=>openLB(LW[n].i);
   lb.addEventListener('pointerenter',()=>hold=true);lb.addEventListener('focus',()=>{if(lb.matches(':focus-visible'))hold=true});['pointerleave','blur'].forEach(e=>lb.addEventListener(e,()=>hold=false));
@@ -284,7 +290,7 @@ else{const crt=srb.querySelector('.crt');let v=null,onS2=false,busy=false;
   /* the room only loads when the card is close */
   new IntersectionObserver((es,o)=>{if(!es.some(e=>e.isIntersecting))return;o.disconnect();srb.classList.add('near');warm();if(reduce)return;
     v=document.createElement('video');v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('aria-hidden','true');v.tabIndex=-1;v.disablePictureInPicture=true;v.preload='auto';v.style.opacity=0;
-    v.onplaying=()=>{v.style.opacity=1};v.src=mobile?'assets/showreel/tv-loop-m.mp4':'assets/showreel/tv-loop.mp4';crt.querySelector('picture').after(v);sync()},{rootMargin:'600px 0px'}).observe(srb);
+    v.onplaying=()=>{v.style.opacity=1};v.src=mobile?'assets/showreel/tv-loop-m.mp4':'assets/showreel/tv-loop.mp4';crt.querySelector('picture').after(v);sync()},{rootMargin:'250px 0px'}).observe(srb);
   new IntersectionObserver(es=>{const e=es[es.length-1];onS2=e.isIntersecting;
     if(e.intersectionRatio>=.3&&srb.classList.contains('arm')){srb.classList.remove('arm');srb.classList.add('power');setTimeout(()=>srb.classList.remove('power'),1400)}
     sync()},{threshold:[0,.3]}).observe(srb);
@@ -295,7 +301,7 @@ else{const crt=srb.querySelector('.crt');let v=null,onS2=false,busy=false;
   /* the room grows from where it was pressed until it is the player */
   const fly=from=>{lb.classList.remove('open');cur=-2;galIt=null;setTall(0);lb.querySelectorAll('.lb-views').forEach(b=>b.remove());lbm.className='lb-media';
     lbm.innerHTML=REEL.file?`<video src="${esc(REEL.file)}" poster="${esc(REEL.still)}" preload="auto" controls autoplay playsinline controlslist="nodownload" style="position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000"></video>`:`<img src="${esc(REEL.still)}" alt="${esc(REEL.title)}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"><span class="reel-soon">Coming soon</span>`;
-    $('#lbt').textContent=REEL.title;$('#lbmeta').textContent='Ahmed Khatab'+(REEL.file?'':' · Coming soon');$('#lbo').style.display='none';
+    watchV();$('#lbt').textContent=REEL.title;$('#lbmeta').textContent='Ahmed Khatab'+(REEL.file?'':' · Coming soon');$('#lbo').style.display='none';
     const s=$('#lbs');if(s){s.style.display='';s.textContent='Share ↗'}
     lb.classList.add('open','cert');document.body.style.overflow='hidden';
     const done=()=>{busy=false;srb.classList.remove('down')};
@@ -366,6 +372,8 @@ dr.querySelectorAll('a').forEach(a=>a.onclick=()=>dr.classList.remove('open'));
 
 /* ROTATING WORD */
 const sw=$('#swap'),words=['AI films','motion graphics','logo motion','2D animation','branding','packaging'];let wi=0;
+/* the 3D logo at the very end loads only when it is near */
+{const im=document.querySelector('.l3-obj img[data-src]');if(im)new IntersectionObserver((es,o)=>{if(es.some(e=>e.isIntersecting)){o.disconnect();im.src=im.dataset.src;im.closest('.logo3d').classList.add('on')}},{rootMargin:'900px 0px'}).observe(im.closest('.logo3d'))}
 if(!reduce)setInterval(()=>{wi=(wi+1)%words.length;sw.style.opacity=0;setTimeout(()=>{sw.textContent=words[wi];sw.style.opacity=1},250)},2300);
 $('#yr').textContent=new Date().getFullYear();
 
@@ -378,6 +386,7 @@ const finish=()=>requestAnimationFrame(()=>{intro.classList.add('open');requestA
 let seen=false;try{seen=!!sessionStorage.getItem('seen');sessionStorage.setItem('seen','1')}catch(e){}
 if(reduce)intro.classList.add('gone'),document.body.classList.add('loaded');
 else setTimeout(finish,seen?150:1650);
+started=true;
 })();
 
 /* never show an empty card: if a cover fails, fall back to a titled card */

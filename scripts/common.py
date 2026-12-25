@@ -31,8 +31,8 @@ def slugs(items):
 
 
 def has_page(it):
-    """A real page Google can index: self-hosted video or an image gallery. Same rule in app.js (hasPage)."""
-    return bool((it.get("kind") == "video" and it.get("file")) or it.get("gallery"))
+    """Every work has its own real page now (video, picture, gallery, or cover + link to the full file)."""
+    return True
 
 
 def cover(it):

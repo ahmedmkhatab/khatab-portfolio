@@ -1,4 +1,8 @@
 {
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "node check.mjs",
+  "outputDirectory": ".",
   "cleanUrls": true,
   "trailingSlash": false,
   "headers": [
@@ -61,6 +65,253 @@
           "value": "public, max-age=0, must-revalidate"
         }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/w/10-offer",
+      "destination": "/w/shawarma-loves-company-10-off",
+      "permanent": true
+    },
+    {
+      "source": "/w/abo-el-seed-reel",
+      "destination": "/w/abo-el-seed-smoked-to-gold",
+      "permanent": true
+    },
+    {
+      "source": "/w/akady-reel-2",
+      "destination": "/w/akady-sunrela-sun-routine",
+      "permanent": true
+    },
+    {
+      "source": "/w/al-baqiyat-al-salihat-film-1",
+      "destination": "/w/giving-made-easy",
+      "permanent": true
+    },
+    {
+      "source": "/w/al-baqiyat-al-salihat-film-2",
+      "destination": "/w/your-smile-like-before",
+      "permanent": true
+    },
+    {
+      "source": "/w/al-mouled-al-nabawy-case-study",
+      "destination": "/w/el-leila-el-kebira-al-mawlid-al-nabawi",
+      "permanent": true
+    },
+    {
+      "source": "/w/aldora-social",
+      "destination": "/w/aldora-white-friday-dreams",
+      "permanent": true
+    },
+    {
+      "source": "/w/aldora-video-4",
+      "destination": "/w/aldora-furnish-the-whole-chalet",
+      "permanent": true
+    },
+    {
+      "source": "/w/aldora-visual-one",
+      "destination": "/w/aldora-last-year-s-prices",
+      "permanent": true
+    },
+    {
+      "source": "/w/arabiata-kuwait-reel",
+      "destination": "/w/arabiata-don-t-overthink-it",
+      "permanent": true
+    },
+    {
+      "source": "/w/aura",
+      "destination": "/w/wed-edris-aura-packaging",
+      "permanent": true
+    },
+    {
+      "source": "/w/character-01",
+      "destination": "/w/the-owl-keeper-character-design",
+      "permanent": true
+    },
+    {
+      "source": "/w/character-02",
+      "destination": "/w/the-owl-keeper-alternate-design",
+      "permanent": true
+    },
+    {
+      "source": "/w/coral",
+      "destination": "/w/wed-edris-coral-packaging",
+      "permanent": true
+    },
+    {
+      "source": "/w/egyptian-cure-bank-film-2",
+      "destination": "/w/a-dialysis-machine-one-tap-away",
+      "permanent": true
+    },
+    {
+      "source": "/w/egyptian-cure-bank-film-3",
+      "destination": "/w/because-of-the-heart",
+      "permanent": true
+    },
+    {
+      "source": "/w/egyptian-cure-bank-video-1",
+      "destination": "/w/a-moment-never-forgotten",
+      "permanent": true
+    },
+    {
+      "source": "/w/egyptian-cure-bank-video-3",
+      "destination": "/w/a-moment-that-matters",
+      "permanent": true
+    },
+    {
+      "source": "/w/eid-01",
+      "destination": "/w/arabiata-the-taste-of-eid",
+      "permanent": true
+    },
+    {
+      "source": "/w/eid-02",
+      "destination": "/w/arabiata-eid-with-friends",
+      "permanent": true
+    },
+    {
+      "source": "/w/elaf",
+      "destination": "/w/elaf-developments",
+      "permanent": true
+    },
+    {
+      "source": "/w/environment-color",
+      "destination": "/w/where-the-sword-rests",
+      "permanent": true
+    },
+    {
+      "source": "/w/environment-thumbnails",
+      "destination": "/w/where-the-sword-rests-thumbnails",
+      "permanent": true
+    },
+    {
+      "source": "/w/happy-new-year",
+      "destination": "/w/samy-salem-new-year-sweets",
+      "permanent": true
+    },
+    {
+      "source": "/w/illustration-05",
+      "destination": "/w/the-slowest-blade-in-the-jungle",
+      "permanent": true
+    },
+    {
+      "source": "/w/illustration-12",
+      "destination": "/w/the-ful-cart",
+      "permanent": true
+    },
+    {
+      "source": "/w/palestine-cola-reel",
+      "destination": "/w/palestine-cola-watching-from-afar",
+      "permanent": true
+    },
+    {
+      "source": "/w/qaid-film-2",
+      "destination": "/w/qaid-the-1-900-egp-graphics-card",
+      "permanent": true
+    },
+    {
+      "source": "/w/ramadan",
+      "destination": "/w/daikin-ramadan-at-home",
+      "permanent": true
+    },
+    {
+      "source": "/w/roll-up",
+      "destination": "/w/aldora-30-off-roll-ups",
+      "permanent": true
+    },
+    {
+      "source": "/w/sag-01",
+      "destination": "/w/sag-play-time-service-time",
+      "permanent": true
+    },
+    {
+      "source": "/w/sag-02",
+      "destination": "/w/sag-open-12-hours-a-day",
+      "permanent": true
+    },
+    {
+      "source": "/w/sag-03",
+      "destination": "/w/sag-drive-safe-checklist",
+      "permanent": true
+    },
+    {
+      "source": "/w/samurai-sloth",
+      "destination": "/w/the-slowest-blade-in-the-jungle",
+      "permanent": true
+    },
+    {
+      "source": "/w/sham-el-nessim",
+      "destination": "/w/sag-sham-el-nessim",
+      "permanent": true
+    },
+    {
+      "source": "/w/sipes-brand-film",
+      "destination": "/w/sipes-ramadan-rewards",
+      "permanent": true
+    },
+    {
+      "source": "/w/sokoon",
+      "destination": "/w/sukoon-al-mabani-sokoon-118",
+      "permanent": true
+    },
+    {
+      "source": "/w/sokoon-al-hamra-119",
+      "destination": "/w/sukoon-al-mabani-sokoon-al-hamra-119",
+      "permanent": true
+    },
+    {
+      "source": "/w/storyboard",
+      "destination": "/w/mary-anning-storyboard",
+      "permanent": true
+    },
+    {
+      "source": "/w/style-frame",
+      "destination": "/w/storm-over-the-cliffs-line-sketch",
+      "permanent": true
+    },
+    {
+      "source": "/w/style-frame-ct",
+      "destination": "/w/storm-over-the-cliffs-style-frame",
+      "permanent": true
+    },
+    {
+      "source": "/w/together-for-better-life-film-1",
+      "destination": "/w/one-call-water-for-years",
+      "permanent": true
+    },
+    {
+      "source": "/w/together-for-better-life-film-2",
+      "destination": "/w/a-forgotten-voice",
+      "permanent": true
+    },
+    {
+      "source": "/w/visual-four",
+      "destination": "/w/aldora-hijri-new-year-1446",
+      "permanent": true
+    },
+    {
+      "source": "/w/visual-three",
+      "destination": "/w/aldora-eid-al-adha",
+      "permanent": true
+    },
+    {
+      "source": "/w/visual-two",
+      "destination": "/w/aldora-what-voids-your-warranty",
+      "permanent": true
+    },
+    {
+      "source": "/w/wed-edris-aura-social",
+      "destination": "/w/wed-edris-aura",
+      "permanent": true
+    },
+    {
+      "source": "/w/wed-edris-coral",
+      "destination": "/w/wed-edris-coral-packaging",
+      "permanent": true
+    },
+    {
+      "source": "/w/wed-edris-social",
+      "destination": "/w/wed-edris",
+      "permanent": true
     }
   ]
 }

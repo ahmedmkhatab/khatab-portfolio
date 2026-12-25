@@ -36,3 +36,7 @@ h3{font:600 1rem/1.4 Inter,Cairo,sans-serif;margin:26px 0 10px}
 footer{margin-top:56px;border-top:1px solid var(--line);padding:22px 0 30px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 @media(max-width:600px){.grid{grid-template-columns:1fr 1fr;gap:12px}.play.tall{height:70svh}}
+
+[dir=rtl] body{font-family:Cairo,Inter,sans-serif}[dir=rtl] .mono{letter-spacing:0;text-transform:none;font-family:Cairo,JB,sans-serif;font-size:.86rem}[dir=rtl] h1,[dir=rtl] h2{font-family:Cairo,Anton,sans-serif;font-weight:900}[dir=rtl] main{padding-top:18px}[dir=rtl] main>p{max-width:720px}
+iframe.play{width:100%}
+footer .wrap{flex-wrap:wrap}

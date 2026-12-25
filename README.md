@@ -14,14 +14,14 @@ Static site (`index.html` + `projects.js` + `assets/`), deployed on Vercel from 
 3. Run `python3 scripts/covers.py` — it makes a real cover from inside the video
    (never the black first frame) in `assets/covers/` and a 5-second silent hover
    preview in `assets/previews/`. Images and PDFs get a cover too.
-4. Commit and push.
+4. Run `bash scripts/build.sh` — project page, share picture, sitemap, Latest Work, Arabic page, then a full check.
+5. Commit and push. Vercel runs `check.mjs` first: if a file is missing or the code is broken, the release stops and the live site stays as it was.
 
 ## Add a client
 Add `{ "name": "…", "logo": "assets/covers/<file>.webp" }` to `clients` (logo optional).
 
-## Share links
-After adding work run `python3 scripts/share.py` — it makes `w/<slug>.html` (a link that shows the
-work's own picture and name in WhatsApp) and `assets/og/<slug>.jpg`. The Share button in the viewer copies that link.
+## Showreel
+Put the film in `assets/videos/` with a new file name, write its path in `projects.js` → `showreel.file`, run `bash scripts/build.sh`, push.
 
-## SEO
-After adding work run `python3 scripts/seo.py` — it rebuilds sitemap.xml (images + videos) and the VideoObject JSON-LD / noscript index in index.html.
+## Renaming a work
+Just change the title: its old link is redirected to the new one automatically.

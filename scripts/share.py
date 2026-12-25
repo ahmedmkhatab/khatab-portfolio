@@ -28,7 +28,7 @@ P = load()
 OUT, OG = ROOT / "w", ROOT / "assets" / "og"
 OUT.mkdir(exist_ok=True)
 OG.mkdir(exist_ok=True)
-CSSV = hashlib.md5((ROOT / "assets/w.css").read_bytes()).hexdigest()[:8]
+CSS = re.sub(r"\s*\n\s*", "", re.sub(r"/\*.*?\*/", "", (ROOT / "assets/w.css").read_text(), flags=re.S))  # inlined: no extra request before the first paint
 SECT = {x["key"]: x["title"] for x in P["sections"]}
 WA = "https://wa.me/201149725300"
 
@@ -45,37 +45,6 @@ def og_image(src, dst):
     fg = im.resize((round(im.width * k), round(im.height * k)), Image.LANCZOS)
     bg.paste(fg, ((W - fg.width) // 2, (H - fg.height) // 2))
     bg.save(dst, "JPEG", quality=80, optimize=True)
-
-
-PAGE = """<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>{title} — Ahmed Khatab</title>
-<meta name="robots" content="noindex, follow" />
-<meta name="description" content="{desc}" />
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="Ahmed Khatab" />
-<meta property="og:url" content="{url}" />
-<meta property="og:title" content="{title}" />
-<meta property="og:description" content="{desc}" />
-<meta property="og:image" content="{img}" />
-<meta property="og:image:secure_url" content="{img}" />
-<meta property="og:image:type" content="image/jpeg" />
-<meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="{title}" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="{title}" />
-<meta name="twitter:description" content="{desc}" />
-<meta name="twitter:image" content="{img}" />
-<meta http-equiv="refresh" content="0; url=/#w/{slug}" />
-<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
-<style>body{{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b0b0c;color:#f3f0ea;font:16px/1.5 system-ui,sans-serif;text-align:center;padding:24px;box-sizing:border-box}}a{{color:#d9b46c}}</style>
-</head>
-<body><p><a href="/#w/{slug}">{title}</a><br />Ahmed Khatab — creative motion designer</p></body>
-</html>
-"""
 
 
 FULL = """<!doctype html>
@@ -104,22 +73,22 @@ FULL = """<!doctype html>
 <meta name="theme-color" content="#0b0b0c" />
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" />
 <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png" />
-<link rel="stylesheet" href="/assets/w.css?v={cssv}" />
+{pre}<style>{css}</style>
 <script type="application/ld+json">
 {ld}
 </script>
 </head>
 <body>
-<header><div class="wrap"><a class="brand" href="/" aria-label="Ahmed Khatab — home"><img src="/assets/khatab-icon-light.webp" alt="" width="40" height="40" />KHATAB<b>.</b></a><a class="pill mono" href="/#work">All work</a></div></header>
+<header><div class="wrap"><a class="brand" href="/" aria-label="Ahmed Khatab — home"><img src="/assets/khatab-icon-96.webp" alt="" width="40" height="40" />KHATAB<b>.</b></a><a class="pill mono" href="/#work">All work</a></div></header>
 <main class="wrap">
 {hero}
 <h1>{h1}</h1>
 <p class="mono">{meta}</p>
-<p class="cta"><a class="pill on mono" href="{wa}" target="_blank" rel="noopener">WhatsApp ↗</a><a class="pill mono" href="/#s-{seckey}">{sect}</a></p>
+<p class="cta">{full}<a class="pill{on} mono" href="{wa}" target="_blank" rel="noopener">WhatsApp ↗</a><a class="pill mono" href="/#s-{seckey}">{sect}</a></p>
 {more}
 {rel}
 </main>
-<footer><div class="wrap mono"><span>© Ahmed Khatab — <span lang="ar">أحمد خطاب</span></span><a href="/">Creative motion designer, Cairo</a></div></footer>
+<footer><div class="wrap mono"><span>© Ahmed Khatab — <span lang="ar">أحمد خطاب</span></span><a href="/ar" lang="ar">شغل خطاب</a><a href="/">Creative motion designer, Cairo</a></div></footer>
 </body>
 </html>
 """
@@ -203,17 +172,14 @@ for it, slug in zip(P["items"], SL):
         img = f"{SITE}assets/og.jpg"
     keep.add(jpg.name)
     bits = [b for b in (it.get("type"), it.get("client"), str(it.get("year") or "")) if b]
-    desc = " · ".join(bits) + " — by Ahmed Khatab, creative motion designer in Cairo."
+    desc = " · ".join(bits) + " — by Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo."
     url = f"{SITE}w/{slug}"
-    if not has_page(it):
-        (OUT / f"{slug}.html").write_text(PAGE.format(title=e(it["title"]), desc=e(desc), url=e(url), img=e(img), slug=slug))
-        continue
     full += 1
     crumbs = {"@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Ahmed Khatab", "item": SITE},
         {"@type": "ListItem", "position": 2, "name": it["title"], "item": url}]}
     me = {"@type": "Person", "@id": SITE + "#person", "name": "Ahmed Khatab", "alternateName": "أحمد خطاب", "url": SITE}
-    more = ""
+    more = open_full = PRE = ""
     if it.get("file"):
         eps = it.get("episodes") or []
         hero = video(it["file"], cover(it), True, it["title"])
@@ -226,6 +192,29 @@ for it, slug in zip(P["items"], SL):
         more = "".join(f'<div><h2>{rich(x["label"])}</h2>\n{video(x["file"], "", False, x["label"])}</div>\n' for x in eps if x["file"] != it["file"])
         if more:
             more = f'<div class="eps">{more}</div>'
+    elif not it.get("gallery"):
+        # a picture on the site, or a film / PDF / case study that lives elsewhere: cover or player here + one clear link to the full thing
+        big = it.get("img") or cover(it)
+        w, h = Image.open(ROOT / big).size
+        pic = f'<img class="play" style="width:auto;max-width:100%;margin:auto" src="/{e(big)}" width="{w}" height="{h}" alt="{e(it["title"])}" fetchpriority="high" />'
+        views = [v for v in (it.get("views") or [])[1:] if v.get("img")]
+        for v in views:
+            w, h = Image.open(ROOT / v["img"]).size
+            more += f'<h2>{e(v["label"])}</h2>\n<img class="play" style="width:auto;max-width:100%;margin:auto" src="/{e(v["img"])}" width="{w}" height="{h}" alt="{e(it["title"])} — {e(v["label"])}" loading="lazy" decoding="async" />'
+        main = {"@type": "CreativeWork", "name": it["title"], "description": f"{it['title']} — {desc}", "url": url, "image": [SITE + big], "creator": me}
+        gid = it.get("drive")
+        out = it.get("url") or (f"https://drive.google.com/file/d/{gid}/view" if gid else "")
+        word = ("Case study on Behance" if "behance" in out else "Watch on YouTube" if "youtu" in out else "Open the full PDF" if it["kind"] == "pdf" else "Watch on Google Drive")
+        hero = pic
+        if it["kind"] == "video":
+            src = it.get("embed") or f"https://drive.google.com/file/d/{gid}/preview"
+            hero = f'<iframe class="play" style="aspect-ratio:16/9;border:0" src="{e(src)}" title="{e(it["title"])}" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe>'
+            main = {"@type": "VideoObject", "@id": url + "#video", "name": it["title"], "description": f"{it['title']} — {desc}", "thumbnailUrl": [img], "embedUrl": src,
+                    "url": url, "uploadDate": it.get("added", "2026-12-08T12:00Z").replace("Z", ":00Z"), "creator": me}
+        elif it["kind"] != "image":
+            hero = f'<a href="{e(out)}" target="_blank" rel="noopener">{pic}</a>'
+        if not it.get("img"):
+            open_full = f'<a class="pill on mono" href="{e(out)}" target="_blank" rel="noopener">{word} ↗</a>'
     else:
         g = it["gallery"]
         hero = f'<img class="play" style="width:auto;max-width:100%;margin:auto" src="/{e(g[0]["src"])}" alt="{e(it["title"])}" />'
@@ -242,8 +231,11 @@ for it, slug in zip(P["items"], SL):
         main = {"@type": "CreativeWork", "name": it["title"], "description": f"{it['title']} — {desc}", "url": url,
                 "image": [SITE + x["src"] for x in g[:10]], "creator": me}
     ld = json.dumps({"@context": "https://schema.org", "@graph": [main, crumbs]}, ensure_ascii=False).replace("</", "<\\/")
-    (OUT / f"{slug}.html").write_text(FULL.format(
-        title=e(it["title"]), h1=rich(it["title"]), desc=e(desc), url=e(url), img=e(img), og="video.other" if it.get("file") else "website", cssv=CSSV, ld=ld,
+    m = re.search(r'poster="([^"]+)"', hero)
+    if m:
+        PRE = f'<link rel="preload" as="image" href="{m[1]}" fetchpriority="high" />\n'
+    (OUT / f"{slug}.html").write_text(FULL.format(full=open_full, on="" if open_full else " on",
+        title=e(it["title"]), h1=rich(it["title"]), desc=e(desc), url=e(url), img=e(img), og="video.other" if it.get("file") else "website", css=CSS, pre=PRE, ld=ld,
         hero=hero, meta=" · ".join(e(b) for b in reversed(bits[:2])) + (f" · {bits[2]}" if len(bits) > 2 else ""), wa=WA,
         seckey=it["section"], sect=e(SECT[it["section"]]), more=more, rel=related(it)))
 # /showreel: its own page and share picture ("showreel" in projects.js; no "file" yet = coming soon, kept out of Google)
@@ -263,7 +255,8 @@ if R:
     else:
         hero = f'<img class="play" src="/{e(R["still"])}" width="1600" height="900" alt="{e(R["title"])}" />'
     top = [x for x in P["items"] if x["section"] == "films" and cover(x)][:4]
-    page = FULL.format(title=e(R["title"]), h1=e(R["title"]), desc=e(desc), url=url, img=img, og="video.other" if R.get("file") else "website", cssv=CSSV,
+    PRE = ""
+    page = FULL.format(full="", on=" on", title=e(R["title"]), h1=e(R["title"]), desc=e(desc), url=url, img=img, og="video.other" if R.get("file") else "website", css=CSS, pre=PRE,
                        ld=json.dumps({"@context": "https://schema.org", "@graph": [main]}, ensure_ascii=False).replace("</", "<\\/"), hero=hero,
                        meta="Ahmed Khatab" + ("" if R.get("file") else " · Coming soon"), wa=WA, seckey="films", sect=e(SECT["films"]), more="", rel=block("Selected work", top))
     if not R.get("file"):
@@ -275,4 +268,68 @@ for f in OUT.glob("*.html"):
 for f in OG.glob("*.jpg"):
     if f.name not in keep:
         f.unlink()
-print(f"{len(SL)} pages in w/ ({full} real pages, the rest share redirects)")
+
+# old links keep working: when a title changes, its old /w/<slug> goes to the new one (scripts/slugs.json remembers every slug ever used)
+def media(x):
+    v = [x.get(k) for k in ("file", "drive", "url", "embed", "cover")] + [y.get("file") for y in x.get("episodes") or []] + [g["src"] for g in x.get("gallery") or []]
+    return [str(m).replace("-w.mp4", ".mp4") for m in v if m]
+
+
+mem = ROOT / "scripts/slugs.json"
+known = json.loads(mem.read_text()) if mem.exists() else {}
+for it, sl in zip(P["items"], SL):
+    known[sl] = sorted(set(known.get(sl, []) + media(it)))
+mem.write_text(json.dumps(known, ensure_ascii=False, indent=0, sort_keys=True))
+red = []
+for old, m in sorted(known.items()):
+    if old not in SL:
+        to = next((sl for it, sl in zip(P["items"], SL) if set(media(it)) & set(m)), None)
+        if to:
+            red.append({"source": f"/w/{old}", "destination": f"/w/{to}", "permanent": True})
+V = json.loads((ROOT / "vercel.json").read_text())
+V["redirects"] = red
+(ROOT / "vercel.json").write_text(json.dumps(V, ensure_ascii=False, indent=2) + "\n")
+
+# /ar: the Arabic page, all work in one place (people search "شغل خطاب", "أحمد خطاب موشن ديزاينر")
+AR = {"films": "أفلام وإعلانات", "animation": "أنيميشن وموشن ديزاين", "logo": "تحريك لوجوهات", "brand": "هويات وتغليف ومطبوعات", "social": "سوشيال وكي فيجوال", "illustration": "رسم وشخصيات"}
+AT, AD = "شغل خطاب — أحمد خطاب، موشن ديزاينر في القاهرة", f"شغل أحمد خطاب: {len(SL)} مشروع بين أفلام وإعلانات بالذكاء الاصطناعي، موشن جرافيك، أنيميشن، تحريك لوجوهات، هويات وتغليف."
+body = ""
+for x in P["sections"]:
+    its = [(it, sl) for it, sl in zip(P["items"], SL) if it["section"] == x["key"]]
+    li = "".join(f'<li><a href="/w/{sl}"><img src="{e(sm(cover(it)))}" alt="{e(" — ".join(str(b) for b in (it["title"], it.get("type")) if b))}" loading="lazy" decoding="async" /><span dir="auto">{e(it["title"])}</span></a></li>' for it, sl in its)
+    body += f'<h2>{AR.get(x["key"], e(x["title"]))}</h2>\n<ul class="grid">{li}</ul>\n'
+ld = {"@context": "https://schema.org", "@type": "CollectionPage", "@id": SITE + "ar", "url": SITE + "ar", "name": AT, "description": AD, "inLanguage": "ar",
+      "about": {"@type": "Person", "@id": SITE + "#person", "name": "أحمد خطاب", "alternateName": ["خطاب", "Ahmed Khatab", "Ahmed Khattab"], "jobTitle": "موشن ديزاينر", "url": SITE},
+      "mainEntity": {"@type": "ItemList", "numberOfItems": len(SL), "itemListElement": [{"@type": "ListItem", "position": n + 1, "name": it["title"], "url": f"{SITE}w/{sl}"} for n, (it, sl) in enumerate(zip(P["items"], SL))]}}
+(ROOT / "ar.html").write_text(f"""<!doctype html>
+<html lang="ar" dir="rtl" style="color-scheme:dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{AT}</title>
+<meta name="description" content="{AD}" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<link rel="canonical" href="{SITE}ar" />
+<link rel="alternate" hreflang="ar" href="{SITE}ar" /><link rel="alternate" hreflang="en" href="{SITE}" /><link rel="alternate" hreflang="x-default" href="{SITE}" />
+<meta property="og:type" content="website" /><meta property="og:locale" content="ar_EG" /><meta property="og:site_name" content="أحمد خطاب" />
+<meta property="og:url" content="{SITE}ar" /><meta property="og:title" content="{AT}" /><meta property="og:description" content="{AD}" />
+<meta property="og:image" content="{SITE}assets/og.jpg?v=2" /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" /><meta name="theme-color" content="#0b0b0c" />
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png" /><link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png" />
+<style>{CSS}</style>
+<script type="application/ld+json">
+{json.dumps(ld, ensure_ascii=False).replace("</", "<" + chr(92) + "/")}
+</script>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" dir="ltr" href="/" aria-label="KHATAB. أحمد خطاب — الرئيسية"><img src="/assets/khatab-icon-96.webp" alt="" width="40" height="40" />KHATAB<b>.</b></a><a class="pill mono" href="/" lang="en">English</a></div></header>
+<main class="wrap">
+<h1>شغل خطاب</h1>
+<p>أحمد خطاب، موشن ديزاينر وصانع أفلام بالذكاء الاصطناعي من القاهرة، بيشتغل في التصميم من 2016. هنا كل الشغل في مكان واحد: {len(SL)} مشروع و{len(P["clients"])} عميل.</p>
+<p class="cta"><a class="pill on mono" href="{WA}" target="_blank" rel="noopener">واتساب</a><a class="pill mono" href="/">الموقع الكامل</a></p>
+{body}</main>
+<footer><div class="wrap mono"><span>© أحمد خطاب — <span lang="en" dir="ltr">Ahmed Khatab</span></span><a href="/">الرئيسية</a></div></footer>
+</body>
+</html>
+""")
+print(f"{len(SL)} pages in w/, {len(red)} old links redirected, ar.html")

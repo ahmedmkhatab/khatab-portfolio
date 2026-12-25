@@ -1,6 +1,6 @@
 # Ahmed Khatab (أحمد خطاب) — Creative Motion Designer & AI Film Maker
 
-> Creative motion designer and AI film maker in Cairo, Egypt — Senior Graphic / Motion Designer at Target Digital Solutions, designing professionally since 2018. AI films and commercials, 2D animation, logo motion, branding and packaging for charities, hospitals, banks, energy, real-estate and food brands across Egypt, the Gulf and Africa.
+> Creative motion designer and AI film maker in Cairo, Egypt — Senior Graphic / Motion Designer at Target Digital Solutions, designing since 2016. AI films and commercials, 2D animation, logo motion, branding and packaging for charities, hospitals, banks, energy, real-estate and food brands across Egypt, the Gulf and Africa.
 
 - Award: DA 2026 — 1st Place, AI-Assisted Design (Al-Mouled Al-Nabawy, with Target Digital Solutions)
 - Aired: the 30-second spot of the Cure Bank For Kids launch film (بنك شفاء الأطفال) ran as an ad on the Shahid streaming platform.
@@ -11,6 +11,7 @@
 ## Main pages
 
 - [Portfolio home](https://khatab-portfolio.vercel.app/): all work, about, experience, clients and contact
+- [شغل خطاب — all work, Arabic page](https://khatab-portfolio.vercel.app/ar)
 - [Sitemap](https://khatab-portfolio.vercel.app/sitemap.xml)
 
 ## Films & Commercials
@@ -18,9 +19,9 @@
 AI films, cause films, product ads and reels.
 
 - [Cure Bank For Kids — Launch Film](https://khatab-portfolio.vercel.app/w/cure-bank-for-kids-launch-film) — بنك شفاء الأطفال · Cure Bank For Kids · AI launch film · 2:40 · 30s TV spot on Shahid · 2026
-- 15 Years of Egyptian Cure Bank — Egyptian Cure Bank · Anniversary film · 2025
+- [15 Years of Egyptian Cure Bank](https://khatab-portfolio.vercel.app/w/15-years-of-egyptian-cure-bank) — Egyptian Cure Bank · Anniversary film · 2025
 - [10 Years of Together For Better Life](https://khatab-portfolio.vercel.app/w/10-years-of-together-for-better-life) — معًا لحياة أفضل · TFBL · Anniversary motion film · 4:34 · 2026
-- El Leila El Kebira — Al-Mawlid Al-Nabawi — Target Digital Solutions · AI film · type animation · 2026
+- [El Leila El Kebira — Al-Mawlid Al-Nabawi](https://khatab-portfolio.vercel.app/w/el-leila-el-kebira-al-mawlid-al-nabawi) — Target Digital Solutions · AI film · type animation · 2026
 - [Riyadh, Then & Now — Royal Commission for Riyadh City](https://khatab-portfolio.vercel.app/w/riyadh-then-now-royal-commission-for-riyadh-city) — Royal Commission for Riyadh City · Whizz Film · AI film sequences · music video · 2026
 - [One Sadaqa, Many Doors — صدقة واحدة](https://khatab-portfolio.vercel.app/w/one-sadaqa-many-doors) — معًا لحياة أفضل · TFBL · AI cause film · 1:12 · 2026
 - [Toyota × AMTC — Ramadan](https://khatab-portfolio.vercel.app/w/toyota-amtc-ramadan) — Toyota · AMTC · Motion commercial
@@ -30,7 +31,7 @@ AI films, cause films, product ads and reels.
 
 Character animation, animatics and music clips.
 
-- Mary Anning — ماري أنينج — ITI · 2D animation · 2025
+- [Mary Anning — ماري أنينج](https://khatab-portfolio.vercel.app/w/mary-anning) — ITI · 2D animation · 2025
 - [Zabehaty — Eid Al-Adha · عيد الأضحى](https://khatab-portfolio.vercel.app/w/zabehaty-eid-al-adha) — Zabehaty · Oasis Livestock · 2D motion film
 - [Bo Khaled & Falfoul — بو خالد وفلفول](https://khatab-portfolio.vercel.app/w/bo-khaled-falfoul) — Zabehaty · Oasis Livestock · Ramadan 2D series · 2026
 - [Maqam Al Oud — Award-winning Branding](https://khatab-portfolio.vercel.app/w/maqam-al-oud-award-winning-branding) — Maqam Al Oud · Target · Branding & packaging · 2026
@@ -57,13 +58,13 @@ Logo animations, intros and outros.
 Identities, packaging, editorial, company profiles, web and print.
 
 - [Samy Salem — The Original Mawlid Sweets · أصل حلاوة المولد](https://khatab-portfolio.vercel.app/w/samy-salem-the-original-mawlid-sweets) — Samy Salem · Mawlid campaign · packaging, stickers, social & AI photoshoot · 2026
-- Bella — Bella · Branding · 2023
-- 7areef — 7areef · Logo & branding · 2024
+- [Bella](https://khatab-portfolio.vercel.app/w/bella) — Bella · Branding · 2023
+- [7areef](https://khatab-portfolio.vercel.app/w/7areef) — 7areef · Logo & branding · 2024
 - [Samy Salem — New Year Packaging · كل سنة أحلى بيكم](https://khatab-portfolio.vercel.app/w/samy-salem-new-year-packaging) — Samy Salem · Packaging, typography & key visual · 2026
-- Base — Base · Logo & branding · 2024
-- Wed Edris — Aura Packaging — Wed Edris Perfume · Packaging · 2024
-- Elaf Developments — Elaf Developments · Company profile · 2024
-- Wed Edris — Coral Packaging — Wed Edris Perfume · Packaging · 2024
+- [Base](https://khatab-portfolio.vercel.app/w/base) — Base · Logo & branding · 2024
+- [Wed Edris — Aura Packaging](https://khatab-portfolio.vercel.app/w/wed-edris-aura-packaging) — Wed Edris Perfume · Packaging · 2024
+- [Elaf Developments](https://khatab-portfolio.vercel.app/w/elaf-developments) — Elaf Developments · Company profile · 2024
+- [Wed Edris — Coral Packaging](https://khatab-portfolio.vercel.app/w/wed-edris-coral-packaging) — Wed Edris Perfume · Packaging · 2024
 
 ## Social & Key Visuals
 
@@ -74,7 +75,7 @@ Social motion ads, key visuals and campaign posts.
 - [SAG — Royal Club](https://khatab-portfolio.vercel.app/w/sag-royal-club) — SAG · Salama Automotive · Social motion ad
 - [Go Green — Go Electric](https://khatab-portfolio.vercel.app/w/go-green-go-electric) — Go Green · Social motion ad
 - [Aldora — The Salon](https://khatab-portfolio.vercel.app/w/aldora-the-salon) — Aldora · Social motion ad
-- Akady — Sunrela Sun Routine — Akady · Social motion ad · 2025
+- [Akady — Sunrela Sun Routine](https://khatab-portfolio.vercel.app/w/akady-sunrela-sun-routine) — Akady · Social motion ad · 2025
 - [Arabiata — Om Ali](https://khatab-portfolio.vercel.app/w/arabiata-om-ali) — Arabiata Kuwait · Social motion ad
 - [Arabiata — From the Pot](https://khatab-portfolio.vercel.app/w/arabiata-from-the-pot) — Arabiata Kuwait · Social motion ad
 
@@ -82,14 +83,14 @@ Social motion ads, key visuals and campaign posts.
 
 Characters, environments, style frames and storyboards.
 
-- The Owl Keeper — Character Design — ITI · Characters · 2023
-- The Owl Keeper — Alternate Design — ITI · Characters · 2023
-- Storm Over the Cliffs — Style Frame — ITI · Style frame · 2023
-- Storm Over the Cliffs — Line Sketch — ITI · Style frame · 2023
-- Where the Sword Rests — ITI · Environment · colour & value study · 2023
-- Where the Sword Rests — Thumbnails — ITI · Environment · 2023
-- Mary Anning — Storyboard — ITI · Storyboard · 2023
-- The Slowest Blade in the Jungle — Personal · Illustration · colour & value study · 2023
+- [The Owl Keeper — Character Design](https://khatab-portfolio.vercel.app/w/the-owl-keeper-character-design) — ITI · Characters · 2023
+- [The Owl Keeper — Alternate Design](https://khatab-portfolio.vercel.app/w/the-owl-keeper-alternate-design) — ITI · Characters · 2023
+- [Storm Over the Cliffs — Style Frame](https://khatab-portfolio.vercel.app/w/storm-over-the-cliffs-style-frame) — ITI · Style frame · 2023
+- [Storm Over the Cliffs — Line Sketch](https://khatab-portfolio.vercel.app/w/storm-over-the-cliffs-line-sketch) — ITI · Style frame · 2023
+- [Where the Sword Rests](https://khatab-portfolio.vercel.app/w/where-the-sword-rests) — ITI · Environment · colour & value study · 2023
+- [Where the Sword Rests — Thumbnails](https://khatab-portfolio.vercel.app/w/where-the-sword-rests-thumbnails) — ITI · Environment · 2023
+- [Mary Anning — Storyboard](https://khatab-portfolio.vercel.app/w/mary-anning-storyboard) — ITI · Storyboard · 2023
+- [The Slowest Blade in the Jungle](https://khatab-portfolio.vercel.app/w/the-slowest-blade-in-the-jungle) — Personal · Illustration · colour & value study · 2023
 
 ## Clients
 

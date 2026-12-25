@@ -65,6 +65,7 @@ for it in [i for i in P["items"] if has_page(i)]:
     if d:
         x.append(f"      <video:duration>{d}</video:duration>")
     x.append("    </video:video>\n  </url>")
+x.append(f"  <url>\n    <loc>{SITE}ar</loc>\n    <lastmod>{today}</lastmod>\n  </url>")
 R = P.get("showreel") or {}
 if R.get("file"):
     x += [f"  <url>\n    <loc>{SITE}showreel</loc>", "    <video:video>", f"      <video:thumbnail_loc>{SITE}assets/og/showreel.jpg</video:thumbnail_loc>",
