@@ -1312,4 +1312,14 @@
     <loc>https://khatab-portfolio.vercel.app/ar</loc>
     <lastmod>2026-12-26</lastmod>
   </url>
+  <url>
+    <loc>https://khatab-portfolio.vercel.app/showreel</loc>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/og/showreel.jpg</video:thumbnail_loc>
+      <video:title>Ahmed Khatab — Showreel 2026</video:title>
+      <video:description>Showreel 2026 by Ahmed Khatab, creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/khatab-showreel-2026.mp4</video:content_loc>
+      <video:duration>90</video:duration>
+    </video:video>
+  </url>
 </urlset>

@@ -20,7 +20,7 @@
 window.PROJECTS = {
  "showreel": {
   "title": "Showreel 2026",
-  "file": "",
+  "file": "assets/videos/khatab-showreel-2026.mp4",
   "still": "assets/showreel/still.webp"
  },
  "sections": [
