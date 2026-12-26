@@ -96,7 +96,9 @@ window.PROJECTS = {
    "client": "Egyptian Cure Bank",
    "year": 2025,
    "type": "Anniversary film",
-   "added": "2026-12-08T11:35Z"
+   "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/15-years-of-egyptian-cure-bank.mp4",
+   "preview": "assets/previews/1eawlH8642Wb2sD2BcZa1m_sFlyCoFxiO.mp4"
   },
   {
    "section": "films",
@@ -262,7 +264,9 @@ window.PROJECTS = {
    "client": "Target Digital Solutions",
    "year": 2025,
    "type": "AI film",
-   "added": "2026-12-08T11:35Z"
+   "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/al-mouled-al-nabawy.mp4",
+   "preview": "assets/previews/1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5.mp4"
   },
   {
    "section": "films",
@@ -557,7 +561,9 @@ window.PROJECTS = {
    "client": "Egyptian Cure Bank",
    "year": 2025,
    "type": "Cause film",
-   "added": "2026-12-08T11:35Z"
+   "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/a-dialysis-machine-one-tap-away.mp4",
+   "preview": "assets/previews/1XsBFF00qW43cvGJ9c4iSGC8aSKrz9QcK.mp4"
   },
   {
    "section": "films",
@@ -567,7 +573,9 @@ window.PROJECTS = {
    "client": "Egyptian Cure Bank",
    "year": 2025,
    "type": "Cause film",
-   "added": "2026-12-08T11:35Z"
+   "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/because-of-the-heart.mp4",
+   "preview": "assets/previews/1KVTijNcoLZk-cO7To7wFBEBO0TsY_Ga1.mp4"
   },
   {
    "section": "films",
@@ -577,7 +585,9 @@ window.PROJECTS = {
    "client": "Together For Better Life",
    "year": 2025,
    "type": "Cause film",
-   "added": "2026-12-08T11:35Z"
+   "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/a-forgotten-voice.mp4",
+   "preview": "assets/previews/1eWQ3J3GgTNIpNddQJpe0jZOVdCwR4Evc.mp4"
   },
   {
    "section": "films",
@@ -588,6 +598,8 @@ window.PROJECTS = {
    "year": 2025,
    "type": "Cause film",
    "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/one-call-water-for-years.mp4",
+   "preview": "assets/previews/1CeGV_h85l0IXoLp8xTceLTJNKsc-htH1.mp4",
    "ar": 0.562
   },
   {
@@ -599,6 +611,8 @@ window.PROJECTS = {
    "year": 2025,
    "type": "Cause film",
    "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/your-smile-like-before.mp4",
+   "preview": "assets/previews/1O-76wH4RtpddyvkDT7znAEjyI5CtEe6s.mp4",
    "ar": 0.562
   },
   {
@@ -610,6 +624,8 @@ window.PROJECTS = {
    "year": 2024,
    "type": "Cause film",
    "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/giving-made-easy.mp4",
+   "preview": "assets/previews/1vijJveiEuuQZEHYWI_9KleWa6rOvSKTS.mp4",
    "ar": 0.562
   },
   {
@@ -621,6 +637,8 @@ window.PROJECTS = {
    "year": 2025,
    "type": "Activation film",
    "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/sipes-retail-activation.mp4",
+   "preview": "assets/previews/1fCb1sVRhL4-5QZNsIR8wyShPd7QwFbw5.mp4",
    "ar": 0.562
   },
   {
@@ -631,7 +649,9 @@ window.PROJECTS = {
    "client": "SIPES",
    "year": 2025,
    "type": "Commercial",
-   "added": "2026-12-08T11:35Z"
+   "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/sipes-ramadan-rewards.mp4",
+   "preview": "assets/previews/1zn88HAvw2hEQH68YCnF98Mvmlap8ih5I.mp4"
   },
   {
    "section": "films",
@@ -642,6 +662,8 @@ window.PROJECTS = {
    "year": 2025,
    "type": "Campaign video",
    "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/sipes-winner-announcement.mp4",
+   "preview": "assets/previews/1xMb9SCg2mBJDnWkxOe4dMiDArGQK--O3.mp4",
    "ar": 0.562
   },
   {
@@ -653,6 +675,8 @@ window.PROJECTS = {
    "year": 2025,
    "type": "Commercial",
    "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/sag-mg-service.mp4",
+   "preview": "assets/previews/19fTehb-qFkokftxlwT80ptvRwmrROYRn.mp4",
    "ar": 0.562
   },
   {
@@ -663,7 +687,9 @@ window.PROJECTS = {
    "client": "Egyptian Cure Bank",
    "year": 2025,
    "type": "Motion video",
-   "added": "2026-12-08T11:35Z"
+   "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/a-moment-never-forgotten.mp4",
+   "preview": "assets/previews/1fCRWnWVB23s3psWpABQb_lkFPua0uVSp.mp4"
   },
   {
    "section": "films",
@@ -673,7 +699,9 @@ window.PROJECTS = {
    "client": "Egyptian Cure Bank",
    "year": 2025,
    "type": "Motion video",
-   "added": "2026-12-08T11:35Z"
+   "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/a-moment-that-matters.mp4",
+   "preview": "assets/previews/1p4olJXfWmFReXuDPVdpYqZyiorRaNG4J.mp4"
   },
   {
    "section": "films",
@@ -684,6 +712,8 @@ window.PROJECTS = {
    "year": 2025,
    "type": "Food reel",
    "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/arabiata-don-t-overthink-it.mp4",
+   "preview": "assets/previews/1Z3JwSPRnBYE7LVMIVyHVpg9FfNWVyggI.mp4",
    "ar": 0.562
   },
   {
@@ -695,6 +725,8 @@ window.PROJECTS = {
    "year": 2025,
    "type": "Commercial",
    "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/qaid-the-1-900-egp-graphics-card.mp4",
+   "preview": "assets/previews/1ae9YrGhi_FG9CyTgw5bEWzqxWnkB9EiS.mp4",
    "ar": 0.562
   },
   {
@@ -706,6 +738,8 @@ window.PROJECTS = {
    "year": 2025,
    "type": "Reel",
    "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/abo-el-seed-smoked-to-gold.mp4",
+   "preview": "assets/previews/1XDhq4xKwCdUfQSCMR_ty5lwf3DtcieNN.mp4",
    "ar": 0.562
   },
   {
@@ -716,7 +750,9 @@ window.PROJECTS = {
    "client": "Aldora",
    "year": 2025,
    "type": "Motion video",
-   "added": "2026-12-08T11:35Z"
+   "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/aldora-furnish-the-whole-chalet.mp4",
+   "preview": "assets/previews/1TuuGW6t1E25suthDlVqfuV5VH9bwYmEg.mp4"
   },
   {
    "section": "films",
@@ -727,6 +763,8 @@ window.PROJECTS = {
    "year": 2025,
    "type": "Product reel",
    "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/palestine-cola-watching-from-afar.mp4",
+   "preview": "assets/previews/1ydoatblcigs6GxQ4ce65TEpGo_zzsA01.mp4",
    "ar": 0.562
   },
   {
@@ -738,6 +776,8 @@ window.PROJECTS = {
    "year": 2024,
    "type": "Showreel",
    "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/poa-showreel.mp4",
+   "preview": "assets/previews/1fVn13tamynP0aJTHTk3I07_72pTV5faX.mp4",
    "ar": 0.562
   },
   {
@@ -748,7 +788,9 @@ window.PROJECTS = {
    "client": "ITI",
    "year": 2025,
    "type": "2D animation",
-   "added": "2026-12-08T11:35Z"
+   "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/mary-anning.mp4",
+   "preview": "assets/previews/1IirLahZ3pLg44drZM4zzmi34vRxncRYV.mp4"
   },
   {
    "section": "animation",
@@ -950,6 +992,8 @@ window.PROJECTS = {
    "year": 2025,
    "type": "Explainer",
    "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/markaship-step-by-step.mp4",
+   "preview": "assets/previews/1SQ9c2B5tjOnGKje0qcIvGgSCuRWt3MRJ.mp4",
    "ar": 0.562
   },
   {
@@ -1698,6 +1742,8 @@ window.PROJECTS = {
    "year": 2025,
    "type": "Social motion ad",
    "added": "2026-12-08T11:35Z",
+   "file": "assets/videos/akady-sunrela-sun-routine.mp4",
+   "preview": "assets/previews/1_xOtSHuC9xVavjYccRzKiJuoSVVmSxCt.mp4",
    "ar": 1.0
   },
   {
@@ -1793,7 +1839,9 @@ window.PROJECTS = {
    "client": "SIPES",
    "year": 2026,
    "type": "Product launch ad · 0:30",
-   "added": "2026-12-12T23:04Z"
+   "added": "2026-12-12T23:04Z",
+   "file": "assets/videos/sipes-s70-launch.mp4",
+   "ar": 0.562
   },
   {
    "section": "social",
@@ -1804,7 +1852,9 @@ window.PROJECTS = {
    "client": "SIPES",
    "year": 2026,
    "type": "Campaign video · 0:51",
-   "added": "2026-12-12T23:04Z"
+   "added": "2026-12-12T23:04Z",
+   "file": "assets/videos/sipes-back-to-school.mp4",
+   "ar": 0.562
   },
   {
    "section": "social",
@@ -1815,7 +1865,9 @@ window.PROJECTS = {
    "client": "SIPES",
    "year": 2026,
    "type": "Social ad · 0:41",
-   "added": "2026-12-12T23:04Z"
+   "added": "2026-12-12T23:04Z",
+   "file": "assets/videos/sipes-retro.mp4",
+   "ar": 0.562
   },
   {
    "section": "social",

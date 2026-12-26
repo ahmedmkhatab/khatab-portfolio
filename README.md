@@ -25,3 +25,6 @@ Put the film in `assets/videos/` with a new file name, write its path in `projec
 
 ## Renaming a work
 Just change the title: its old link is redirected to the new one automatically.
+
+## Space on Vercel
+Free plan = 10 GB and every kept release is a full copy of the site (about 1.3 GB). Only `main` is released (`git.deploymentEnabled` in `vercel.json`), so test branches do not eat space. Put several works in one push instead of one push per work, and compress videos (1080p, about 2 Mbps) before adding them.

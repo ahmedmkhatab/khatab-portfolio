@@ -313,5 +313,11 @@
       "destination": "/w/wed-edris",
       "permanent": true
     }
-  ]
+  ],
+  "git": {
+    "deploymentEnabled": {
+      "main": true,
+      "*": false
+    }
+  }
 }

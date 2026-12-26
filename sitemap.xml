@@ -177,6 +177,13 @@
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/15-years-of-egyptian-cure-bank</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1eawlH8642Wb2sD2BcZa1m_sFlyCoFxiO.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1eawlH8642Wb2sD2BcZa1m_sFlyCoFxiO.webp</video:thumbnail_loc>
+      <video:title>15 Years of Egyptian Cure Bank — Ahmed Khatab</video:title>
+      <video:description>15 Years of Egyptian Cure Bank — Anniversary film · Egyptian Cure Bank. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/15-years-of-egyptian-cure-bank.mp4</video:content_loc>
+      <video:duration>297</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/10-years-of-together-for-better-life</loc>
@@ -262,6 +269,13 @@
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/al-mouled-al-nabawy</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1nhvIe5uoOiKwKVeGBPGqOouOIKbcqdm5.webp</video:thumbnail_loc>
+      <video:title>Al-Mouled Al-Nabawy — Ahmed Khatab</video:title>
+      <video:description>Al-Mouled Al-Nabawy — AI film · Target Digital Solutions. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/al-mouled-al-nabawy.mp4</video:content_loc>
+      <video:duration>82</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/sipes-the-painters</loc>
@@ -501,78 +515,211 @@
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/a-dialysis-machine-one-tap-away</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1XsBFF00qW43cvGJ9c4iSGC8aSKrz9QcK.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1XsBFF00qW43cvGJ9c4iSGC8aSKrz9QcK.webp</video:thumbnail_loc>
+      <video:title>A Dialysis Machine, One Tap Away — جهاز غسيل كلوي — Ahmed Khatab</video:title>
+      <video:description>A Dialysis Machine, One Tap Away — جهاز غسيل كلوي — Cause film · Egyptian Cure Bank. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/a-dialysis-machine-one-tap-away.mp4</video:content_loc>
+      <video:duration>41</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/because-of-the-heart</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1KVTijNcoLZk-cO7To7wFBEBO0TsY_Ga1.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1KVTijNcoLZk-cO7To7wFBEBO0TsY_Ga1.webp</video:thumbnail_loc>
+      <video:title>Because of the Heart — بسبب القلب — Ahmed Khatab</video:title>
+      <video:description>Because of the Heart — بسبب القلب — Cause film · Egyptian Cure Bank. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/because-of-the-heart.mp4</video:content_loc>
+      <video:duration>69</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/a-forgotten-voice</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1eWQ3J3GgTNIpNddQJpe0jZOVdCwR4Evc.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1eWQ3J3GgTNIpNddQJpe0jZOVdCwR4Evc.webp</video:thumbnail_loc>
+      <video:title>A Forgotten Voice — صوت منسي — Ahmed Khatab</video:title>
+      <video:description>A Forgotten Voice — صوت منسي — Cause film · Together For Better Life. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/a-forgotten-voice.mp4</video:content_loc>
+      <video:duration>55</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/one-call-water-for-years</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1CeGV_h85l0IXoLp8xTceLTJNKsc-htH1.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1CeGV_h85l0IXoLp8xTceLTJNKsc-htH1.webp</video:thumbnail_loc>
+      <video:title>One Call, Water for Years — مكالمة واحدة — Ahmed Khatab</video:title>
+      <video:description>One Call, Water for Years — مكالمة واحدة — Cause film · Together For Better Life. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/one-call-water-for-years.mp4</video:content_loc>
+      <video:duration>18</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/your-smile-like-before</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1O-76wH4RtpddyvkDT7znAEjyI5CtEe6s.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1O-76wH4RtpddyvkDT7znAEjyI5CtEe6s.webp</video:thumbnail_loc>
+      <video:title>Your Smile, Like Before — رجع ابتسامتك — Ahmed Khatab</video:title>
+      <video:description>Your Smile, Like Before — رجع ابتسامتك — Cause film · Al-Baqiyat Al-Salihat. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/your-smile-like-before.mp4</video:content_loc>
+      <video:duration>14</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/giving-made-easy</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1vijJveiEuuQZEHYWI_9KleWa6rOvSKTS.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1vijJveiEuuQZEHYWI_9KleWa6rOvSKTS.webp</video:thumbnail_loc>
+      <video:title>Giving, Made Easy — الخير دلوقتي — Ahmed Khatab</video:title>
+      <video:description>Giving, Made Easy — الخير دلوقتي — Cause film · Al-Baqiyat Al-Salihat. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/giving-made-easy.mp4</video:content_loc>
+      <video:duration>24</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/sipes-retail-activation</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1fCb1sVRhL4-5QZNsIR8wyShPd7QwFbw5.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1fCb1sVRhL4-5QZNsIR8wyShPd7QwFbw5.webp</video:thumbnail_loc>
+      <video:title>SIPES Retail Activation — Ahmed Khatab</video:title>
+      <video:description>SIPES Retail Activation — Activation film · SIPES. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sipes-retail-activation.mp4</video:content_loc>
+      <video:duration>34</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/sipes-ramadan-rewards</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1zn88HAvw2hEQH68YCnF98Mvmlap8ih5I.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1zn88HAvw2hEQH68YCnF98Mvmlap8ih5I.webp</video:thumbnail_loc>
+      <video:title>SIPES — Ramadan Rewards — Ahmed Khatab</video:title>
+      <video:description>SIPES — Ramadan Rewards — Commercial · SIPES. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sipes-ramadan-rewards.mp4</video:content_loc>
+      <video:duration>53</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/sipes-winner-announcement</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1xMb9SCg2mBJDnWkxOe4dMiDArGQK--O3.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1xMb9SCg2mBJDnWkxOe4dMiDArGQK--O3.webp</video:thumbnail_loc>
+      <video:title>SIPES — Winner Announcement — Ahmed Khatab</video:title>
+      <video:description>SIPES — Winner Announcement — Campaign video · SIPES. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sipes-winner-announcement.mp4</video:content_loc>
+      <video:duration>53</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/sag-mg-service</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/19fTehb-qFkokftxlwT80ptvRwmrROYRn.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/19fTehb-qFkokftxlwT80ptvRwmrROYRn.webp</video:thumbnail_loc>
+      <video:title>SAG — MG Service — Ahmed Khatab</video:title>
+      <video:description>SAG — MG Service — Commercial · SAG · Salama Automotive. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sag-mg-service.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/a-moment-never-forgotten</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1fCRWnWVB23s3psWpABQb_lkFPua0uVSp.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1fCRWnWVB23s3psWpABQb_lkFPua0uVSp.webp</video:thumbnail_loc>
+      <video:title>A Moment Never Forgotten — لحظة متتنسيش — Ahmed Khatab</video:title>
+      <video:description>A Moment Never Forgotten — لحظة متتنسيش — Motion video · Egyptian Cure Bank. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/a-moment-never-forgotten.mp4</video:content_loc>
+      <video:duration>21</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/a-moment-that-matters</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1p4olJXfWmFReXuDPVdpYqZyiorRaNG4J.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1p4olJXfWmFReXuDPVdpYqZyiorRaNG4J.webp</video:thumbnail_loc>
+      <video:title>A Moment That Matters — لحظة بتفرق — Ahmed Khatab</video:title>
+      <video:description>A Moment That Matters — لحظة بتفرق — Motion video · Egyptian Cure Bank. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/a-moment-that-matters.mp4</video:content_loc>
+      <video:duration>24</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/arabiata-don-t-overthink-it</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1Z3JwSPRnBYE7LVMIVyHVpg9FfNWVyggI.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1Z3JwSPRnBYE7LVMIVyHVpg9FfNWVyggI.webp</video:thumbnail_loc>
+      <video:title>Arabiata — Don&#x27;t Overthink It — Ahmed Khatab</video:title>
+      <video:description>Arabiata — Don&#x27;t Overthink It — Food reel · Arabiata Kuwait. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/arabiata-don-t-overthink-it.mp4</video:content_loc>
+      <video:duration>14</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/qaid-the-1-900-egp-graphics-card</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1ae9YrGhi_FG9CyTgw5bEWzqxWnkB9EiS.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1ae9YrGhi_FG9CyTgw5bEWzqxWnkB9EiS.webp</video:thumbnail_loc>
+      <video:title>Qaid — The 1,900 EGP Graphics Card — Ahmed Khatab</video:title>
+      <video:description>Qaid — The 1,900 EGP Graphics Card — Commercial · Qaid. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/qaid-the-1-900-egp-graphics-card.mp4</video:content_loc>
+      <video:duration>26</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/abo-el-seed-smoked-to-gold</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1XDhq4xKwCdUfQSCMR_ty5lwf3DtcieNN.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1XDhq4xKwCdUfQSCMR_ty5lwf3DtcieNN.webp</video:thumbnail_loc>
+      <video:title>Abo El Seed — Smoked to Gold — Ahmed Khatab</video:title>
+      <video:description>Abo El Seed — Smoked to Gold — Reel · Abo El Seed. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/abo-el-seed-smoked-to-gold.mp4</video:content_loc>
+      <video:duration>29</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/aldora-furnish-the-whole-chalet</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1TuuGW6t1E25suthDlVqfuV5VH9bwYmEg.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1TuuGW6t1E25suthDlVqfuV5VH9bwYmEg.webp</video:thumbnail_loc>
+      <video:title>Aldora — Furnish the Whole Chalet — Ahmed Khatab</video:title>
+      <video:description>Aldora — Furnish the Whole Chalet — Motion video · Aldora. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/aldora-furnish-the-whole-chalet.mp4</video:content_loc>
+      <video:duration>14</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/palestine-cola-watching-from-afar</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1ydoatblcigs6GxQ4ce65TEpGo_zzsA01.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1ydoatblcigs6GxQ4ce65TEpGo_zzsA01.webp</video:thumbnail_loc>
+      <video:title>Palestine Cola — Watching from Afar — Ahmed Khatab</video:title>
+      <video:description>Palestine Cola — Watching from Afar — Product reel · Palestine Cola. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/palestine-cola-watching-from-afar.mp4</video:content_loc>
+      <video:duration>21</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/poa-showreel</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1fVn13tamynP0aJTHTk3I07_72pTV5faX.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1fVn13tamynP0aJTHTk3I07_72pTV5faX.webp</video:thumbnail_loc>
+      <video:title>POA Showreel — Ahmed Khatab</video:title>
+      <video:description>POA Showreel — Showreel · POA — Piece of Art. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/poa-showreel.mp4</video:content_loc>
+      <video:duration>33</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/mary-anning</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1IirLahZ3pLg44drZM4zzmi34vRxncRYV.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1IirLahZ3pLg44drZM4zzmi34vRxncRYV.webp</video:thumbnail_loc>
+      <video:title>Mary Anning — ماري أنينج — Ahmed Khatab</video:title>
+      <video:description>Mary Anning — ماري أنينج — 2D animation · ITI. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/mary-anning.mp4</video:content_loc>
+      <video:duration>197</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/zabehaty-eid-al-adha</loc>
@@ -713,6 +860,13 @@
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/markaship-step-by-step</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1SQ9c2B5tjOnGKje0qcIvGgSCuRWt3MRJ.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1SQ9c2B5tjOnGKje0qcIvGgSCuRWt3MRJ.webp</video:thumbnail_loc>
+      <video:title>Markaship — Step by Step — Ahmed Khatab</video:title>
+      <video:description>Markaship — Step by Step — Explainer · Markaship. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/markaship-step-by-step.mp4</video:content_loc>
+      <video:duration>45</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/meras-developments</loc>
@@ -1044,6 +1198,13 @@
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/akady-sunrela-sun-routine</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1_xOtSHuC9xVavjYccRzKiJuoSVVmSxCt.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1_xOtSHuC9xVavjYccRzKiJuoSVVmSxCt.webp</video:thumbnail_loc>
+      <video:title>Akady — Sunrela Sun Routine — Ahmed Khatab</video:title>
+      <video:description>Akady — Sunrela Sun Routine — Social motion ad · Akady. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/akady-sunrela-sun-routine.mp4</video:content_loc>
+      <video:duration>40</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/arabiata-om-ali</loc>
@@ -1125,14 +1286,35 @@
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/sipes-s70-launch</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1Rp0pK61UTCTznzXGOCZi51938vU7nlzE.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1Rp0pK61UTCTznzXGOCZi51938vU7nlzE.webp</video:thumbnail_loc>
+      <video:title>SIPES — S70 Launch — Ahmed Khatab</video:title>
+      <video:description>SIPES — S70 Launch — Product launch ad · 0:30 · SIPES. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sipes-s70-launch.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/sipes-back-to-school</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/19D30mkKlYUUgMtdhFfWLvXjJGe9p-3Hz.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/19D30mkKlYUUgMtdhFfWLvXjJGe9p-3Hz.webp</video:thumbnail_loc>
+      <video:title>SIPES — Back to School — Ahmed Khatab</video:title>
+      <video:description>SIPES — Back to School — Campaign video · 0:51 · SIPES. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sipes-back-to-school.mp4</video:content_loc>
+      <video:duration>51</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/sipes-retro</loc>
     <image:image><image:loc>https://khatab-portfolio.vercel.app/assets/covers/1qSizKUpEwXIb5aUvRixfCc22j3cDCJq6.webp</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://khatab-portfolio.vercel.app/assets/covers/1qSizKUpEwXIb5aUvRixfCc22j3cDCJq6.webp</video:thumbnail_loc>
+      <video:title>SIPES — Retro — Ahmed Khatab</video:title>
+      <video:description>SIPES — Retro — Social ad · 0:41 · SIPES. By Ahmed Khatab (أحمد خطاب), creative motion designer in Cairo.</video:description>
+      <video:content_loc>https://khatab-portfolio.vercel.app/assets/videos/sipes-retro.mp4</video:content_loc>
+      <video:duration>41</video:duration>
+    </video:video>
   </url>
   <url>
     <loc>https://khatab-portfolio.vercel.app/w/wed-edris-gift-box</loc>
