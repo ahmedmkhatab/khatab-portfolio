@@ -256,9 +256,14 @@ if R:
         hero = f'<img class="play" src="/{e(R["still"])}" width="1600" height="900" alt="{e(R["title"])}" />'
     top = [x for x in P["items"] if x["section"] == "films" and cover(x)][:4]
     PRE = ""
+    # the presentation under the film: scripts/showreel-case.html + assets/showreel/case/ ({v} = a new address when the css or js changes)
+    more, part = "", ROOT / "scripts/showreel-case.html"
+    if R.get("file") and part.is_file():
+        ver = hashlib.md5(b"".join((ROOT / f"assets/showreel/case/case.{x}").read_bytes() for x in ("css", "js"))).hexdigest()[:8]
+        more = part.read_text().replace("{v}", ver)
     page = FULL.format(full="", on=" on", title=e(R["title"]), h1=e(R["title"]), desc=e(desc), url=url, img=img, og="video.other" if R.get("file") else "website", css=CSS, pre=PRE,
                        ld=json.dumps({"@context": "https://schema.org", "@graph": [main]}, ensure_ascii=False).replace("</", "<\\/"), hero=hero,
-                       meta="Ahmed Khatab" + ("" if R.get("file") else " · Coming soon"), wa=WA, seckey="films", sect=e(SECT["films"]), more="", rel=block("Selected work", top))
+                       meta="Ahmed Khatab" + ("" if R.get("file") else " · Coming soon"), wa=WA, seckey="films", sect=e(SECT["films"]), more=more, rel=block("Selected work", top))
     if not R.get("file"):
         page = page.replace('content="index, follow, max-image-preview:large, max-video-preview:-1"', 'content="noindex, follow"')
     (ROOT / "showreel.html").write_text(page)

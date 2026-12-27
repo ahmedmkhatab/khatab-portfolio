@@ -23,6 +23,8 @@ Add `{ "name": "…", "logo": "assets/covers/<file>.webp" }` to `clients` (logo 
 ## Showreel
 Put the film in `assets/videos/` with a new file name, write its path in `projects.js` → `showreel.file`, run `bash scripts/build.sh`, push.
 
+The presentation under the film is `scripts/showreel-case.html` (media, css and js in `assets/showreel/case/`). Edit that file, not `showreel.html`, then run the build.
+
 ## Renaming a work
 Just change the title: its old link is redirected to the new one automatically.
 
