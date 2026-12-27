@@ -1,0 +1,2 @@
+const q=new URLSearchParams(location.search),s=+q.get('s')||0,w=+q.get('w')||390,n=+q.get('n')||4,h=900;
+for(let i=0;i<n;i++){const f=document.createElement('iframe');f.style.width=w+'px';f.src='/showreel';f.onload=()=>{const W=f.contentWindow,go=()=>W.scrollTo({top:(s+i)*(h-60),behavior:'instant'});go();setTimeout(go,1500);setTimeout(()=>{document.title='H '+W.document.documentElement.scrollHeight+' SW '+W.document.documentElement.scrollWidth+' of '+W.innerWidth},2500)};document.body.append(f)}
